@@ -1,0 +1,14 @@
+{
+ "data": [
+  {
+   "date": "2026-09-21T13:28:04Z"
+  }
+ ],
+ "fetched_at": "2026-12-13T13:06:08+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.github.com/repos/pypa/trove-classifiers/commits?per_page=1"
+ },
+ "status": 200
+}

@@ -1,0 +1,14 @@
+{
+ "data": {
+  "archived": false,
+  "full_name": "pypa/trove-classifiers",
+  "pushed_at": "2026-09-21T13:28:18Z"
+ },
+ "fetched_at": "2026-12-13T13:06:07+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.github.com/repos/pypa/trove-classifiers"
+ },
+ "status": 200
+}

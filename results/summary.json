@@ -1,9 +1,9 @@
 {
   "run": {
     "tool_version": "0.1.0",
-    "generated_at": "2026-12-13T10:41:58+00:00",
+    "generated_at": "2026-12-13T13:07:49+00:00",
     "data_collected_from": "2026-12-13T10:33:36+00:00",
-    "data_collected_to": "2026-12-13T10:41:27+00:00",
+    "data_collected_to": "2026-12-13T13:06:38+00:00",
     "sample_rule": {
       "source": "https://hugovk.dev/top-pypi-packages/top-pypi-packages.min.json",
       "source_snapshot": "2026-12-01 06:58:41",
@@ -42,7 +42,7 @@
     "sample_selected_at": "2026-12-13T10:33:18+00:00",
     "sample_size": 20,
     "network_calls": 0,
-    "cache_hits": 588
+    "cache_hits": 637
   },
   "note": "Only public advisories from OSV.dev are reported. Scores are point-in-time OpenSSF Scorecard results and describe repository practices, not the people who maintain them.",
   "q2_hidden_dependency_risk": {
@@ -833,5 +833,390 @@
       4.0,
       5.0
     ]
+  },
+  "maintained_zero_review": {
+    "rule": {
+      "abandoned_after_days_without_commit": 730,
+      "abandoned_open_issue_share": 0.5,
+      "stable_min_history_years": 3.0,
+      "stable_min_releases": 10,
+      "stable_max_days_since_activity": 730,
+      "stable_max_open_issue_share": 0.5,
+      "stable_max_download_decline": 0.25
+    },
+    "dependencies_reviewed": 7,
+    "assessments": {
+      "likely stable/finished": 5,
+      "unclear": 2
+    },
+    "dependencies": [
+      {
+        "dependency": "h11",
+        "repo": "github.com/python-hyper/h11",
+        "assessment": "likely stable/finished",
+        "explanation": "No warning signs, and every stability condition holds: at least 3 years and 10 releases of history; a release or commit in the last 730 days; no more than 50% of issues open; downloads not down by more than 25% (last 90 days vs the 90 before).",
+        "warning_signs": [],
+        "stable_conditions": [
+          {
+            "condition": "at least 3 years and 10 releases of history",
+            "met": true
+          },
+          {
+            "condition": "a release or commit in the last 730 days",
+            "met": true
+          },
+          {
+            "condition": "no more than 50% of issues open",
+            "met": true
+          },
+          {
+            "condition": "downloads not down by more than 25% (last 90 days vs the 90 before)",
+            "met": true
+          }
+        ],
+        "maintained_is_only_flag": true,
+        "other_flags": [],
+        "packages": [
+          "huggingface-hub",
+          "langchain-core",
+          "tokenizers"
+        ],
+        "open_issue_share": 0.33,
+        "download_change_90d": 0.092,
+        "signals": {
+          "dependency": "h11",
+          "repo_id": "github.com/python-hyper/h11",
+          "as_of": "2026-12-13",
+          "latest_version": "0.16.0",
+          "first_release": "2016-05-14",
+          "last_release": "2025-04-24",
+          "release_count": 13,
+          "last_commit": "2025-04-24",
+          "archived": false,
+          "open_issues": 30,
+          "closed_issues": 61,
+          "inactive_classifier": false,
+          "latest_release_advisories": 0,
+          "downloads_recent_90d": 2758143490,
+          "downloads_prior_90d": 2526298288
+        }
+      },
+      {
+        "dependency": "httpcore",
+        "repo": "github.com/encode/httpcore",
+        "assessment": "likely stable/finished",
+        "explanation": "No warning signs, and every stability condition holds: at least 3 years and 10 releases of history; a release or commit in the last 730 days; no more than 50% of issues open; downloads not down by more than 25% (last 90 days vs the 90 before).",
+        "warning_signs": [],
+        "stable_conditions": [
+          {
+            "condition": "at least 3 years and 10 releases of history",
+            "met": true
+          },
+          {
+            "condition": "a release or commit in the last 730 days",
+            "met": true
+          },
+          {
+            "condition": "no more than 50% of issues open",
+            "met": true
+          },
+          {
+            "condition": "downloads not down by more than 25% (last 90 days vs the 90 before)",
+            "met": true
+          }
+        ],
+        "maintained_is_only_flag": true,
+        "other_flags": [],
+        "packages": [
+          "langchain-core"
+        ],
+        "open_issue_share": 0.069,
+        "download_change_90d": 0.047,
+        "signals": {
+          "dependency": "httpcore",
+          "repo_id": "github.com/encode/httpcore",
+          "as_of": "2026-12-13",
+          "latest_version": "1.0.9",
+          "first_release": "2019-04-04",
+          "last_release": "2025-04-24",
+          "release_count": 64,
+          "last_commit": "2025-10-13",
+          "archived": false,
+          "open_issues": 13,
+          "closed_issues": 175,
+          "inactive_classifier": false,
+          "latest_release_advisories": 0,
+          "downloads_recent_90d": 2304505484,
+          "downloads_prior_90d": 2201212256
+        }
+      },
+      {
+        "dependency": "mdurl",
+        "repo": "github.com/executablebooks/mdurl",
+        "assessment": "unclear",
+        "explanation": "No warning signs, but not met: at least 3 years and 10 releases of history.",
+        "warning_signs": [],
+        "stable_conditions": [
+          {
+            "condition": "at least 3 years and 10 releases of history",
+            "met": false
+          },
+          {
+            "condition": "a release or commit in the last 730 days",
+            "met": true
+          },
+          {
+            "condition": "no more than 50% of issues open",
+            "met": true
+          },
+          {
+            "condition": "downloads not down by more than 25% (last 90 days vs the 90 before)",
+            "met": true
+          }
+        ],
+        "maintained_is_only_flag": false,
+        "other_flags": [
+          "low_score"
+        ],
+        "packages": [
+          "typer"
+        ],
+        "open_issue_share": 0.5,
+        "download_change_90d": 0.053,
+        "signals": {
+          "dependency": "mdurl",
+          "repo_id": "github.com/executablebooks/mdurl",
+          "as_of": "2026-12-13",
+          "latest_version": "0.1.2",
+          "first_release": "2021-07-20",
+          "last_release": "2022-08-14",
+          "release_count": 4,
+          "last_commit": "2025-09-24",
+          "archived": false,
+          "open_issues": 3,
+          "closed_issues": 3,
+          "inactive_classifier": false,
+          "latest_release_advisories": 0,
+          "downloads_recent_90d": 1617438071,
+          "downloads_prior_90d": 1536603931
+        }
+      },
+      {
+        "dependency": "pygments",
+        "repo": "github.com/pygments/pygments",
+        "assessment": "likely stable/finished",
+        "explanation": "No warning signs, and every stability condition holds: at least 3 years and 10 releases of history; a release or commit in the last 730 days; no more than 50% of issues open; downloads not down by more than 25% (last 90 days vs the 90 before).",
+        "warning_signs": [],
+        "stable_conditions": [
+          {
+            "condition": "at least 3 years and 10 releases of history",
+            "met": true
+          },
+          {
+            "condition": "a release or commit in the last 730 days",
+            "met": true
+          },
+          {
+            "condition": "no more than 50% of issues open",
+            "met": true
+          },
+          {
+            "condition": "downloads not down by more than 25% (last 90 days vs the 90 before)",
+            "met": true
+          }
+        ],
+        "maintained_is_only_flag": true,
+        "other_flags": [],
+        "packages": [
+          "pytest",
+          "pytest-asyncio",
+          "typer"
+        ],
+        "open_issue_share": 0.227,
+        "download_change_90d": -0.027,
+        "signals": {
+          "dependency": "pygments",
+          "repo_id": "github.com/pygments/pygments",
+          "as_of": "2026-12-13",
+          "latest_version": "2.21.0",
+          "first_release": "2006-10-30",
+          "last_release": "2026-08-17",
+          "release_count": 67,
+          "last_commit": "2026-09-27",
+          "archived": false,
+          "open_issues": 446,
+          "closed_issues": 1518,
+          "inactive_classifier": false,
+          "latest_release_advisories": 0,
+          "downloads_recent_90d": 3387972663,
+          "downloads_prior_90d": 3482912320
+        }
+      },
+      {
+        "dependency": "shellingham",
+        "repo": "github.com/sarugaku/shellingham",
+        "assessment": "likely stable/finished",
+        "explanation": "No warning signs, and every stability condition holds: at least 3 years and 10 releases of history; a release or commit in the last 730 days; no more than 50% of issues open; downloads not down by more than 25% (last 90 days vs the 90 before).",
+        "warning_signs": [],
+        "stable_conditions": [
+          {
+            "condition": "at least 3 years and 10 releases of history",
+            "met": true
+          },
+          {
+            "condition": "a release or commit in the last 730 days",
+            "met": true
+          },
+          {
+            "condition": "no more than 50% of issues open",
+            "met": true
+          },
+          {
+            "condition": "downloads not down by more than 25% (last 90 days vs the 90 before)",
+            "met": true
+          }
+        ],
+        "maintained_is_only_flag": false,
+        "other_flags": [
+          "low_score"
+        ],
+        "packages": [
+          "typer"
+        ],
+        "open_issue_share": 0.229,
+        "download_change_90d": -0.13,
+        "signals": {
+          "dependency": "shellingham",
+          "repo_id": "github.com/sarugaku/shellingham",
+          "as_of": "2026-12-13",
+          "latest_version": "1.5.4",
+          "first_release": "2018-06-19",
+          "last_release": "2023-10-24",
+          "release_count": 21,
+          "last_commit": "2026-03-13",
+          "archived": false,
+          "open_issues": 11,
+          "closed_issues": 37,
+          "inactive_classifier": false,
+          "latest_release_advisories": 0,
+          "downloads_recent_90d": 920947281,
+          "downloads_prior_90d": 1058193445
+        }
+      },
+      {
+        "dependency": "sniffio",
+        "repo": "github.com/python-trio/sniffio",
+        "assessment": "unclear",
+        "explanation": "No warning signs, but not met: at least 3 years and 10 releases of history.",
+        "warning_signs": [],
+        "stable_conditions": [
+          {
+            "condition": "at least 3 years and 10 releases of history",
+            "met": false
+          },
+          {
+            "condition": "a release or commit in the last 730 days",
+            "met": true
+          },
+          {
+            "condition": "no more than 50% of issues open",
+            "met": true
+          },
+          {
+            "condition": "downloads not down by more than 25% (last 90 days vs the 90 before)",
+            "met": true
+          }
+        ],
+        "maintained_is_only_flag": true,
+        "other_flags": [],
+        "packages": [
+          "langchain-core"
+        ],
+        "open_issue_share": 0.5,
+        "download_change_90d": 0.053,
+        "signals": {
+          "dependency": "sniffio",
+          "repo_id": "github.com/python-trio/sniffio",
+          "as_of": "2026-12-13",
+          "latest_version": "1.3.1",
+          "first_release": "2018-07-31",
+          "last_release": "2024-02-25",
+          "release_count": 6,
+          "last_commit": "2026-03-06",
+          "archived": false,
+          "open_issues": 9,
+          "closed_issues": 9,
+          "inactive_classifier": false,
+          "latest_release_advisories": 0,
+          "downloads_recent_90d": 1453192662,
+          "downloads_prior_90d": 1380383565
+        }
+      },
+      {
+        "dependency": "trove-classifiers",
+        "repo": "github.com/pypa/trove-classifiers",
+        "assessment": "likely stable/finished",
+        "explanation": "No warning signs, and every stability condition holds: at least 3 years and 10 releases of history; a release or commit in the last 730 days; no more than 50% of issues open; downloads not down by more than 25% (last 90 days vs the 90 before).",
+        "warning_signs": [],
+        "stable_conditions": [
+          {
+            "condition": "at least 3 years and 10 releases of history",
+            "met": true
+          },
+          {
+            "condition": "a release or commit in the last 730 days",
+            "met": true
+          },
+          {
+            "condition": "no more than 50% of issues open",
+            "met": true
+          },
+          {
+            "condition": "downloads not down by more than 25% (last 90 days vs the 90 before)",
+            "met": true
+          }
+        ],
+        "maintained_is_only_flag": true,
+        "other_flags": [],
+        "packages": [
+          "hatchling"
+        ],
+        "open_issue_share": 0.356,
+        "download_change_90d": -0.133,
+        "signals": {
+          "dependency": "trove-classifiers",
+          "repo_id": "github.com/pypa/trove-classifiers",
+          "as_of": "2026-12-13",
+          "latest_version": "2026.9.21.13",
+          "first_release": "2020-04-03",
+          "last_release": "2026-09-21",
+          "release_count": 128,
+          "last_commit": "2026-09-21",
+          "archived": false,
+          "open_issues": 26,
+          "closed_issues": 47,
+          "inactive_classifier": false,
+          "latest_release_advisories": 0,
+          "downloads_recent_90d": 1244439596,
+          "downloads_prior_90d": 1435656085
+        }
+      }
+    ],
+    "q2_adjusted": {
+      "well_scored": {
+        "packages": 7,
+        "inherit_any_risk": 3,
+        "inherit_risk_if_finished_not_counted": 0,
+        "share_before": 0.429,
+        "share_after": 0.0
+      },
+      "all_packages": {
+        "packages": 20,
+        "inherit_any_risk": 7,
+        "inherit_risk_if_finished_not_counted": 2,
+        "share_before": 0.35,
+        "share_after": 0.1
+      }
+    }
   }
 }

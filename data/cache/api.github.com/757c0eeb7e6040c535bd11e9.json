@@ -1,0 +1,14 @@
+{
+ "data": {
+  "archived": false,
+  "full_name": "encode/httpcore",
+  "pushed_at": "2026-01-08T03:07:35Z"
+ },
+ "fetched_at": "2026-12-13T13:05:03+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.github.com/repos/encode/httpcore"
+ },
+ "status": 200
+}

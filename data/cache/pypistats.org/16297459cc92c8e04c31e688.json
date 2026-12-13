@@ -1,0 +1,920 @@
+{
+ "data": {
+  "data": [
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-15",
+    "downloads": 27346400
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-16",
+    "downloads": 28496232
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-17",
+    "downloads": 27582692
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-18",
+    "downloads": 26491780
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-19",
+    "downloads": 22990741
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-20",
+    "downloads": 17001615
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-21",
+    "downloads": 16487301
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-22",
+    "downloads": 26606417
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-23",
+    "downloads": 27423228
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-24",
+    "downloads": 27721339
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-25",
+    "downloads": 26367504
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-26",
+    "downloads": 24032014
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-27",
+    "downloads": 15890490
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-28",
+    "downloads": 16767609
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-29",
+    "downloads": 25142044
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-06-30",
+    "downloads": 27063134
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-01",
+    "downloads": 28117347
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-02",
+    "downloads": 27044232
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-03",
+    "downloads": 22721994
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-04",
+    "downloads": 16592150
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-05",
+    "downloads": 16366106
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-06",
+    "downloads": 25972686
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-07",
+    "downloads": 27968693
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-08",
+    "downloads": 27223399
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-09",
+    "downloads": 26509138
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-10",
+    "downloads": 26055791
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-11",
+    "downloads": 17597434
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-12",
+    "downloads": 18202304
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-13",
+    "downloads": 28022954
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-14",
+    "downloads": 28645069
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-15",
+    "downloads": 28877469
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-16",
+    "downloads": 29053804
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-17",
+    "downloads": 27674813
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-18",
+    "downloads": 17521963
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-19",
+    "downloads": 16906764
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-20",
+    "downloads": 26800531
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-21",
+    "downloads": 28711207
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-22",
+    "downloads": 28978588
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-23",
+    "downloads": 28581285
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-24",
+    "downloads": 27182660
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-25",
+    "downloads": 17733324
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-26",
+    "downloads": 18140059
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-27",
+    "downloads": 30152019
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-28",
+    "downloads": 31314637
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-29",
+    "downloads": 30868579
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-30",
+    "downloads": 30133879
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-07-31",
+    "downloads": 28248273
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-01",
+    "downloads": 21195452
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-02",
+    "downloads": 21745851
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-03",
+    "downloads": 33001107
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-04",
+    "downloads": 33417415
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-05",
+    "downloads": 33898158
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-06",
+    "downloads": 31334933
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-07",
+    "downloads": 33590157
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-08",
+    "downloads": 21759438
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-09",
+    "downloads": 21465098
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-10",
+    "downloads": 31363822
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-11",
+    "downloads": 32968976
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-12",
+    "downloads": 33252542
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-13",
+    "downloads": 32711855
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-14",
+    "downloads": 30705770
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-15",
+    "downloads": 21304589
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-16",
+    "downloads": 21356483
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-17",
+    "downloads": 30938621
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-18",
+    "downloads": 33486066
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-19",
+    "downloads": 32214868
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-20",
+    "downloads": 31936240
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-21",
+    "downloads": 31051573
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-22",
+    "downloads": 21017851
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-23",
+    "downloads": 21826532
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-24",
+    "downloads": 28733351
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-25",
+    "downloads": 21215572
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-26",
+    "downloads": 21042704
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-27",
+    "downloads": 20400454
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-28",
+    "downloads": 18388076
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-29",
+    "downloads": 12386297
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-30",
+    "downloads": 12213359
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-08-31",
+    "downloads": 19613625
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-01",
+    "downloads": 22252846
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-02",
+    "downloads": 22175639
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-03",
+    "downloads": 22073090
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-04",
+    "downloads": 19911713
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-05",
+    "downloads": 13849685
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-06",
+    "downloads": 13931843
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-07",
+    "downloads": 19027292
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-08",
+    "downloads": 23457837
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-09",
+    "downloads": 22996092
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-10",
+    "downloads": 23021869
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-11",
+    "downloads": 20879572
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-12",
+    "downloads": 13306498
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-13",
+    "downloads": 12808154
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-14",
+    "downloads": 21555546
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-15",
+    "downloads": 23326247
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-16",
+    "downloads": 22700901
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-17",
+    "downloads": 23192591
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-18",
+    "downloads": 22531185
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-19",
+    "downloads": 14048303
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-20",
+    "downloads": 13599416
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-21",
+    "downloads": 21763445
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-22",
+    "downloads": 23502868
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-23",
+    "downloads": 24829410
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-24",
+    "downloads": 24479217
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-25",
+    "downloads": 22196694
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-26",
+    "downloads": 14616066
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-27",
+    "downloads": 15180402
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-28",
+    "downloads": 23642878
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-29",
+    "downloads": 26047437
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-09-30",
+    "downloads": 24951536
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-01",
+    "downloads": 25235956
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-02",
+    "downloads": 23348947
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-03",
+    "downloads": 15560290
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-04",
+    "downloads": 16128103
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-05",
+    "downloads": 24166030
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-06",
+    "downloads": 26704853
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-07",
+    "downloads": 26087939
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-08",
+    "downloads": 26338959
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-09",
+    "downloads": 24250927
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-10",
+    "downloads": 16204912
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-11",
+    "downloads": 16541781
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-12",
+    "downloads": 24091217
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-13",
+    "downloads": 26788735
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-14",
+    "downloads": 28250319
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-15",
+    "downloads": 28402751
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-16",
+    "downloads": 25879172
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-17",
+    "downloads": 16581914
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-18",
+    "downloads": 16875007
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-19",
+    "downloads": 26403822
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-20",
+    "downloads": 28606246
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-21",
+    "downloads": 29614442
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-22",
+    "downloads": 30300541
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-23",
+    "downloads": 27684925
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-24",
+    "downloads": 17383641
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-25",
+    "downloads": 17598160
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-26",
+    "downloads": 27312687
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-27",
+    "downloads": 28419877
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-28",
+    "downloads": 30723407
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-29",
+    "downloads": 29499713
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-30",
+    "downloads": 27161202
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-10-31",
+    "downloads": 18336713
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-01",
+    "downloads": 19389852
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-02",
+    "downloads": 29532484
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-03",
+    "downloads": 32084140
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-04",
+    "downloads": 32278402
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-05",
+    "downloads": 32638306
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-06",
+    "downloads": 29215034
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-07",
+    "downloads": 19341189
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-08",
+    "downloads": 18876957
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-09",
+    "downloads": 28864617
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-10",
+    "downloads": 31299474
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-11",
+    "downloads": 31374770
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-12",
+    "downloads": 30621733
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-13",
+    "downloads": 29279151
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-14",
+    "downloads": 20639061
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-15",
+    "downloads": 19888082
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-16",
+    "downloads": 30535514
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-17",
+    "downloads": 32600765
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-18",
+    "downloads": 32157496
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-19",
+    "downloads": 31375766
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-20",
+    "downloads": 28379391
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-21",
+    "downloads": 20345375
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-22",
+    "downloads": 20502825
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-23",
+    "downloads": 32271326
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-24",
+    "downloads": 31681384
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-25",
+    "downloads": 30910408
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-26",
+    "downloads": 27730050
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-27",
+    "downloads": 25683608
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-28",
+    "downloads": 20015536
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-29",
+    "downloads": 20942707
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-11-30",
+    "downloads": 32036032
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-01",
+    "downloads": 34087821
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-02",
+    "downloads": 34818561
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-03",
+    "downloads": 34187632
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-04",
+    "downloads": 33460635
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-05",
+    "downloads": 23014809
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-06",
+    "downloads": 22584107
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-07",
+    "downloads": 33824120
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-08",
+    "downloads": 34093085
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-09",
+    "downloads": 34014381
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-10",
+    "downloads": 34552456
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-11",
+    "downloads": 32023868
+   },
+   {
+    "category": "without_mirrors",
+    "date": "2026-12-12",
+    "downloads": 22705244
+   }
+  ],
+  "package": "httpcore",
+  "type": "overall_downloads"
+ },
+ "fetched_at": "2026-12-13T13:05:03+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypistats.org/api/packages/httpcore/overall?mirrors=false"
+ },
+ "status": 200
+}

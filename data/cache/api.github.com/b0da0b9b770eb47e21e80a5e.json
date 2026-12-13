@@ -1,0 +1,14 @@
+{
+ "data": {
+  "archived": false,
+  "full_name": "python-trio/sniffio",
+  "pushed_at": "2026-03-06T12:22:18Z"
+ },
+ "fetched_at": "2026-12-13T13:05:53+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.github.com/repos/python-trio/sniffio"
+ },
+ "status": 200
+}

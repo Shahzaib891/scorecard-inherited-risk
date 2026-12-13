@@ -1,0 +1,14 @@
+{
+ "data": [
+  {
+   "date": "2026-09-27T07:00:22Z"
+  }
+ ],
+ "fetched_at": "2026-12-13T13:05:28+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.github.com/repos/pygments/pygments/commits?per_page=1"
+ },
+ "status": 200
+}

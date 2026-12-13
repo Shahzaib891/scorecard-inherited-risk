@@ -10,6 +10,9 @@ venv/
 .claude/
 CLAUDE.md
 
+# Local drafts, never published from this repository
+drafts/
+
 # Editors / OS
 .vscode/
 .idea/

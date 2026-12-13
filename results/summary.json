@@ -1,0 +1,837 @@
+{
+  "run": {
+    "tool_version": "0.1.0",
+    "generated_at": "2026-12-13T10:41:58+00:00",
+    "data_collected_from": "2026-12-13T10:33:36+00:00",
+    "data_collected_to": "2026-12-13T10:41:27+00:00",
+    "sample_rule": {
+      "source": "https://hugovk.dev/top-pypi-packages/top-pypi-packages.min.json",
+      "source_snapshot": "2026-12-01 06:58:41",
+      "candidate_pool": 300,
+      "per_domain": 4,
+      "domains": {
+        "ml": [
+          "Topic :: Scientific/Engineering :: Artificial Intelligence"
+        ],
+        "security": [
+          "Topic :: Security"
+        ],
+        "web": [
+          "Framework :: Django",
+          "Framework :: Flask",
+          "Framework :: FastAPI",
+          "Topic :: Internet :: WWW/HTTP :: WSGI",
+          "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+          "Topic :: Internet :: WWW/HTTP :: Dynamic Content"
+        ],
+        "data": [
+          "Topic :: Scientific/Engineering",
+          "Topic :: Database"
+        ],
+        "devtools": [
+          "Topic :: Software Development :: Build Tools",
+          "Topic :: Software Development :: Testing",
+          "Topic :: Software Development :: Libraries :: Application Frameworks"
+        ]
+      },
+      "excluded_prefixes": [
+        "types-"
+      ],
+      "version_policy": "deps.dev default version at selection time"
+    },
+    "sample_selected_at": "2026-12-13T10:33:18+00:00",
+    "sample_size": 20,
+    "network_calls": 0,
+    "cache_hits": 588
+  },
+  "note": "Only public advisories from OSV.dev are reported. Scores are point-in-time OpenSSF Scorecard results and describe repository practices, not the people who maintain them.",
+  "q2_hidden_dependency_risk": {
+    "sample_tiers": {
+      "good": 7,
+      "moderate": 12,
+      "unscored": 1
+    },
+    "well_scored": {
+      "packages": 7,
+      "inherit_any_risk": 3,
+      "share_inherit_any_risk": 0.429,
+      "via_direct_dependency": 1,
+      "only_via_transitive": 2,
+      "with_vulnerable_dependency": 0,
+      "with_low_score_dependency": 0,
+      "with_critical_check_dependency": 3,
+      "with_unscored_dependency": 4,
+      "with_vulnerable_floor_dependency": 4,
+      "median_dependencies": 4,
+      "dependency_edges": 33,
+      "risky_dependency_edges": 3
+    },
+    "all_packages": {
+      "packages": 20,
+      "inherit_any_risk": 7,
+      "share_inherit_any_risk": 0.35,
+      "via_direct_dependency": 3,
+      "only_via_transitive": 4,
+      "with_vulnerable_dependency": 0,
+      "with_low_score_dependency": 1,
+      "with_critical_check_dependency": 7,
+      "with_unscored_dependency": 9,
+      "with_vulnerable_floor_dependency": 12,
+      "median_dependencies": 4.0,
+      "dependency_edges": 122,
+      "risky_dependency_edges": 11
+    }
+  },
+  "q3_shared_weak_points": [
+    {
+      "dependency": "h11",
+      "repo": "github.com/python-hyper/h11",
+      "scorecard_overall": 4.4,
+      "packages_affected": 3,
+      "share_of_sample": 0.15,
+      "direct_for": 0,
+      "risk_reasons": [
+        "critical_check"
+      ],
+      "advisories_and_critical_checks": [
+        "Maintained"
+      ],
+      "failing_checks": [
+        "CII-Best-Practices",
+        "Maintained",
+        "Pinned-Dependencies",
+        "SAST",
+        "Security-Policy",
+        "Token-Permissions"
+      ],
+      "packages": [
+        "huggingface-hub",
+        "langchain-core",
+        "tokenizers"
+      ]
+    },
+    {
+      "dependency": "pygments",
+      "repo": "github.com/pygments/pygments",
+      "scorecard_overall": 5.2,
+      "packages_affected": 3,
+      "share_of_sample": 0.15,
+      "direct_for": 1,
+      "risk_reasons": [
+        "critical_check"
+      ],
+      "advisories_and_critical_checks": [
+        "Maintained"
+      ],
+      "failing_checks": [
+        "Branch-Protection",
+        "CII-Best-Practices",
+        "Maintained",
+        "Pinned-Dependencies",
+        "SAST",
+        "Security-Policy"
+      ],
+      "packages": [
+        "pytest",
+        "pytest-asyncio",
+        "typer"
+      ]
+    },
+    {
+      "dependency": "httpcore",
+      "repo": "github.com/encode/httpcore",
+      "scorecard_overall": 4.7,
+      "packages_affected": 1,
+      "share_of_sample": 0.05,
+      "direct_for": 0,
+      "risk_reasons": [
+        "critical_check"
+      ],
+      "advisories_and_critical_checks": [
+        "Maintained"
+      ],
+      "failing_checks": [
+        "CII-Best-Practices",
+        "Maintained",
+        "Pinned-Dependencies",
+        "SAST",
+        "Security-Policy",
+        "Token-Permissions"
+      ],
+      "packages": [
+        "langchain-core"
+      ]
+    },
+    {
+      "dependency": "mdurl",
+      "repo": "github.com/executablebooks/mdurl",
+      "scorecard_overall": 3.4,
+      "packages_affected": 1,
+      "share_of_sample": 0.05,
+      "direct_for": 0,
+      "risk_reasons": [
+        "critical_check",
+        "low_score"
+      ],
+      "advisories_and_critical_checks": [
+        "Maintained"
+      ],
+      "failing_checks": [
+        "Branch-Protection",
+        "CII-Best-Practices",
+        "Code-Review",
+        "Maintained",
+        "Pinned-Dependencies",
+        "SAST",
+        "Security-Policy",
+        "Token-Permissions"
+      ],
+      "packages": [
+        "typer"
+      ]
+    },
+    {
+      "dependency": "shellingham",
+      "repo": "github.com/sarugaku/shellingham",
+      "scorecard_overall": 3.3,
+      "packages_affected": 1,
+      "share_of_sample": 0.05,
+      "direct_for": 1,
+      "risk_reasons": [
+        "critical_check",
+        "low_score"
+      ],
+      "advisories_and_critical_checks": [
+        "Maintained"
+      ],
+      "failing_checks": [
+        "Branch-Protection",
+        "CII-Best-Practices",
+        "Fuzzing",
+        "Maintained",
+        "Pinned-Dependencies",
+        "SAST",
+        "Security-Policy",
+        "Token-Permissions"
+      ],
+      "packages": [
+        "typer"
+      ]
+    },
+    {
+      "dependency": "sniffio",
+      "repo": "github.com/python-trio/sniffio",
+      "scorecard_overall": 4.0,
+      "packages_affected": 1,
+      "share_of_sample": 0.05,
+      "direct_for": 0,
+      "risk_reasons": [
+        "critical_check"
+      ],
+      "advisories_and_critical_checks": [
+        "Maintained"
+      ],
+      "failing_checks": [
+        "CII-Best-Practices",
+        "Fuzzing",
+        "Maintained",
+        "Pinned-Dependencies",
+        "SAST",
+        "Security-Policy",
+        "Token-Permissions"
+      ],
+      "packages": [
+        "langchain-core"
+      ]
+    },
+    {
+      "dependency": "trove-classifiers",
+      "repo": "github.com/pypa/trove-classifiers",
+      "scorecard_overall": 4.6,
+      "packages_affected": 1,
+      "share_of_sample": 0.05,
+      "direct_for": 1,
+      "risk_reasons": [
+        "critical_check"
+      ],
+      "advisories_and_critical_checks": [
+        "Maintained"
+      ],
+      "failing_checks": [
+        "CII-Best-Practices",
+        "Fuzzing",
+        "Maintained",
+        "Pinned-Dependencies",
+        "SAST",
+        "Security-Policy",
+        "Token-Permissions"
+      ],
+      "packages": [
+        "hatchling"
+      ]
+    }
+  ],
+  "q1_common_check_gaps": [
+    {
+      "check": "CII-Best-Practices",
+      "evaluated_repos": 52,
+      "failing_repos": 47,
+      "failing_share": 0.904,
+      "inconclusive_repos": 0,
+      "fix_effort": "medium"
+    },
+    {
+      "check": "Branch-Protection",
+      "evaluated_repos": 32,
+      "failing_repos": 25,
+      "failing_share": 0.781,
+      "inconclusive_repos": 20,
+      "fix_effort": "low"
+    },
+    {
+      "check": "SAST",
+      "evaluated_repos": 51,
+      "failing_repos": 39,
+      "failing_share": 0.765,
+      "inconclusive_repos": 1,
+      "fix_effort": "medium"
+    },
+    {
+      "check": "Signed-Releases",
+      "evaluated_repos": 17,
+      "failing_repos": 11,
+      "failing_share": 0.647,
+      "inconclusive_repos": 35,
+      "fix_effort": "medium"
+    },
+    {
+      "check": "Pinned-Dependencies",
+      "evaluated_repos": 51,
+      "failing_repos": 30,
+      "failing_share": 0.588,
+      "inconclusive_repos": 1,
+      "fix_effort": "medium"
+    },
+    {
+      "check": "Token-Permissions",
+      "evaluated_repos": 51,
+      "failing_repos": 25,
+      "failing_share": 0.49,
+      "inconclusive_repos": 1,
+      "fix_effort": "low"
+    },
+    {
+      "check": "Fuzzing",
+      "evaluated_repos": 52,
+      "failing_repos": 22,
+      "failing_share": 0.423,
+      "inconclusive_repos": 0,
+      "fix_effort": "high"
+    },
+    {
+      "check": "Security-Policy",
+      "evaluated_repos": 52,
+      "failing_repos": 22,
+      "failing_share": 0.423,
+      "inconclusive_repos": 0,
+      "fix_effort": "low"
+    },
+    {
+      "check": "Code-Review",
+      "evaluated_repos": 52,
+      "failing_repos": 20,
+      "failing_share": 0.385,
+      "inconclusive_repos": 0,
+      "fix_effort": "high"
+    },
+    {
+      "check": "Maintained",
+      "evaluated_repos": 52,
+      "failing_repos": 14,
+      "failing_share": 0.269,
+      "inconclusive_repos": 0,
+      "fix_effort": "high"
+    },
+    {
+      "check": "Vulnerabilities",
+      "evaluated_repos": 6,
+      "failing_repos": 1,
+      "failing_share": 0.167,
+      "inconclusive_repos": 0,
+      "fix_effort": "medium"
+    },
+    {
+      "check": "Binary-Artifacts",
+      "evaluated_repos": 52,
+      "failing_repos": 1,
+      "failing_share": 0.019,
+      "inconclusive_repos": 0,
+      "fix_effort": "medium"
+    },
+    {
+      "check": "CI-Tests",
+      "evaluated_repos": 6,
+      "failing_repos": 0,
+      "failing_share": 0.0,
+      "inconclusive_repos": 0,
+      "fix_effort": "medium"
+    },
+    {
+      "check": "Contributors",
+      "evaluated_repos": 6,
+      "failing_repos": 0,
+      "failing_share": 0.0,
+      "inconclusive_repos": 0,
+      "fix_effort": "high"
+    },
+    {
+      "check": "Dangerous-Workflow",
+      "evaluated_repos": 51,
+      "failing_repos": 0,
+      "failing_share": 0.0,
+      "inconclusive_repos": 1,
+      "fix_effort": "low"
+    },
+    {
+      "check": "Dependency-Update-Tool",
+      "evaluated_repos": 6,
+      "failing_repos": 0,
+      "failing_share": 0.0,
+      "inconclusive_repos": 0,
+      "fix_effort": "low"
+    },
+    {
+      "check": "License",
+      "evaluated_repos": 52,
+      "failing_repos": 0,
+      "failing_share": 0.0,
+      "inconclusive_repos": 0,
+      "fix_effort": "low"
+    },
+    {
+      "check": "Packaging",
+      "evaluated_repos": 28,
+      "failing_repos": 0,
+      "failing_share": 0.0,
+      "inconclusive_repos": 24,
+      "fix_effort": "medium"
+    }
+  ],
+  "permissive_version_floors": {
+    "dependency_edges": 31,
+    "share_of_edges": 0.254,
+    "unique_dependencies": 18,
+    "edges_without_lower_bound": 1,
+    "by_dependency": [
+      {
+        "dependency": "anyio",
+        "packages_affected": 4,
+        "lowest_allowed_versions": [
+          "4.1.0",
+          "4.10.0"
+        ],
+        "max_advisories": 2,
+        "packages": [
+          "fastapi",
+          "huggingface-hub",
+          "langchain-core",
+          "tokenizers"
+        ]
+      },
+      {
+        "dependency": "httpx2",
+        "packages_affected": 3,
+        "lowest_allowed_versions": [
+          "2.0.0"
+        ],
+        "max_advisories": 3,
+        "packages": [
+          "huggingface-hub",
+          "langchain-core",
+          "tokenizers"
+        ]
+      },
+      {
+        "dependency": "pygments",
+        "packages_affected": 3,
+        "lowest_allowed_versions": [
+          "2.13.0",
+          "2.15.0"
+        ],
+        "max_advisories": 2,
+        "packages": [
+          "pytest",
+          "pytest-asyncio",
+          "typer"
+        ]
+      },
+      {
+        "dependency": "pyyaml",
+        "packages_affected": 3,
+        "lowest_allowed_versions": [
+          "5.1.0",
+          "5.3.0"
+        ],
+        "max_advisories": 3,
+        "packages": [
+          "huggingface-hub",
+          "langchain-core",
+          "tokenizers"
+        ]
+      },
+      {
+        "dependency": "cryptography",
+        "packages_affected": 2,
+        "lowest_allowed_versions": [
+          "45.0.1",
+          "49.0.0"
+        ],
+        "max_advisories": 7,
+        "packages": [
+          "authlib",
+          "pyopenssl"
+        ]
+      },
+      {
+        "dependency": "filelock",
+        "packages_affected": 2,
+        "lowest_allowed_versions": [
+          "3.10.0"
+        ],
+        "max_advisories": 30,
+        "packages": [
+          "huggingface-hub",
+          "tokenizers"
+        ]
+      },
+      {
+        "dependency": "fsspec",
+        "packages_affected": 2,
+        "lowest_allowed_versions": [
+          "2023.5.0"
+        ],
+        "max_advisories": 1,
+        "packages": [
+          "huggingface-hub",
+          "tokenizers"
+        ]
+      },
+      {
+        "dependency": "tqdm",
+        "packages_affected": 2,
+        "lowest_allowed_versions": [
+          "4.42.1"
+        ],
+        "max_advisories": 1,
+        "packages": [
+          "huggingface-hub",
+          "tokenizers"
+        ]
+      },
+      {
+        "dependency": "idna",
+        "packages_affected": 1,
+        "lowest_allowed_versions": [
+          "2.8.0"
+        ],
+        "max_advisories": 2,
+        "packages": [
+          "fastapi"
+        ]
+      },
+      {
+        "dependency": "joserfc",
+        "packages_affected": 1,
+        "lowest_allowed_versions": [
+          "1.6.8"
+        ],
+        "max_advisories": 2,
+        "packages": [
+          "authlib"
+        ]
+      },
+      {
+        "dependency": "mako",
+        "packages_affected": 1,
+        "lowest_allowed_versions": [
+          "0.1.0"
+        ],
+        "max_advisories": 5,
+        "packages": [
+          "alembic"
+        ]
+      },
+      {
+        "dependency": "numpy",
+        "packages_affected": 1,
+        "lowest_allowed_versions": [
+          "1.21.6"
+        ],
+        "max_advisories": 1,
+        "packages": [
+          "onnxruntime"
+        ]
+      },
+      {
+        "dependency": "opentelemetry-api",
+        "packages_affected": 1,
+        "lowest_allowed_versions": [
+          "1.44.0"
+        ],
+        "max_advisories": 2,
+        "packages": [
+          "fastapi"
+        ]
+      },
+      {
+        "dependency": "protobuf",
+        "packages_affected": 1,
+        "lowest_allowed_versions": [
+          "4.25.8"
+        ],
+        "max_advisories": 1,
+        "packages": [
+          "onnxruntime"
+        ]
+      },
+      {
+        "dependency": "pyasn1",
+        "packages_affected": 1,
+        "lowest_allowed_versions": [
+          "0.1.3"
+        ],
+        "max_advisories": 7,
+        "packages": [
+          "rsa"
+        ]
+      },
+      {
+        "dependency": "pytest",
+        "packages_affected": 1,
+        "lowest_allowed_versions": [
+          "8.4.0"
+        ],
+        "max_advisories": 1,
+        "packages": [
+          "pytest-asyncio"
+        ]
+      },
+      {
+        "dependency": "requests",
+        "packages_affected": 1,
+        "lowest_allowed_versions": [
+          "2.0.1"
+        ],
+        "max_advisories": 7,
+        "packages": [
+          "langchain-core"
+        ]
+      },
+      {
+        "dependency": "urllib3",
+        "packages_affected": 1,
+        "lowest_allowed_versions": [
+          "1.26.0"
+        ],
+        "max_advisories": 12,
+        "packages": [
+          "langchain-core"
+        ]
+      }
+    ]
+  },
+  "missing_data": {
+    "unique_dependencies": 65,
+    "unscored_unique_dependencies": 12,
+    "unscored_share_unique": 0.185,
+    "unscored_reasons": {
+      "repo_not_scored": 11,
+      "no_repo_mapping": 1
+    },
+    "unscored_dependency_edges": 21,
+    "unscored_share_edges": 0.172,
+    "unscored_dependencies": [
+      "annotated-doc",
+      "hf-xet",
+      "httpcore2",
+      "httpx2",
+      "iniconfig",
+      "joserfc",
+      "langchain-protocol",
+      "langsmith",
+      "meteorjson",
+      "protobuf",
+      "typing-inspection",
+      "uuid-utils"
+    ],
+    "repo_mapping_provenance": {
+      "UNVERIFIED_METADATA": 64,
+      "none": 1
+    }
+  },
+  "depth": {
+    "edges_by_depth": {
+      "1": 62,
+      "2": 46,
+      "3": 13,
+      "4": 1
+    },
+    "risky_edges_by_depth": {
+      "1": 3,
+      "2": 4,
+      "3": 3,
+      "4": 1
+    },
+    "max_depth": 4,
+    "share_of_risky_edges_transitive": 0.727
+  },
+  "sensitivity": [
+    {
+      "good_at_least": 6.0,
+      "low_below": 3.0,
+      "well_scored_packages": 12,
+      "inherit_any_risk": 4,
+      "share_inherit_any_risk": 0.333,
+      "with_low_score_dependency": 0
+    },
+    {
+      "good_at_least": 6.0,
+      "low_below": 4.0,
+      "well_scored_packages": 12,
+      "inherit_any_risk": 4,
+      "share_inherit_any_risk": 0.333,
+      "with_low_score_dependency": 1
+    },
+    {
+      "good_at_least": 6.0,
+      "low_below": 5.0,
+      "well_scored_packages": 12,
+      "inherit_any_risk": 5,
+      "share_inherit_any_risk": 0.417,
+      "with_low_score_dependency": 3
+    },
+    {
+      "good_at_least": 7.0,
+      "low_below": 3.0,
+      "well_scored_packages": 7,
+      "inherit_any_risk": 3,
+      "share_inherit_any_risk": 0.429,
+      "with_low_score_dependency": 0
+    },
+    {
+      "good_at_least": 7.0,
+      "low_below": 4.0,
+      "well_scored_packages": 7,
+      "inherit_any_risk": 3,
+      "share_inherit_any_risk": 0.429,
+      "with_low_score_dependency": 0
+    },
+    {
+      "good_at_least": 7.0,
+      "low_below": 5.0,
+      "well_scored_packages": 7,
+      "inherit_any_risk": 3,
+      "share_inherit_any_risk": 0.429,
+      "with_low_score_dependency": 1
+    },
+    {
+      "good_at_least": 8.0,
+      "low_below": 3.0,
+      "well_scored_packages": 1,
+      "inherit_any_risk": 0,
+      "share_inherit_any_risk": 0.0,
+      "with_low_score_dependency": 0
+    },
+    {
+      "good_at_least": 8.0,
+      "low_below": 4.0,
+      "well_scored_packages": 1,
+      "inherit_any_risk": 0,
+      "share_inherit_any_risk": 0.0,
+      "with_low_score_dependency": 0
+    },
+    {
+      "good_at_least": 8.0,
+      "low_below": 5.0,
+      "well_scored_packages": 1,
+      "inherit_any_risk": 0,
+      "share_inherit_any_risk": 0.0,
+      "with_low_score_dependency": 0
+    }
+  ],
+  "critical_check_sensitivity": [
+    {
+      "variant": "all critical checks",
+      "critical_checks": [
+        "Dangerous-Workflow",
+        "Maintained"
+      ],
+      "well_scored_packages": 7,
+      "inherit_any_risk": 3,
+      "share_inherit_any_risk": 0.429
+    },
+    {
+      "variant": "without Dangerous-Workflow",
+      "critical_checks": [
+        "Maintained"
+      ],
+      "well_scored_packages": 7,
+      "inherit_any_risk": 3,
+      "share_inherit_any_risk": 0.429
+    },
+    {
+      "variant": "without Maintained",
+      "critical_checks": [
+        "Dangerous-Workflow"
+      ],
+      "well_scored_packages": 7,
+      "inherit_any_risk": 0,
+      "share_inherit_any_risk": 0.0
+    },
+    {
+      "variant": "no critical checks",
+      "critical_checks": [],
+      "well_scored_packages": 7,
+      "inherit_any_risk": 0,
+      "share_inherit_any_risk": 0.0
+    }
+  ],
+  "scorecard_coverage": {
+    "repositories": 76,
+    "scorecard_api": 58,
+    "depsdev": 58,
+    "either": 60,
+    "primary": "scorecard-api",
+    "fallback": "deps.dev",
+    "filled_by_fallback": 2,
+    "recovered_via_former_name": 6,
+    "scored_total": 66
+  },
+  "scorecard_dates": {
+    "oldest": "2026-08-24",
+    "newest": "2026-12-13",
+    "results_by_source": {
+      "scorecard-api": 64,
+      "deps.dev": 2
+    }
+  },
+  "thresholds": {
+    "good_overall": 7.0,
+    "low_overall": 4.0,
+    "check_fail_at_or_below": 4,
+    "critical_checks": [
+      "Dangerous-Workflow",
+      "Maintained"
+    ],
+    "sensitivity_good": [
+      6.0,
+      7.0,
+      8.0
+    ],
+    "sensitivity_low": [
+      3.0,
+      4.0,
+      5.0
+    ]
+  }
+}

@@ -59,6 +59,9 @@ h3 {font-size: 1.1rem !important;}
 [data-testid="stMetric"] {background: #ffffff;}
 [data-testid="stMetricValue"] {font-size: 1.7rem;}
 [data-testid="stMetricLabel"] p {font-size: 0.85rem; color: #5f6368;}
+[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] * {
+    white-space: normal !important; overflow: visible !important; text-overflow: clip !important;}
+[data-testid="stMetricDelta"] {font-size: 0.8rem;}
 .lede {font-size: 1.05rem; line-height: 1.6; color: #2b2b2b; max-width: 60rem;}
 .badge {display: inline-block; padding: 0.1rem 0.55rem; border-radius: 999px;
         font-size: 0.8rem; font-weight: 600; border: 1px solid; margin-right: 0.3rem;}
@@ -122,6 +125,11 @@ def style(fig: go.Figure, height: int, legend: bool = True) -> go.Figure:
     return fig
 
 
+def kpi(col, label: str, value, note: str | None = None, help: str | None = None) -> None:
+    """A bordered metric tile. ``note`` is context text, never shown as an up/down change."""
+    col.metric(label, value, note, delta_color="off", delta_arrow="off", border=True, help=help)
+
+
 def show(fig: go.Figure) -> None:
     st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
 
@@ -150,28 +158,33 @@ def overview(d: Data) -> None:
         f" {well['inherit_any_risk']} of {well['packages']} well-scored packages depend on a"
         " flagged package, mostly through dependencies they never declare. Every one of"
         " those flags is Scorecard's 90-day <i>Maintained</i> check on a library that"
-        " longer-term signals describe as likely finished, so the risk is real to"
-        " measure but small in substance.",
+        " longer-term signals describe as likely finished. In this sample, the inherited"
+        " risk is mostly a property of the metric.",
     )
 
-    cols = st.columns(5)
-    cols[0].metric("Well-scored packages inheriting a flag",
-                   f"{well['inherit_any_risk']} / {well['packages']}", border=True,
-                   help="Packages with overall Scorecard >= 7 that have at least one dependency"
-                   " with a known vulnerability, a low score (< 4) or a critical check at 0.")
-    cols[1].metric("...if 'likely finished' libraries are not flagged",
-                   f"{adjusted['inherit_risk_if_finished_not_counted']} / {adjusted['packages']}",
-                   border=True, help="See the Hidden risk page: Is Maintained = 0 a risk?")
     risky_links = sum(depth["risky_edges_by_depth"].values())
-    cols[2].metric("Flagged links that are transitive",
-                   pct(depth["share_of_risky_edges_transitive"]), border=True,
-                   help=f"Of {risky_links} flagged package-to-dependency links, the share below"
-                   " depth 1. A small number: read it as 'most', not as a precise rate.")
-    cols[3].metric("Dependencies with no Scorecard data", pct(missing["unscored_share_unique"], 1),
-                   border=True, help="Reported as 'unscored', never treated as safe.")
-    cols[4].metric("Version ranges allowing a vulnerable release",
-                   pct(floors["share_of_edges"]), border=True,
-                   help="Informational: the resolved versions are not affected.")
+    transitive = sum(v for k, v in depth["risky_edges_by_depth"].items() if int(k) > 1)
+    cols = st.columns(5)
+    kpi(cols[0], "Well-scored, inherit a flag", f"{well['inherit_any_risk']} / {well['packages']}",
+        "all flags counted",
+        help="Packages with overall Scorecard >= 7 that have at least one dependency with a"
+        " known vulnerability, a low score (< 4) or a critical check at 0.")
+    kpi(cols[1], "Well-scored, inherit a flag",
+        f"{adjusted['inherit_risk_if_finished_not_counted']} / {adjusted['packages']}",
+        "finished libs excluded",
+        help="Maintained = 0 is not counted for dependencies that longer-term signals classify"
+        " as likely stable/finished. See Hidden risk.")
+    kpi(cols[2], "Flagged links, transitive", f"{transitive} / {risky_links}",
+        pct(depth["share_of_risky_edges_transitive"]),
+        help="Flagged package-to-dependency links below depth 1.")
+    kpi(cols[3], "Dependencies unscored",
+        f"{missing['unscored_unique_dependencies']} / {missing['unique_dependencies']}",
+        pct(missing["unscored_share_unique"], 1),
+        help="No repository or no Scorecard result. Reported as unknown, never as safe.")
+    kpi(cols[4], "Ranges allow a vulnerable release",
+        f"{floors['dependency_edges']} / {sum(s['depth']['edges_by_depth'].values())}",
+        pct(floors["share_of_edges"]),
+        help="Informational: the resolved (newest) versions are not affected.")
 
     st.subheader("Each sampled package, by its own Scorecard score")
     st.caption("Packages at or above the dashed line count as well-scored. Red bars have at"
@@ -249,12 +262,12 @@ def hidden_risk(d: Data) -> None:
     default = s["q2_hidden_dependency_risk"]["well_scored"]
 
     cols = st.columns(3)
-    cols[0].metric("Well-scored packages", len(result.well_scored), border=True)
-    cols[1].metric("...that inherit at least one flag",
-                   f"{len(result.inheriting)} / {len(result.well_scored)}",
-                   f"{len(result.inheriting) - default['inherit_any_risk']:+d} vs published",
-                   delta_color="off", border=True)
-    cols[2].metric("Share", pct(result.share), border=True)
+    kpi(cols[0], "Well-scored packages", len(result.well_scored),
+        f"published: {default['packages']}")
+    kpi(cols[1], "...that inherit at least one flag",
+        f"{len(result.inheriting)} / {len(result.well_scored)}",
+        f"published: {default['inherit_any_risk']} / {default['packages']}")
+    kpi(cols[2], "Share", pct(result.share), f"published: {pct(default['share_inherit_any_risk'])}")
 
     if result.inheriting:
         path_of = {(r["package"], r["dependency"]): r for r in records}
@@ -288,7 +301,7 @@ def hidden_risk(d: Data) -> None:
                 hovertemplate="Depth %{x}: %{y} flagged links<extra></extra>")
     fig.update_layout(barmode="stack")
     fig.update_xaxes(title="Depth", dtick=1)
-    fig.update_yaxes(title="Links")
+    fig.update_yaxes(title="Links", range=[0, by_depth["links"].max() * 1.15])
     show(style(fig, 300))
     st.caption(f"{pct(s['depth']['share_of_risky_edges_transitive'])} of flagged links are"
                " transitive: they never appear in the package's own requirements.")
@@ -312,14 +325,12 @@ def maintained_review(d: Data) -> None:
     for col, (key, label) in zip(cols, (("well_scored", "Well-scored packages"),
                                         ("all_packages", "All packages"))):
         block = adjusted[key]
-        col.metric(f"{label} inheriting a flag",
-                   f"{block['inherit_risk_if_finished_not_counted']} / {block['packages']}",
-                   f"from {block['inherit_any_risk']} when every Maintained flag counts",
-                   delta_color="off", border=True)
+        kpi(col, f"{label} inheriting a flag",
+            f"{block['inherit_risk_if_finished_not_counted']} / {block['packages']}",
+            f"{block['inherit_any_risk']} when every Maintained flag counts")
     counts = review["assessments"]
-    cols[2].metric("Dependencies reviewed", review["dependencies_reviewed"],
-                   ", ".join(f"{v} {k}" for k, v in counts.items()), delta_color="off",
-                   border=True)
+    kpi(cols[2], "Dependencies reviewed", review["dependencies_reviewed"],
+        ", ".join(f"{v} {k}" for k, v in counts.items()))
 
     grid = pd.DataFrame(review.get("rule_sensitivity", []))
     if not grid.empty:
@@ -360,7 +371,8 @@ def maintained_review(d: Data) -> None:
             c[4].markdown("<span class='note'>Downloads, 90 d vs prior</span><br>"
                           + ("n/a" if change is None else f"{change:+.0%}"),
                           unsafe_allow_html=True)
-            st.caption(row["explanation"])
+            st.caption("No warning signs; all four stability conditions hold."
+                       if row["assessment"] == "likely stable/finished" else row["explanation"])
 
 
 def version_ranges(d: Data) -> None:
@@ -394,7 +406,8 @@ def shared_weak_points(d: Data) -> None:
     assessments = {r["dependency"]: r["assessment"]
                    for r in s["maintained_zero_review"]["dependencies"]}
     shared["why"] = shared.apply(
-        lambda r: ", ".join(r["advisories_and_critical_checks"])
+        lambda r: ", ".join(f"{c} = 0" if c in s["thresholds"]["critical_checks"] else c
+                            for c in r["advisories_and_critical_checks"])
         + (f", overall {r['scorecard_overall']:.1f}" if "low_score" in r["risk_reasons"] else ""),
         axis=1)
     shared = shared.sort_values(["packages_affected", "dependency"], ascending=[True, False])
@@ -412,26 +425,29 @@ def shared_weak_points(d: Data) -> None:
     table = table.assign(
         maintenance=table["dependency"].map(assessments).fillna(""),
         packages=table["packages"].apply(", ".join),
-        failing_checks=table["failing_checks"].apply(", ".join),
-    )[["dependency", "repo", "scorecard_overall", "packages_affected", "direct_for", "why",
-       "maintenance", "packages", "failing_checks"]]
+    )[["dependency", "scorecard_overall", "why", "maintenance", "packages", "direct_for"]]
     st.dataframe(table, hide_index=True, width="stretch", column_config={
         "scorecard_overall": st.column_config.NumberColumn("Scorecard", format="%.1f"),
-        "packages_affected": "packages", "direct_for": "declared directly by",
-        "maintenance": "Maintained = 0 review",
+        "why": "flagged for", "maintenance": "Maintained = 0 review",
+        "packages": "sampled packages that use it", "direct_for": "declared directly by",
     })
 
     st.subheader("Shared permissive version ranges")
     floors = pd.DataFrame(s["permissive_version_floors"]["by_dependency"]).head(8)
     floors = floors.sort_values(["packages_affected", "dependency"], ascending=[True, False])
+    versions = floors["lowest_allowed_versions"].apply(", ".join)
     fig = go.Figure(go.Bar(
         x=floors["packages_affected"], y=floors["dependency"], orientation="h",
-        marker_color=BLUE, customdata=floors[["max_advisories"]].assign(
-            v=floors["lowest_allowed_versions"].apply(", ".join)),
+        marker_color=BLUE,
+        text=[f"allows {v} ({n} {'advisory' if n == 1 else 'advisories'})"
+              for v, n in zip(versions, floors["max_advisories"])],
+        textposition="outside", cliponaxis=False,
+        customdata=floors[["max_advisories"]].assign(v=versions),
         hovertemplate="<b>%{y}</b><br>%{x} packages allow %{customdata[1]}"
         " (%{customdata[0]} advisories)<extra></extra>",
     ))
-    fig.update_xaxes(title="Sampled packages whose range allows a vulnerable release", dtick=1)
+    fig.update_xaxes(title="Sampled packages whose range allows a vulnerable release", dtick=1,
+                     range=[0, floors["packages_affected"].max() * 1.6])
     show(style(fig, 60 + 30 * len(floors), legend=False))
 
 
@@ -515,6 +531,8 @@ def dependency_graph(name: str, deps: pd.DataFrame) -> go.Figure:
 
     colors = {"Flagged": STATUS["critical"], "Unscored (no data)": NO_DATA,
               "Not flagged": BLUE}
+    # Edges leave a node to the right, so nodes with children get their label on top.
+    has_children = set(parent.values())
     for label, color in colors.items():
         part = [r for r in rows if status(r) == label]
         if not part:
@@ -523,7 +541,9 @@ def dependency_graph(name: str, deps: pd.DataFrame) -> go.Figure:
             x=[position[r["dependency"]][0] for r in part],
             y=[position[r["dependency"]][1] for r in part],
             mode="markers+text", name=label, text=[r["dependency"] for r in part],
-            textposition="middle right", textfont=dict(size=12, color=INK),
+            textposition=["top center" if r["dependency"] in has_children else "middle right"
+                          for r in part],
+            textfont=dict(size=12, color=INK),
             marker=dict(size=13, color=color, line=dict(color="white", width=2)),
             customdata=[[r["version"], r["scorecard_overall"] or "none", r["path"],
                          r["risk_reasons"].replace(";", ", ") or "none"] for r in part],
@@ -550,7 +570,9 @@ def package_explorer(d: Data) -> None:
     page_header("Package explorer",
                 "Why is a package flagged? Pick a package to see its dependency graph, every"
                 " flag with the chain that leads to it, and Scorecard's own reason.")
-    options = d.packages.sort_values(["inherits_risk", "package"], ascending=[False, True])
+    # Well-scored packages with a flag first: they are the cases Q2 is about.
+    options = d.packages.assign(well=d.packages["tier"] == "good").sort_values(
+        ["inherits_risk", "well", "package"], ascending=[False, False, True])
     flagged = dict(zip(options["package"], options["inherits_risk"]))
     name = st.selectbox(
         "Package", options["package"],
@@ -559,11 +581,11 @@ def package_explorer(d: Data) -> None:
     pkg = d.packages.set_index("package").loc[name]
     score = "unscored" if pd.isna(pkg["scorecard_overall"]) else f"{pkg['scorecard_overall']:.1f}"
     cols = st.columns(4)
-    cols[0].metric("Own Scorecard", score, pkg["tier"], delta_color="off", border=True)
-    cols[1].metric("Direct / transitive dependencies",
-                   f"{pkg['direct_dependencies']} / {pkg['transitive_dependencies']}", border=True)
-    cols[2].metric("Flagged dependencies", int(pkg["risky_dependencies"]), border=True)
-    cols[3].metric("Unscored dependencies", int(pkg["unscored_dependencies"]), border=True)
+    kpi(cols[0], "Own Scorecard", score, pkg["tier"])
+    kpi(cols[1], "Direct / transitive dependencies",
+        f"{pkg['direct_dependencies']} / {pkg['transitive_dependencies']}")
+    kpi(cols[2], "Flagged dependencies", int(pkg["risky_dependencies"]))
+    kpi(cols[3], "Unscored dependencies", int(pkg["unscored_dependencies"]))
     st.caption(f"{name} {pkg['version']} · domain {pkg['domain']} · download rank"
                f" #{pkg['download_rank']} · repository {pkg['repo'] or 'unknown'}"
                + (f" (scored as {pkg['scored_as']})" if isinstance(pkg["scored_as"], str)
@@ -652,13 +674,12 @@ def data_reliability(d: Data) -> None:
 
     st.subheader("Unscored dependencies")
     cols = st.columns(3)
-    cols[0].metric("Unique dependencies unscored",
-                   f"{missing['unscored_unique_dependencies']} / {missing['unique_dependencies']}",
-                   pct(missing["unscored_share_unique"], 1), delta_color="off", border=True)
+    kpi(cols[0], "Unique dependencies unscored",
+        f"{missing['unscored_unique_dependencies']} / {missing['unique_dependencies']}",
+        pct(missing["unscored_share_unique"], 1))
     reasons = missing["unscored_reasons"]
-    cols[1].metric("Repository has no Scorecard result", reasons.get("repo_not_scored", 0),
-                   border=True)
-    cols[2].metric("No repository known", reasons.get("no_repo_mapping", 0), border=True)
+    kpi(cols[1], "Repository has no Scorecard result", reasons.get("repo_not_scored", 0))
+    kpi(cols[2], "No repository known", reasons.get("no_repo_mapping", 0))
     st.caption("Unscored: " + ", ".join(missing["unscored_dependencies"]) + ".")
 
     st.subheader("How reliable are the repository links?")
@@ -722,8 +743,9 @@ def method(d: Data) -> None:
     st.subheader("Does the answer depend on the thresholds?")
     grid = pd.DataFrame(s["sensitivity"])
     pivot = grid.pivot(index="good_at_least", columns="low_below", values="share_inherit_any_risk")
-    labels = grid.assign(label=grid.apply(
-        lambda r: f"{r.inherit_any_risk} / {r.well_scored_packages}", axis=1)).pivot(
+    labels = grid.assign(label=[
+        f"{int(a)} / {int(b)}" for a, b in zip(grid["inherit_any_risk"],
+                                                 grid["well_scored_packages"])]).pivot(
         index="good_at_least", columns="low_below", values="label")
     fig = go.Figure(go.Heatmap(
         z=pivot.values, x=[f"low < {c:g}" for c in pivot.columns],
@@ -736,9 +758,14 @@ def method(d: Data) -> None:
     show(style(fig, 230, legend=False))
     st.caption("Each cell: well-scored packages that inherit a flag / well-scored packages."
                " Darker means a larger share.")
+    st.subheader("Does the answer depend on the critical checks?")
     st.dataframe(pd.DataFrame(s["critical_check_sensitivity"]).drop(columns="critical_checks"),
                  hide_index=True, width="stretch", column_config={
-                     "share_inherit_any_risk": st.column_config.NumberColumn(format="percent")})
+                     "variant": "rule variant",
+                     "well_scored_packages": "well-scored packages",
+                     "inherit_any_risk": "inherit a flag",
+                     "share_inherit_any_risk": st.column_config.NumberColumn(
+                         "share", format="percent")})
 
     st.subheader("Limitations")
     st.markdown(

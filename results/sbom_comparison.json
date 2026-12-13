@@ -1,0 +1,53 @@
+[
+  {
+    "package": "fastapi",
+    "sbom_root_version": "0.168.0",
+    "dependencies_compared": 10,
+    "same_name": 10,
+    "same_name_and_version": 10,
+    "name_agreement": 1.0,
+    "exact_agreement": 1.0,
+    "version_differs": [],
+    "only_in_sbom": [],
+    "only_in_depsdev": [],
+    "installer_tooling": [
+      "pip"
+    ]
+  },
+  {
+    "package": "huggingface-hub",
+    "sbom_root_version": "2.7.0",
+    "dependencies_compared": 15,
+    "same_name": 14,
+    "same_name_and_version": 13,
+    "name_agreement": 0.933,
+    "exact_agreement": 0.867,
+    "version_differs": [
+      "filelock"
+    ],
+    "only_in_sbom": [
+      "colorama"
+    ],
+    "only_in_depsdev": [],
+    "installer_tooling": [
+      "pip"
+    ]
+  },
+  {
+    "package": "pytest",
+    "sbom_root_version": "9.2.0",
+    "dependencies_compared": 5,
+    "same_name": 4,
+    "same_name_and_version": 4,
+    "name_agreement": 0.8,
+    "exact_agreement": 0.8,
+    "version_differs": [],
+    "only_in_sbom": [
+      "colorama"
+    ],
+    "only_in_depsdev": [],
+    "installer_tooling": [
+      "pip"
+    ]
+  }
+]

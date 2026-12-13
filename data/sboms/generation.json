@@ -1,0 +1,11 @@
+﻿{
+    "generated_at":  "2026-12-13T13:43:26Z",
+    "syft_version":  "1.57.2",
+    "python":  "Python 3.13.2",
+    "platform":  "windows",
+    "packages":  [
+                     "pytest==9.2.0",
+                     "fastapi==0.168.0",
+                     "huggingface-hub==2.7.0"
+                 ]
+}

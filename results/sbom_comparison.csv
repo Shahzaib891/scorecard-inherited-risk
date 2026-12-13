@@ -1,0 +1,34 @@
+package,dependency,status,sbom_version,depsdev_version
+fastapi,annotated-doc,match,0.0.7,0.0.7
+fastapi,annotated-types,match,0.8.0,0.8.0
+fastapi,anyio,match,4.16.0,4.16.0
+fastapi,idna,match,3.22,3.22.0
+fastapi,opentelemetry-api,match,1.46.1,1.46.1
+fastapi,pip,installer tooling,24.3.1,
+fastapi,pydantic,match,2.14.4,2.14.4
+fastapi,pydantic-core,match,2.50.5,2.50.5
+fastapi,starlette,match,1.10.0,1.10.0
+fastapi,typing-extensions,match,4.16.0,4.16.0
+fastapi,typing-inspection,match,0.4.5,0.4.5
+huggingface-hub,anyio,match,4.16.0,4.16.0
+huggingface-hub,click,match,8.5.1,8.5.1
+huggingface-hub,colorama,only in SBOM,0.4.6,
+huggingface-hub,filelock,version differs,4.5.3,4.5.1
+huggingface-hub,fsspec,match,2026.9.0,2026.9.0
+huggingface-hub,h11,match,0.16.0,0.16.0
+huggingface-hub,hf-xet,match,1.8.2,1.8.2
+huggingface-hub,httpcore2,match,2.18.1,2.18.1
+huggingface-hub,httpx2,match,2.18.1,2.18.1
+huggingface-hub,idna,match,3.22,3.22.0
+huggingface-hub,packaging,match,26.4,26.4.0
+huggingface-hub,pip,installer tooling,24.3.1,
+huggingface-hub,pyyaml,match,6.0.4,6.0.4
+huggingface-hub,tqdm,match,4.70.1,4.70.1
+huggingface-hub,truststore,match,0.10.5,0.10.5
+huggingface-hub,typing-extensions,match,4.16.0,4.16.0
+pytest,colorama,only in SBOM,0.4.6,
+pytest,iniconfig,match,2.3.1,2.3.1
+pytest,packaging,match,26.4,26.4.0
+pytest,pip,installer tooling,24.3.1,
+pytest,pluggy,match,1.7.0,1.7.0
+pytest,pygments,match,2.21.0,2.21.0

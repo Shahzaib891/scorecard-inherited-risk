@@ -26,6 +26,8 @@ data/sample.json ──► collect ──► enrich ──► analyze ──► 
 | enrich | `enrich.py`, `activity.py` | Scorecard API, deps.dev projects, OSV, GitHub, PyPI, pypistats | scores per repo, advisories per version, version floors, maintenance signals |
 | analyze | `analyze.py` | everything above | tiers, explained findings, answers to Q1-Q3 |
 | report | `report.py` | analysis | `packages.csv`, `dependencies.csv`, `findings.csv`, `summary.json` |
+| SBOM check | `sbom.py` | Syft CycloneDX SBOMs in `data/sboms/`, `dependencies.csv` | `sbom_comparison.csv`, `.json` |
+| what-if | `whatif.py` | the published CSVs | Q2 recomputed for the dashboard's threshold controls (tested against `summary.json`) |
 
 Every HTTP response, including 404s, is cached in `data/cache/` with its URL and
 fetch time. `python -m inherited_risk run --offline` reproduces the results
@@ -208,6 +210,31 @@ almost entirely the "no activity in 90 days" signal applied to mature, widely us
 libraries. I read this as a finding about the metric rather than about the
 packages: a 90-day activity window is a weak proxy for "will a fix ship when
 needed", especially for small libraries that rarely need one.
+
+**Was the rule tuned to the answer?** I wrote this rule after seeing which
+dependencies had `Maintained = 0`, so a fair question is whether the thresholds
+were picked to make the flags disappear. Two checks address that.
+
+First, the thresholds were not fitted to any outcome. They are round numbers,
+and the rule's own structure (any warning sign means abandoned; missing data
+means unclear) works against "finished".
+
+Second, `summary.json → maintained_zero_review.rule_sensitivity` recomputes the
+result for 9 variants of the two thresholds that matter most:
+
+| Minimum stable releases | Release or commit within | Likely finished (of 7) | Well-scored packages still inheriting |
+|---|---|---|---|
+| 5 | 1 / 2 / 3 years | 4 / 6 / 6 | 1 / 0 / 0 of 7 |
+| 10 (default) | 1 / 2 / 3 years | 3 / 5 / 5 | 1 / 0 / 0 of 7 |
+| 20 | 1 / 2 / 3 years | 3 / 4 / 4 | 1 / 1 / 1 of 7 |
+
+In every variant the answer is 0 or 1 of 7, never the 3 of 7 obtained when
+every `Maintained` flag counts. The single remaining package is
+huggingface-hub through h11, which needs either a 2-year activity window or
+fewer than 20 releases to count as finished. Its last release and last commit
+were on 2025-04-24, 598 days before the data was collected. The conclusion
+"mostly a metric effect" therefore holds across reasonable thresholds. The
+exact count does not, and should not be quoted as more precise than "0 or 1".
 
 **Limits of the rule.** Issue counts include issues that are simply feature
 requests; download trends of transitive dependencies follow their parents rather
@@ -471,8 +498,9 @@ that need support, not at people.
 
 Several common failures are low-effort settings or files (Branch-Protection,
 Token-Permissions, Security-Policy), which suggests that templates or tooling help
-could move many dependencies at once. Signed-Releases and Branch-Protection are
-inconclusive for most repositories, so their shares rest on few data points.
+could move many dependencies at once. Signed-Releases is inconclusive for most
+repositories (35 of 52) and Branch-Protection for 20 of 52, so their shares rest
+on fewer data points than the others.
 
 **Trade-offs.** Ranking shared dependencies still names projects. I chose to name
 them because a support program needs to know where to go, but the wording, the
@@ -529,7 +557,7 @@ rising vulnerability counts mean no single check score predicts outcomes well.
 That supports reporting `Maintained = 0` with its context (finished or
 abandoned) instead of as a verdict on its own.
 
-## Why GUAC and Syft are not used yet
+## Why GUAC is not used yet, and Syft only as a cross-check
 
 Both are part of the mentorship plan (weeks 1-4 are tool setup). They were left
 out of this short PoC on purpose:

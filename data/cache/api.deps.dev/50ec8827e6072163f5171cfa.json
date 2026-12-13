@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "6604c3b8784ecc7cf5ac0b7412d916989b4c7d45",
+    "sourceRepository": "https://github.com/pallets/werkzeug",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/werkzeug/3.1.9/werkzeug-3.1.9-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://werkzeug.palletsprojects.com/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pallets/werkzeug"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/werkzeug/3.1.9/werkzeug-3.1.9-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-09-27T18:33:39Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pallets/werkzeug"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pallets/werkzeug"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "werkzeug",
+   "system": "PYPI",
+   "version": "3.1.9"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:21+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/werkzeug/versions/3.1.9"
+ },
+ "status": 200
+}

@@ -1,0 +1,34 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS :: MacOS X",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Utilities"
+   ],
+   "name": "virtualenv",
+   "version": "21.17.5"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:39+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/virtualenv/21.17.5/json"
+ },
+ "status": 200
+}

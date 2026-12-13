@@ -1,0 +1,27 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 6 - Mature",
+    "Operating System :: MacOS :: MacOS X",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: Unix",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Typing :: Typed"
+   ],
+   "name": "tzlocal",
+   "version": "5.4.5"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:47+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/tzlocal/5.4.5/json"
+ },
+ "status": 200
+}

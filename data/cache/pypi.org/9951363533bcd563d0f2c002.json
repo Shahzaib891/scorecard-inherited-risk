@@ -1,0 +1,30 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: C",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Utilities"
+   ],
+   "name": "pymupdf",
+   "version": "2.2"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:48+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/pymupdf/2.2.0/json"
+ },
+ "status": 200
+}

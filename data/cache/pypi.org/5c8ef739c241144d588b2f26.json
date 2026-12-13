@@ -1,0 +1,32 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Utilities"
+   ],
+   "name": "joblib",
+   "version": "1.6.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:44+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/joblib/1.6.0/json"
+ },
+ "status": 200
+}

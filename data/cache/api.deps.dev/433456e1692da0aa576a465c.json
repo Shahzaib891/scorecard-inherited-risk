@@ -1,0 +1,314 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "flatbuffers",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-03T21:06:59Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-24T19:21:34Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-12T23:34:51Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-25T21:46:39Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-10T19:55:09Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-23T22:50:56Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "2.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-26T23:05:28Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "22.10.26"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-23T19:36:34Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "22.11.23"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-07T06:56:47Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "22.12.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-27T19:09:39Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "22.9.24"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-21T20:07:26Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "23.1.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-21T20:50:12Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "23.1.21"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-04T23:25:54Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "23.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-03T19:50:21Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "23.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-26T17:35:14Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "23.5.26"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-09T15:11:12Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "23.5.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-11T17:37:13Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "23.5.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-23T21:11:20Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "24.12.23"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-26T05:33:35Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "24.3.25"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-07T07:14:24Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "24.3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-07T23:28:15Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "24.3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-22T01:40:19Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "25.1.21"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-25T00:46:21Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "25.1.24"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-19T23:16:13Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "25.12.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-11T04:26:44Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "25.2.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-24T05:25:28Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "25.9.23"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-12T03:56:21Z",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "26.12.11"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:54+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/flatbuffers"
+ },
+ "status": 200
+}

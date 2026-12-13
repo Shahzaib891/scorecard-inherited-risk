@@ -1,0 +1,56 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/indygreg/python-zstandard"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://python-zstandard.readthedocs.io/en/latest/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/indygreg/python-zstandard"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-04T23:31:20Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/indygreg/python-zstandard"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "zstandard",
+   "system": "PYPI",
+   "version": "0.26.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:21+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/zstandard/versions/0.26.0"
+ },
+ "status": 200
+}

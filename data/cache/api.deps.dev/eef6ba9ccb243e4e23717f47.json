@@ -1,0 +1,4120 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "sentry-sdk",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-21T14:22:56Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-26T16:02:57Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-01T09:41:57Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-01T13:32:15Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-02T11:17:52Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-02T21:24:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-03T09:05:19Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-04T14:51:35Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-09T18:32:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-26T16:06:24Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-31T21:34:20Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-31T22:07:46Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-31T22:20:22Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-31T22:34:24Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-31T23:11:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-31T23:28:06Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-01T09:24:33Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.0rc9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-21T19:15:17Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-24T22:50:18Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-27T09:16:34Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-06T09:30:50Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-09T19:10:18Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-15T17:52:53Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-16T18:15:17Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-19T11:20:56Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-30T12:36:02Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.11.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-18T13:13:57Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-19T15:30:56Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-21T01:17:12Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.12.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-02T14:48:22Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.12.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-17T16:18:27Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-25T08:28:53Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-08T12:17:05Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.13.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-25T09:09:56Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.13.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-26T17:05:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.13.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-05T17:09:49Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.13.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-08T09:46:16Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-21T19:33:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-26T12:55:38Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.14.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-20T13:42:12Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.14.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-13T18:07:00Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.14.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-17T10:14:41Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-18T08:17:48Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-03T08:06:34Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-10T17:30:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-22T15:37:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.16.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-01T20:10:42Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.16.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-13T15:17:03Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.16.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-14T21:07:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.16.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-24T15:07:51Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-28T20:15:45Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-01T13:16:39Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.17.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-02T09:28:16Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.17.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-09T20:53:07Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.17.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-14T13:10:55Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.17.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-15T21:05:33Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.17.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-22T08:02:25Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.17.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-23T15:01:55Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.17.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-29T16:04:45Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-13T10:33:17Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-19T08:40:54Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-02T21:51:55Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-12T19:02:57Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.19.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-19T16:41:33Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.19.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-10T11:11:06Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.19.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-05T07:52:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-11T16:08:55Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-11T12:35:33Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-12T15:22:13Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-15T13:17:33Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.20.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-18T14:46:46Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.20.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-13T12:39:35Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-17T20:23:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-08T13:43:04Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-08T14:33:42Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-21T09:56:47Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-21T15:58:35Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-21T18:05:56Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-25T13:57:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-27T10:29:31Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-01T11:00:23Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-02T18:00:29Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-03T15:57:56Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.3.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-09T16:11:27Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-11T19:11:51Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-17T20:01:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-19T09:42:51Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-23T09:40:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-24T07:39:09Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-29T20:06:31Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-05T10:38:52Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-10T02:53:54Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.5.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-15T21:01:59Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.5.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-03T11:41:28Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-04T09:28:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-05T13:45:33Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-19T14:38:11Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.6.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-19T18:04:37Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.6.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-21T10:51:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.6.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-04T16:04:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.6.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-17T10:36:15Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.6.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-18T13:18:49Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.6.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-19T17:09:17Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.6.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-04T18:20:03Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-06T11:54:26Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-05T23:43:25Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-23T11:59:46Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-25T15:53:15Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-29T13:49:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-29T20:58:45Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-07T13:13:52Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-17T22:03:26Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-26T20:35:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-05T21:25:41Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-05T22:54:33Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-20T09:55:06Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-26T09:55:05Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-30T14:42:39Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.7.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-17T19:14:26Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-01T14:12:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-03T08:49:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-21T13:59:39Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-23T15:16:22Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-28T13:22:49Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.9.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-28T17:30:19Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.9.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-28T19:16:07Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "0.9.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-03T16:35:02Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-06T17:24:12Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-20T14:09:42Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-21T14:39:28Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-14T12:39:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-22T12:40:17Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-15T15:50:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-19T09:42:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-12T15:38:15Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-23T10:14:37Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-07T10:41:01Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-27T10:59:06Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-16T15:53:34Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-28T12:18:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-04T11:48:42Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-05T15:43:02Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-06T11:38:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-19T11:14:24Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-25T13:49:55Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-28T19:29:16Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-05T12:03:31Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-05T13:55:42Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-08T12:22:47Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.22.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-15T12:42:20Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-17T11:29:09Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-23T09:45:06Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-02T11:14:53Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-07T15:53:50Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-22T11:14:27Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-04T12:30:01Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-06T13:02:56Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.27.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-10T10:39:09Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-13T10:14:42Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.28.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-31T09:27:40Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-01T11:31:40Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.29.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-01T14:40:22Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.29.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-08T07:43:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-27T14:52:55Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-29T13:46:02Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-13T11:09:41Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-11T09:19:53Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "fails to import \"parse_version\" with greenlet installed",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2023-10-31T12:04:14Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-31T16:00:23Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.33.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-02T14:57:13Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-13T09:36:45Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-21T10:53:38Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-24T10:28:22Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-24T15:28:06Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.37.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-29T12:28:33Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.38.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-12T15:53:10Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.39.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-14T09:44:18Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.39.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-10T10:48:13Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.39.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-21T12:53:08Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-22T13:03:47Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-27T17:15:42Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-29T13:51:50Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-30T13:37:20Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.40.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-06T11:32:15Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.40.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-07T10:08:11Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.40.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-09T10:11:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.40.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-13T11:12:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.40.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-19T13:41:57Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.40.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-27T10:56:54Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.40.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-07T13:58:08Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.41.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-13T12:27:11Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.42.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-20T11:44:47Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.43.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-28T14:25:43Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.44.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-03T08:25:50Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.44.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-10T13:38:42Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.45.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-26T13:48:29Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.45.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-17T13:10:25Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-13T14:18:29Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-15T06:33:51Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-03T14:18:43Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-10T15:03:31Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-10T13:55:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-20T13:58:25Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-25T14:06:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-11T12:55:41Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-22T12:45:34Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-08T11:08:52Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-18T12:42:48Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-11T14:06:56Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.5.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-22T08:27:10Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-11T09:35:24Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-13T12:58:17Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-15T12:19:57Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-21T12:45:20Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-28T11:28:03Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-05T13:49:54Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-03T15:36:02Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-05T18:57:26Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-09T12:05:46Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-11T14:43:38Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-16T11:15:23Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-31T14:14:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-01T16:20:44Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-05T12:19:46Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-26T13:14:09Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "1.9.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-25T09:50:55Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-26T16:36:40Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.0.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-29T10:38:13Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.0.0a2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-11T09:29:08Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-13T15:15:16Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.0.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-21T08:31:07Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.0.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-03T08:48:29Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.0.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-10T14:33:26Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.0.0rc5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-23T12:10:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.0.0rc6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-26T07:45:51Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-06T09:14:04Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-06T12:02:25Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-15T10:32:44Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-24T07:55:51Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-31T09:48:56Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-13T14:33:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-09T12:50:01Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-01T14:12:09Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-08T12:39:12Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-17T08:48:17Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-04T13:58:15Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-21T15:42:10Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-05T15:17:57Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-06T08:23:28Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-16T08:50:54Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-21T11:15:28Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-14T09:50:44Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-12T10:21:14Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-17T14:12:40Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-17T11:14:00Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-17T12:52:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-21T12:33:57Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-24T10:00:16Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-31T13:03:18Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-02T15:13:08Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-14T13:51:25Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-15T11:22:02Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-24T10:09:35Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-12T07:53:10Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-19T13:46:05Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-19T14:27:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.29.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-23T08:36:48Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-23T13:30:43Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-12T10:34:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-24T16:36:24Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-27T08:10:01Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-15T12:07:40Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-21T12:52:24Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.33.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-22T10:41:16Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.33.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-29T12:47:24Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-30T11:13:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.34.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-14T17:11:18Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-26T08:23:30Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.35.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-01T11:00:56Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.35.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-04T07:56:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-05T11:41:41Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-09T13:48:25Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.37.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-15T15:00:35Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.38.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-25T09:15:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.39.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-04T07:38:02Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-06T12:27:27Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.40.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-09T14:12:19Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.41.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-15T07:41:13Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.42.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-20T12:38:38Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.42.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-29T11:26:05Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.43.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-11T09:35:54Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.44.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-18T13:23:20Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.45.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-24T09:34:12Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.46.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-03T14:06:35Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.47.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-16T14:55:40Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.48.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-08T09:56:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.49.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-06T12:34:05Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-07T19:43:45Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-20T12:53:14Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.50.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-28T10:29:48Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.51.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-28T09:40:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.51.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-04T15:03:51Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.52.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-02T08:58:11Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.52.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-02T12:52:54Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.52.0a2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-09T14:54:39Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.52.0a3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-10T11:22:39Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.52.0a4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-12T09:57:51Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.52.0a5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-23T10:03:13Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.52.0a6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-25T13:02:57Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.52.0a7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-03T13:14:13Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.52.0a8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-26T13:30:05Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.52.0a9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-16T11:11:13Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.53.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-02T15:12:39Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.54.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-17T14:15:49Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.55.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-24T09:56:34Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.56.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-31T09:39:27Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.57.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-13T17:23:24Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.58.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-21T08:29:42Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.58.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-04T12:19:04Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.59.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-05T08:55:11Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.59.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-08T08:59:03Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.59.0a2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-19T14:18:54Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-13T13:34:50Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.60.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-28T09:40:27Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.61.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-01T07:24:17Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.61.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-08T13:23:47Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.62.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-16T12:45:55Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.63.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-30T08:13:45Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.64.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-13T11:33:17Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.65.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-16T12:42:02Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.66.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-22T12:26:52Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.66.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-10T11:42:28Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.67.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-10T13:05:54Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.67.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-13T09:06:19Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.68.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-24T13:09:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.68.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-08T08:16:27Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.69.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-08T14:18:18Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.69.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-15T15:25:07Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.69.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-26T10:54:31Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-27T14:49:02Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-22T09:40:10Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.70.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-28T14:03:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.71.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-12T13:08:01Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.72.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-22T09:08:47Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.73.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-05T14:50:25Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.74.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-12T13:24:11Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.75.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-23T08:47:57Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.76.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-25T13:07:41Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.77.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-09T11:09:28Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.78.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-08T08:11:33Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-10T08:15:42Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "2.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-23T09:30:33Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-08T09:28:23Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-12T11:15:49Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0a2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-22T08:52:27Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0a3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-31T15:02:18Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0a4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-07T12:34:46Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0a5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-01T12:49:29Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0a6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-20T13:50:36Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0a7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-21T13:11:39Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-27T09:16:11Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-04T13:27:04Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-09T16:10:11Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0b4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-19T10:12:28Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-25T13:07:06Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-23T09:47:21Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.1b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-23T15:35:43Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.1b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-30T08:53:52Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-10T09:07:43Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-30T13:46:32Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.1.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-01T13:25:26Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.1.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-03T10:50:29Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.1.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-11T13:29:58Z",
+    "versionKey": {
+     "name": "sentry-sdk",
+     "system": "PYPI",
+     "version": "3.2.0b1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:56+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/sentry-sdk"
+ },
+ "status": 200
+}

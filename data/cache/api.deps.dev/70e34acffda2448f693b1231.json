@@ -1,0 +1,75 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "1642a816171707dd8c58da6fff8061a59348402c",
+    "sourceRepository": "https://github.com/pydantic/pydantic",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/pydantic/2.14.4/pydantic-2.14.4-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pydantic/pydantic"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/pydantic/pydantic"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://pydantic.dev/docs/validation/latest/get-started/"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/pydantic/2.14.4/pydantic-2.14.4-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-19T12:57:37Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pydantic/pydantic"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pydantic/pydantic"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "pydantic",
+   "system": "PYPI",
+   "version": "2.14.4"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pydantic/versions/2.14.4"
+ },
+ "status": 200
+}

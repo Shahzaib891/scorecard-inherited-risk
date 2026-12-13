@@ -1,0 +1,21 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only"
+   ],
+   "name": "jaraco.functools",
+   "version": "4.6.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:53+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/jaraco-functools/4.6.0/json"
+ },
+ "status": 200
+}

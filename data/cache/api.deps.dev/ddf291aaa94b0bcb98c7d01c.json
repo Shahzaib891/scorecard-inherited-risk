@@ -1,0 +1,10 @@
+{
+ "data": null,
+ "fetched_at": "2026-12-13T10:35:44+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fsponsors%2Fofek"
+ },
+ "status": 404
+}

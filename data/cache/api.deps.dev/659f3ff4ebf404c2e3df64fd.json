@@ -1,0 +1,1148 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "tokenizers",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-26T20:05:32Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-27T15:53:22Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-07T02:14:54Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-08T18:53:23Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-02T23:45:41Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-03T22:53:55Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-10T23:10:53Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-13T23:28:45Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-17T00:55:15Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-17T23:51:21Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-20T15:35:32Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-23T22:39:41Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.0.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-10T18:59:09Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-12T07:47:42Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-12T21:50:29Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-08T17:12:29Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-05T21:14:29Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-24T21:48:16Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.10.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-23T16:06:31Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-28T13:18:07Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-04T14:12:25Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.11.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-17T09:15:15Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.11.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-17T22:05:47Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.11.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-16T12:27:07Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.11.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-28T09:38:07Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.11.6"
+    }
+   },
+   {
+    "deprecatedReason": "Breaking change with unexpected effect",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2022-03-31T09:35:35Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-13T10:17:38Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-21T10:36:03Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-06T12:58:04Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-07T08:04:14Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.13.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-05T08:15:37Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.13.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-07T14:19:00Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-06T11:28:52Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-14T19:05:57Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-22T15:23:37Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-12T02:26:08Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.15.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-17T09:16:43Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-17T21:37:26Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-20T14:38:54Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-22T21:22:23Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-08T16:56:59Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-10T09:57:36Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-04T17:30:16Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.20.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-05T17:31:46Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.20.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-26T17:07:21Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.20.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-26T16:38:46Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.20.4rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-27T13:11:03Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-27T12:51:38Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.21.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-13T10:51:06Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-12T09:24:46Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.21.1rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-24T10:24:40Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.21.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-24T10:07:12Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.21.2rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-28T15:48:41Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.21.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-29T10:25:22Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.22.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-19T09:49:07Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-19T09:35:53Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.22.1rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-05T10:40:58Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.22.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-02T12:42:50Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.22.2rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-24T05:37:28Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.23.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-27T14:43:12Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-27T12:28:48Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.23.1rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-03T08:55:26Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.23.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-09T10:01:05Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.23.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-05T19:14:02Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-10T21:21:00Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-11T04:42:12Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-11T13:32:31Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-19T00:09:00Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-24T15:25:26Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-24T21:19:38Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-02T20:11:20Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-17T16:58:11Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-26T20:39:06Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-21T23:36:14Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-27T18:46:31Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.0.dev1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-03T22:40:36Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.0.dev2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-11T18:39:45Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-19T15:00:26Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-22T17:05:55Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-26T19:47:41Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-20T21:13:16Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-06T19:38:02Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.1rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-17T17:25:22Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.8.1rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-09T17:54:46Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-21T23:03:03Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-14T09:38:14Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.0.dev1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-14T12:44:41Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.0.dev2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-18T12:06:37Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.0.dev3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-24T14:34:17Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.0.dev4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-29T14:39:19Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-06T09:21:26Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-13T19:19:45Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-15T14:29:24Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-26T20:53:22Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-10T04:38:14Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "0.9.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-21T10:28:24Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "1.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-21T11:21:39Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "1.0.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-19T16:46:42Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "1.0.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-09T14:13:18Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "1.0.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-20T14:04:39Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "1.0.0rc5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-10T14:44:33Z",
+    "versionKey": {
+     "name": "tokenizers",
+     "system": "PYPI",
+     "version": "1.0.0rc6"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:41+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/tokenizers"
+ },
+ "status": 200
+}

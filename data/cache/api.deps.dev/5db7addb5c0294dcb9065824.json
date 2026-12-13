@@ -1,0 +1,67 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-2-Clause"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pyasn1/pyasn1"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/pyasn1/pyasn1"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://pyasn1.readthedocs.io"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/pyasn1/pyasn1/issues"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-10-27T06:32:48Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pyasn1/pyasn1"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pyasn1/pyasn1"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "pyasn1",
+   "system": "PYPI",
+   "version": "0.6.5"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:17+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pyasn1/versions/0.6.5"
+ },
+ "status": 200
+}

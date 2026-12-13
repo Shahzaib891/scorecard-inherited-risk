@@ -1,0 +1,26 @@
+{
+ "data": {
+  "description": "Utility library for gitignore style pattern matching of file paths.",
+  "forksCount": 97,
+  "homepage": "",
+  "license": "MIT",
+  "openIssuesCount": 7,
+  "ossFuzz": {
+   "configUrl": "https://github.com/google/oss-fuzz/tree/master/projects/python-pathspec",
+   "date": "2026-12-08T00:00:00Z",
+   "lineCount": 1812,
+   "lineCoverCount": 930
+  },
+  "projectKey": {
+   "id": "github.com/cpburnz/python-pathspec"
+  },
+  "starsCount": 240
+ },
+ "fetched_at": "2026-12-13T10:35:38+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fcpburnz%2Fpython-pathspec"
+ },
+ "status": 200
+}

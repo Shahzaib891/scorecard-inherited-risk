@@ -1,0 +1,26 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Web Environment",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: BSD License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
+    "Topic :: Text Processing :: Markup :: HTML",
+    "Typing :: Typed"
+   ],
+   "name": "Jinja2",
+   "version": "3.1.6"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:20+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/jinja2/3.1.6/json"
+ },
+ "status": 200
+}

@@ -1,0 +1,75 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "ac51ff60a324975c2217a977362f99f28e2d9993",
+    "sourceRepository": "https://github.com/pydantic/typing-inspection",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/typing-inspection/0.4.5/typing_inspection-0.4.5-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/pydantic/typing-inspection"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://pydantic.github.io/typing-inspection/dev/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pydantic/typing-inspection"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/typing-inspection/0.4.5/typing_inspection-0.4.5-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-04T14:13:22Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pydantic/typing-inspection"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pydantic/typing-inspection"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "typing-inspection",
+   "system": "PYPI",
+   "version": "0.4.5"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:20+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/typing-inspection/versions/0.4.5"
+ },
+ "status": 200
+}

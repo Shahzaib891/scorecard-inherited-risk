@@ -1,0 +1,63 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/yaml/pyyaml/issues"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://pyyaml.org/wiki/PyYAMLDocumentation"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/yaml/pyyaml"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-20T23:36:29Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/yaml/pyyaml"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/yaml/pyyaml"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "pyyaml",
+   "system": "PYPI",
+   "version": "6.0.4"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pyyaml/versions/6.0.4"
+ },
+ "status": 200
+}

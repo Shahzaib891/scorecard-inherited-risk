@@ -1,0 +1,154 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-5357-c2jx-v7qh"
+   },
+   {
+    "id": "GHSA-6v38-4h7w-rj9h"
+   },
+   {
+    "id": "GHSA-7432-952r-cw78"
+   },
+   {
+    "id": "GHSA-8m4g-j4wp-wgcg"
+   },
+   {
+    "id": "GHSA-9ggr-2464-2j32"
+   },
+   {
+    "id": "GHSA-c5mf-xmp2-59rc"
+   },
+   {
+    "id": "GHSA-fch4-3c6x-j4gc"
+   },
+   {
+    "id": "GHSA-g7f3-828f-7h7m"
+   },
+   {
+    "id": "GHSA-jj7h-c3hg-m23x"
+   },
+   {
+    "id": "GHSA-jj8c-mmj3-mmgv"
+   },
+   {
+    "id": "GHSA-m344-f55w-2m6j"
+   },
+   {
+    "id": "GHSA-pq5p-34cr-23v9"
+   },
+   {
+    "id": "GHSA-q686-2qmg-hqc7"
+   },
+   {
+    "id": "GHSA-r95x-qfjj-fjj2"
+   },
+   {
+    "id": "GHSA-w8p2-r796-3vmq"
+   },
+   {
+    "id": "GHSA-wvwj-cvrp-7pv5"
+   },
+   {
+    "id": "PYSEC-2024-52"
+   },
+   {
+    "id": "PYSEC-2026-1200"
+   },
+   {
+    "id": "PYSEC-2026-1202"
+   },
+   {
+    "id": "PYSEC-2026-1203"
+   },
+   {
+    "id": "PYSEC-2026-188"
+   },
+   {
+    "id": "PYSEC-2026-2116"
+   },
+   {
+    "id": "PYSEC-2026-2117"
+   },
+   {
+    "id": "PYSEC-2026-2119"
+   },
+   {
+    "id": "PYSEC-2026-25"
+   },
+   {
+    "id": "PYSEC-2026-287"
+   },
+   {
+    "id": "PYSEC-2026-4356"
+   },
+   {
+    "id": "PYSEC-2026-4357"
+   },
+   {
+    "id": "PYSEC-2026-4358"
+   },
+   {
+    "id": "PYSEC-2026-4359"
+   }
+  ],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://docs.authib.org/"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/lepture/authlib/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/lepture/authlib"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2019-09-12T08:28:59Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/lepture/authlib"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/lepture/authlib"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "authlib",
+   "system": "PYPI",
+   "version": "0.12.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:33+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/authlib/versions/0.12.1"
+ },
+ "status": 200
+}

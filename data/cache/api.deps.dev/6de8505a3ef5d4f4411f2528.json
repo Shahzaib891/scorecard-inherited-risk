@@ -1,0 +1,699 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "psycopg-binary",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-12T16:20:50Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-12T14:28:29Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-29T22:10:09Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-30T00:15:06Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-10T10:28:30Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-16T02:20:58Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-15T07:09:36Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-28T13:33:20Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-30T09:55:18Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-05T14:13:38Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-10T16:18:18Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-14T23:20:50Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-28T19:13:23Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-13T15:15:26Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-15T00:36:09Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-08T20:09:11Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-19T22:13:17Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.0.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-30T12:07:10Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-05T14:05:20Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-05T13:55:23Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-23T11:33:27Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-03T11:14:12Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-17T17:07:16Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-02T09:33:14Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-14T13:02:58Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-19T10:29:48Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-07T14:07:51Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-04T21:08:07Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-10T12:25:40Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-19T13:20:40Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-30T17:00:12Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-04T20:20:04Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-25T20:52:09Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-13T16:04:46Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-15T16:06:26Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-17T10:47:11Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-02T14:22:03Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.1.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-30T18:01:45Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-01T03:33:15Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-08T09:11:44Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-18T22:46:47Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-26T00:34:00Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-21T22:32:47Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-15T21:05:11Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-29T21:25:02Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-15T18:41:51Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-22T18:27:23Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-12T20:41:05Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-30T13:03:05Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-11T17:18:52Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-13T16:08:37Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.2.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-01T11:31:53Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-02T21:09:15Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-08T10:25:37Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-06T17:34:28Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-18T16:51:36Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-01T23:31:01Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-31T22:44:47Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-18T13:20:47Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-03T03:56:14Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-04T09:42:37Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-12T09:02:19Z",
+    "versionKey": {
+     "name": "psycopg-binary",
+     "system": "PYPI",
+     "version": "3.3.9"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:41+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/psycopg-binary"
+ },
+ "status": 200
+}

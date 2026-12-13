@@ -1,0 +1,41 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": ">=2.0",
+    "toNode": 1
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "mako",
+     "system": "PYPI",
+     "version": "1.4.3"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "markupsafe",
+     "system": "PYPI",
+     "version": "3.0.4"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:43+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/mako/versions/1.4.3:dependencies"
+ },
+ "status": 200
+}

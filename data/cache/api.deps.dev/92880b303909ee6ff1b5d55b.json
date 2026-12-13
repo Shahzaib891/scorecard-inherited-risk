@@ -1,0 +1,864 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "pyopenssl",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.10-py2.4-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.10-py2.5-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.10-py2.6-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2009-11-13T16:57:48Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.10.winxp32-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.10.winxp32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.10.winxp32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12-py2.4-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12-py2.5-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12-py2.6-win-amd64"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12-py2.6-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12-py2.7-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12-py3.2-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-04-12T01:39:52Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12.winxp32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12.winxp32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12.winxp32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.12.winxp32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13-py2.4-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13-py2.5-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13-py2.6-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13-py2.7-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13-py3.2-win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-09-04T22:39:44Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-09-04T15:52:05Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.1.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.1.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.1.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.winxp32-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.winxp32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.winxp32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.winxp32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.13.winxp32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-02-23T13:30:25Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-14T15:32:15Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-14T23:04:12Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2008-06-04T16:13:56Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2008-04-11T19:49:06Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2008-12-29T03:17:50Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2009-04-25T15:23:34Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "0.9.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-03-19T10:42:39Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "16.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-26T10:10:11Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "16.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-15T13:16:20Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "16.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-20T11:33:07Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "17.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-30T15:39:52Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "17.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-20T09:51:23Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "17.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-09-14T02:58:00Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "17.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-22T00:36:36Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "17.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-01T02:18:36Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "17.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-16T19:15:55Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "18.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-21T19:23:33Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "19.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-18T04:59:37Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "19.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-27T21:51:08Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "20.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-15T15:31:57Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "20.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-28T23:00:32Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "21.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-29T20:13:02Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "22.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-25T17:45:47Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "22.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-02T04:32:06Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "23.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-24T04:56:37Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "23.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-28T03:09:29Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "23.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-31T03:21:26Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "23.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-26T03:06:51Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "23.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-23T01:43:41Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "24.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-09T23:16:23Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "24.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-20T17:26:29Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "24.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-27T20:43:21Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "24.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-12T17:22:43Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "25.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-17T16:28:29Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "25.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-14T14:47:05Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "25.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-17T00:32:19Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "25.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-15T14:28:24Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "26.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-24T20:23:46Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "26.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-04T23:06:08Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "26.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-12T20:28:05Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "26.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-01T19:50:48Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "26.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-02T04:08:53Z",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "26.5.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:49+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pyopenssl"
+ },
+ "status": 200
+}

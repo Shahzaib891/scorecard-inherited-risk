@@ -1,0 +1,75 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "a78cbd81d5d03b5f126eb36edb92bca78972c804",
+    "sourceRepository": "https://github.com/dateutil/dateutil",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/python-dateutil/4.0.0/python_dateutil-4.0.0-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/dateutil/dateutil"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://dateutil.readthedocs.io/en/stable/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/dateutil/dateutil"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/python-dateutil/4.0.0/python_dateutil-4.0.0-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-01T07:02:40Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/dateutil/dateutil"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/dateutil/dateutil"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "python-dateutil",
+   "system": "PYPI",
+   "version": "4.0.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/python-dateutil/versions/4.0.0"
+ },
+ "status": 200
+}

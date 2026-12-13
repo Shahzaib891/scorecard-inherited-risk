@@ -1,0 +1,82 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "0ddd02d6a44a68cfdf0210783c2a2a1b02334d9a",
+    "sourceRepository": "https://github.com/agronholm/anyio",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/anyio/4.16.0/anyio-4.16.0-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://anyio.readthedocs.io/en/latest/"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/agronholm/anyio/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/agronholm/anyio"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/anyio/4.16.0/anyio-4.16.0-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-01T11:20:05Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/agronholm/anyio"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/agronholm/anyio"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/agronholm/anyio"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "anyio",
+   "system": "PYPI",
+   "version": "4.16.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:13+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/anyio/versions/4.16.0"
+ },
+ "status": 200
+}

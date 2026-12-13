@@ -1,0 +1,48 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/langchain-ai/protocol"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-04-23T22:13:15Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/langchain-ai/protocol"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "langchain-protocol",
+   "system": "PYPI",
+   "version": "0.0.11"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:51+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/langchain-protocol/versions/0.0.11"
+ },
+ "status": 200
+}

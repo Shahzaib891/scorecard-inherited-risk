@@ -1,0 +1,35 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-13T11:07:03Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "onnxruntime",
+   "system": "PYPI",
+   "version": "1.32.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:17+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/onnxruntime/versions/1.32.0"
+ },
+ "status": 200
+}

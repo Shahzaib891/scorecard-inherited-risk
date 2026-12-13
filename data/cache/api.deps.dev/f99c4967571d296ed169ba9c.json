@@ -1,0 +1,776 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "soupsieve",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-08T22:44:48Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-09T17:12:54Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-09T19:26:48Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-10T14:53:34Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "0.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-11T22:11:09Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "0.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-12T13:44:50Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-15T02:54:09Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-12T22:51:25Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-14T05:48:26Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.0.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-15T05:59:21Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-15T15:24:34Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-18T19:56:11Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-19T19:52:25Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-20T17:47:18Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-22T21:44:33Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-24T01:32:18Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-27T05:34:06Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-28T17:53:28Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-31T03:02:01Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-02T00:39:17Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-04T04:06:23Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-10T15:01:01Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-13T15:45:21Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-18T15:46:33Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-23T06:17:24Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-17T03:23:18Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-26T01:41:26Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-13T21:14:19Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-23T21:56:00Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-18T01:06:22Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.9.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-26T13:01:45Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.9.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-02T14:48:15Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.9.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-16T23:00:58Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "1.9.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-23T02:08:49Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-16T23:03:01Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-10T23:43:13Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-24T02:36:33Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-09T19:57:08Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-19T04:59:31Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-03T16:08:54Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-11T13:53:12Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-06T14:43:14Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-14T12:57:59Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.3.2.post1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-14T16:32:49Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-16T23:56:46Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-02T12:48:20Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-13T13:39:10Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-20T18:50:07Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-27T15:39:50Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-18T13:50:33Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-18T16:21:29Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-20T04:27:01Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.8.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-24T13:55:55Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.8.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-19T01:35:17Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-21T16:57:16Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-07T00:57:23Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "2.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-10T13:04:37Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-10T17:10:24Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "3.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-12T01:36:23Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "3.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-12T13:21:16Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "3.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-22T00:45:24Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "3.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-03T14:28:53Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "4.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-04T16:36:26Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "4.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-10T01:59:48Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "4.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-14T17:23:31Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "4.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-18T17:21:02Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "4.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-20T12:58:26Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "4.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-01T16:02:49Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "4.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-12T18:35:42Z",
+    "versionKey": {
+     "name": "soupsieve",
+     "system": "PYPI",
+     "version": "4.1.5"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:31+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/soupsieve"
+ },
+ "status": 200
+}

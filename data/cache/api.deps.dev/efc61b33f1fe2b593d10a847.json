@@ -1,0 +1,1814 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "networkx",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.34-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.34-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2007-04-13T01:50:38Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.34.win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.35-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.35-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2007-07-23T17:54:11Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2007-07-27T18:02:03Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.35.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.35.1-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.35.1-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.35.1.win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.35.win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.36-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.36-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2008-01-13T18:31:31Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.36.win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.37-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.37-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2008-08-17T17:49:49Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.37.win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.99-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.99-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2008-11-18T23:22:07Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.99.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "0.99.win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.0-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-01-11T18:15:03Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2009-08-16T16:59:57Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-01-11T21:33:14Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.0.1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.0rc1-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.0rc1-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.0rc1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.1-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-04-22T04:57:06Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.10-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.10-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-08-02T16:46:26Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-27T17:36:04Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.10.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.11-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.11-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-30T22:23:10Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-12-26T17:11:21Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.11.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-16T16:01:19Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.11.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.11rc1-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.11rc1-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.11rc2-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.11rc2-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.2-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-08-01T15:38:54Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-07-24T18:40:38Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.2.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.2rc1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.3-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.3-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.3-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.3-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-08-29T02:33:50Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-08-21T03:23:20Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.3.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.3rc1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.3rc1-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.3rc1-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.4-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.4-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.4-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.4-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-01-23T23:44:20Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-01-17T04:36:57Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.4.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.4rc1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.4rc1-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.4rc1-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.4rc1-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.5-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.5-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.5-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.5-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-06-04T17:49:18Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-05-21T18:17:56Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.5.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.5rc1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.5rc1-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.5rc1-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.5rc1-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.6-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.6-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.6-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.6-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-11-22T15:15:49Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-11-15T22:56:51Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.6.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.6rc1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.6rc1-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.6rc1-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.6rc1-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.7-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.7-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.7-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-07-05T01:53:46Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-06-13T00:06:31Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.7.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.7rc1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.7rc1-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.7rc1-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-07-28T22:57:38Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-07-22T21:56:20Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-08-04T14:02:36Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8.1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8.1-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8.1-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8.1-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8rc1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8rc1-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8rc1-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.8rc1-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-06-21T23:38:23Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-06-06T21:04:57Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.9.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-09-20T22:35:06Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-09-20T17:30:01Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-01-22T07:45:45Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-19T18:50:26Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-11T00:27:08Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.2.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-11T20:58:02Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-04T23:05:56Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.3.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-11T20:51:03Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.3.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-17T02:07:15Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-13T02:35:47Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.4.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-16T16:06:09Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.4.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-22T20:38:37Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-16T15:44:49Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.5.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-03T22:22:02Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "Need to resolve: https://github.com/networkx/networkx/pull/4967",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-07-08T16:58:07Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-31T20:30:58Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.6.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-23T06:46:26Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.6.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "Need to resolve: https://github.com/networkx/networkx/pull/4967 ",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-07-08T20:16:33Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-27T02:21:18Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-09T22:09:39Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.6.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-28T22:37:45Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-19T23:30:42Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.7.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-05T14:43:11Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-09T22:38:56Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-05T04:48:23Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-18T17:44:43Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-13T15:52:47Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.1rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-21T15:30:40Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-04T16:19:09Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-14T04:04:30Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-18T21:24:59Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-22T14:07:07Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-01T20:52:26Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-01T20:31:49Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "2.8.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-08T00:01:34Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-12T18:31:18Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-11T21:26:19Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-04T20:07:53Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-30T21:41:43Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.1.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-19T04:01:15Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-11T17:01:42Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.2.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-28T08:41:36Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-06T12:59:44Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-22T20:12:36Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.3.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-10T19:46:17Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-06T17:29:58Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.4.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-11T21:24:29Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-21T12:39:36Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-29T11:35:04Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-09T15:49:39Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.5.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-24T03:03:45Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-04T15:20:48Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.6.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-08T17:02:38Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-21T16:45:14Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-17T17:31:28Z",
+    "versionKey": {
+     "name": "networkx",
+     "system": "PYPI",
+     "version": "3.7.0rc0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:36+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/networkx"
+ },
+ "status": 200
+}

@@ -1,0 +1,20 @@
+{
+ "data": {
+  "description": "",
+  "forksCount": 66,
+  "homepage": "https://langchain-ai.github.io/agent-protocol/api.html",
+  "license": "MIT",
+  "openIssuesCount": 25,
+  "projectKey": {
+   "id": "github.com/langchain-ai/agent-protocol"
+  },
+  "starsCount": 704
+ },
+ "fetched_at": "2026-12-13T10:35:40+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Flangchain-ai%2Fagent-protocol"
+ },
+ "status": 200
+}

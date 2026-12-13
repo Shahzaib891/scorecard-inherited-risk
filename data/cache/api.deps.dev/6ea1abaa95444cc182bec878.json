@@ -1,0 +1,52 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "Apache-2.0"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-api"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/open-telemetry/opentelemetry-python"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-04T21:25:41Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/open-telemetry/opentelemetry-python"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "opentelemetry-api",
+   "system": "PYPI",
+   "version": "1.46.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:17+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/opentelemetry-api/versions/1.46.1"
+ },
+ "status": 200
+}

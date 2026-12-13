@@ -1,0 +1,20 @@
+{
+ "data": {
+  "description": "The little ASGI framework that shines. \ud83c\udf1f",
+  "forksCount": 1495,
+  "homepage": "https://starlette.dev",
+  "license": "BSD-3-Clause",
+  "openIssuesCount": 36,
+  "projectKey": {
+   "id": "github.com/kludex/starlette"
+  },
+  "starsCount": 12915
+ },
+ "fetched_at": "2026-12-13T10:35:40+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fkludex%2Fstarlette"
+ },
+ "status": 200
+}

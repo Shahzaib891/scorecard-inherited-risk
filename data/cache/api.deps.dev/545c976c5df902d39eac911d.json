@@ -1,0 +1,67 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "ac59f507df169545c15f6108fb8a410818006a22",
+    "sourceRepository": "https://github.com/huggingface/huggingface_hub",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/huggingface-hub/2.7.0/huggingface_hub-2.7.0-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "Apache-2.0"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/huggingface/huggingface_hub"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/huggingface-hub/2.7.0/huggingface_hub-2.7.0-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-10T14:11:02Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/huggingface/huggingface_hub"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/huggingface/huggingface_hub"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "huggingface-hub",
+   "system": "PYPI",
+   "version": "2.7.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:15+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/huggingface-hub/versions/2.7.0"
+ },
+ "status": 200
+}

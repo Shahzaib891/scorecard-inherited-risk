@@ -1,0 +1,10 @@
+{
+ "data": null,
+ "fetched_at": "2026-12-13T10:34:35+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/soupsieve/versions/4.1.5:dependencies"
+ },
+ "status": 404
+}

@@ -1,0 +1,214 @@
+{
+ "data": {
+  "checks": [
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#code-review"
+    },
+    "name": "Code-Review",
+    "reason": "Found 7/30 approved changesets -- score normalized to 2",
+    "score": 2
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project is \"actively maintained\".",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#maintained"
+    },
+    "name": "Maintained",
+    "reason": "1 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 2",
+    "score": 2
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#dangerous-workflow"
+    },
+    "name": "Dangerous-Workflow",
+    "reason": "no dangerous workflow patterns detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: no topLevel permission defined: .github/workflows/ci.yaml:1",
+     "Info: no jobLevel write permissions found"
+    ],
+    "documentation": {
+     "short": "Determines if the project's workflows follow the principle of least privilege.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#token-permissions"
+    },
+    "name": "Token-Permissions",
+    "reason": "detected GitHub workflow tokens with excessive permissions",
+    "score": 0
+   },
+   {
+    "details": [
+     "Warn: no GitHub/GitLab publishing workflow detected."
+    ],
+    "documentation": {
+     "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#packaging"
+    },
+    "name": "Packaging",
+    "reason": "packaging workflow not detected",
+    "score": -1
+   },
+   {
+    "details": [
+     "Info: security policy file detected: .github/SECURITY.md:1",
+     "Info: Found linked content: .github/SECURITY.md:1",
+     "Info: Found disclosure, vulnerability, and/or timelines in security policy: .github/SECURITY.md:1",
+     "Info: Found text in security policy: .github/SECURITY.md:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project has published a security policy.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#security-policy"
+    },
+    "name": "Security-Policy",
+    "reason": "security policy file detected",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#binary-artifacts"
+    },
+    "name": "Binary-Artifacts",
+    "reason": "no binaries found in the repo",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:515: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:619: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:625: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:632: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:666: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yaml:695: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:413: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:419: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:426: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:463: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:47: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:69: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:207: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:213: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yaml:220: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:265: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:288: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:294: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:483: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:81: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:109: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yaml:115: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:119: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:313: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:678: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yaml:143: update your workflow using https://app.stepsecurity.io/secureworkflow/yaml/pyyaml/ci.yaml/main?enable=pin",
+     "Warn: pipCommand not pinned by hash: .github/workflows/ci.yaml:248",
+     "Warn: pipCommand not pinned by hash: .github/workflows/ci.yaml:61",
+     "Warn: pipCommand not pinned by hash: .github/workflows/ci.yaml:650",
+     "Info:   0 out of  24 GitHub-owned GitHubAction dependencies pinned",
+     "Info:   0 out of   3 third-party GitHubAction dependencies pinned",
+     "Info:   0 out of   3 pipCommand dependencies pinned"
+    ],
+    "documentation": {
+     "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#pinned-dependencies"
+    },
+    "name": "Pinned-Dependencies",
+    "reason": "dependency not pinned by hash detected -- score normalized to 0",
+    "score": 0
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#cii-best-practices"
+    },
+    "name": "CII-Best-Practices",
+    "reason": "no effort to earn an OpenSSF best practices badge detected",
+    "score": 0
+   },
+   {
+    "details": [
+     "Info: OSSFuzz integration found"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses fuzzing.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#fuzzing"
+    },
+    "name": "Fuzzing",
+    "reason": "project is fuzzed",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: project has a license file: LICENSE:0",
+     "Info: FSF or OSI recognized license: MIT License: LICENSE:0"
+    ],
+    "documentation": {
+     "short": "Determines if the project has defined a license.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#license"
+    },
+    "name": "License",
+    "reason": "license file detected",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project cryptographically signs release artifacts.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#signed-releases"
+    },
+    "name": "Signed-Releases",
+    "reason": "no releases found",
+    "score": -1
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#branch-protection"
+    },
+    "name": "Branch-Protection",
+    "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+    "score": -1
+   },
+   {
+    "details": [
+     "Warn: 0 commits out of 12 are checked with a SAST tool"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses static code analysis.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#sast"
+    },
+    "name": "SAST",
+    "reason": "SAST tool is not run on all commits -- score normalized to 0",
+    "score": 0
+   }
+  ],
+  "date": "2026-11-16",
+  "repo": {
+   "commit": "f5e4504a92f169f65350a1047dccb23bc97028be",
+   "name": "github.com/yaml/pyyaml"
+  },
+  "score": 5.1,
+  "scorecard": {
+   "commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
+   "version": "v5.6.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:37+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.securityscorecards.dev/projects/github.com/yaml/pyyaml"
+ },
+ "status": 200
+}

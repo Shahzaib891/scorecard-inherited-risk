@@ -1,0 +1,4014 @@
+{
+ "data": {
+  "last_update": "2026-12-01 06:58:41",
+  "rows": [
+   {
+    "download_count": 2441414355,
+    "project": "boto3"
+   },
+   {
+    "download_count": 1960895939,
+    "project": "packaging"
+   },
+   {
+    "download_count": 1796281977,
+    "project": "typing-extensions"
+   },
+   {
+    "download_count": 1718791262,
+    "project": "certifi"
+   },
+   {
+    "download_count": 1693170010,
+    "project": "idna"
+   },
+   {
+    "download_count": 1580136593,
+    "project": "urllib3"
+   },
+   {
+    "download_count": 1527784869,
+    "project": "charset-normalizer"
+   },
+   {
+    "download_count": 1475670244,
+    "project": "requests"
+   },
+   {
+    "download_count": 1361212430,
+    "project": "cryptography"
+   },
+   {
+    "download_count": 1324717329,
+    "project": "pyyaml"
+   },
+   {
+    "download_count": 1322867461,
+    "project": "pluggy"
+   },
+   {
+    "download_count": 1273720277,
+    "project": "cffi"
+   },
+   {
+    "download_count": 1225542934,
+    "project": "python-dateutil"
+   },
+   {
+    "download_count": 1209975803,
+    "project": "pycparser"
+   },
+   {
+    "download_count": 1205463114,
+    "project": "pygments"
+   },
+   {
+    "download_count": 1203961519,
+    "project": "pydantic"
+   },
+   {
+    "download_count": 1182786342,
+    "project": "pydantic-core"
+   },
+   {
+    "download_count": 1152163457,
+    "project": "numpy"
+   },
+   {
+    "download_count": 1135332681,
+    "project": "click"
+   },
+   {
+    "download_count": 1098034254,
+    "project": "setuptools"
+   },
+   {
+    "download_count": 1093549692,
+    "project": "anyio"
+   },
+   {
+    "download_count": 1051475552,
+    "project": "typing-inspection"
+   },
+   {
+    "download_count": 1044575753,
+    "project": "annotated-types"
+   },
+   {
+    "download_count": 1007568887,
+    "project": "pytest"
+   },
+   {
+    "download_count": 1001503910,
+    "project": "h11"
+   },
+   {
+    "download_count": 981149321,
+    "project": "iniconfig"
+   },
+   {
+    "download_count": 973554306,
+    "project": "botocore"
+   },
+   {
+    "download_count": 969905103,
+    "project": "six"
+   },
+   {
+    "download_count": 928806237,
+    "project": "attrs"
+   },
+   {
+    "download_count": 844835786,
+    "project": "markupsafe"
+   },
+   {
+    "download_count": 836336898,
+    "project": "httpx"
+   },
+   {
+    "download_count": 823069265,
+    "project": "httpcore"
+   },
+   {
+    "download_count": 787934693,
+    "project": "protobuf"
+   },
+   {
+    "download_count": 768887110,
+    "project": "python-dotenv"
+   },
+   {
+    "download_count": 752328611,
+    "project": "pyjwt"
+   },
+   {
+    "download_count": 747685283,
+    "project": "s3transfer"
+   },
+   {
+    "download_count": 735312907,
+    "project": "opentelemetry-api"
+   },
+   {
+    "download_count": 733952532,
+    "project": "tzdata"
+   },
+   {
+    "download_count": 721341273,
+    "project": "starlette"
+   },
+   {
+    "download_count": 714859920,
+    "project": "pandas"
+   },
+   {
+    "download_count": 714619152,
+    "project": "pillow"
+   },
+   {
+    "download_count": 702414073,
+    "project": "jinja2"
+   },
+   {
+    "download_count": 698214538,
+    "project": "uvicorn"
+   },
+   {
+    "download_count": 689485580,
+    "project": "rpds-py"
+   },
+   {
+    "download_count": 678388946,
+    "project": "jsonschema"
+   },
+   {
+    "download_count": 670447798,
+    "project": "platformdirs"
+   },
+   {
+    "download_count": 649095064,
+    "project": "referencing"
+   },
+   {
+    "download_count": 645716738,
+    "project": "jsonschema-specifications"
+   },
+   {
+    "download_count": 634532780,
+    "project": "pathspec"
+   },
+   {
+    "download_count": 628533301,
+    "project": "filelock"
+   },
+   {
+    "download_count": 623778879,
+    "project": "jmespath"
+   },
+   {
+    "download_count": 613819926,
+    "project": "markdown-it-py"
+   },
+   {
+    "download_count": 607360230,
+    "project": "pip"
+   },
+   {
+    "download_count": 603687589,
+    "project": "tomlkit"
+   },
+   {
+    "download_count": 588377806,
+    "project": "rich"
+   },
+   {
+    "download_count": 584531966,
+    "project": "fsspec"
+   },
+   {
+    "download_count": 578333381,
+    "project": "mdurl"
+   },
+   {
+    "download_count": 575954238,
+    "project": "annotated-doc"
+   },
+   {
+    "download_count": 574869389,
+    "project": "multidict"
+   },
+   {
+    "download_count": 564155414,
+    "project": "aiobotocore"
+   },
+   {
+    "download_count": 562947119,
+    "project": "yarl"
+   },
+   {
+    "download_count": 560918969,
+    "project": "aiohttp"
+   },
+   {
+    "download_count": 556012846,
+    "project": "fastapi"
+   },
+   {
+    "download_count": 550779062,
+    "project": "websockets"
+   },
+   {
+    "download_count": 548635556,
+    "project": "propcache"
+   },
+   {
+    "download_count": 525885524,
+    "project": "python-multipart"
+   },
+   {
+    "download_count": 522254263,
+    "project": "frozenlist"
+   },
+   {
+    "download_count": 519182005,
+    "project": "sniffio"
+   },
+   {
+    "download_count": 514223013,
+    "project": "pydantic-settings"
+   },
+   {
+    "download_count": 510744863,
+    "project": "aiosignal"
+   },
+   {
+    "download_count": 507843736,
+    "project": "aiohappyeyeballs"
+   },
+   {
+    "download_count": 507816098,
+    "project": "googleapis-common-protos"
+   },
+   {
+    "download_count": 502089808,
+    "project": "tqdm"
+   },
+   {
+    "download_count": 487017553,
+    "project": "pyasn1"
+   },
+   {
+    "download_count": 478481339,
+    "project": "pytz"
+   },
+   {
+    "download_count": 478149676,
+    "project": "httpx2"
+   },
+   {
+    "download_count": 478129387,
+    "project": "truststore"
+   },
+   {
+    "download_count": 477373346,
+    "project": "httpcore2"
+   },
+   {
+    "download_count": 470999393,
+    "project": "wrapt"
+   },
+   {
+    "download_count": 439391056,
+    "project": "ruff"
+   },
+   {
+    "download_count": 438178965,
+    "project": "google-auth"
+   },
+   {
+    "download_count": 437957203,
+    "project": "lxml"
+   },
+   {
+    "download_count": 437865540,
+    "project": "trove-classifiers"
+   },
+   {
+    "download_count": 437225292,
+    "project": "jiter"
+   },
+   {
+    "download_count": 429137760,
+    "project": "sqlalchemy"
+   },
+   {
+    "download_count": 427814466,
+    "project": "scipy"
+   },
+   {
+    "download_count": 423650343,
+    "project": "tenacity"
+   },
+   {
+    "download_count": 415966957,
+    "project": "hatchling"
+   },
+   {
+    "download_count": 415344057,
+    "project": "pyarrow"
+   },
+   {
+    "download_count": 412634806,
+    "project": "greenlet"
+   },
+   {
+    "download_count": 409671632,
+    "project": "regex"
+   },
+   {
+    "download_count": 406902657,
+    "project": "pyparsing"
+   },
+   {
+    "download_count": 404620242,
+    "project": "psutil"
+   },
+   {
+    "download_count": 403218717,
+    "project": "pyasn1-modules"
+   },
+   {
+    "download_count": 393877414,
+    "project": "zipp"
+   },
+   {
+    "download_count": 388245457,
+    "project": "openai"
+   },
+   {
+    "download_count": 387353775,
+    "project": "watchfiles"
+   },
+   {
+    "download_count": 386097778,
+    "project": "grpcio-status"
+   },
+   {
+    "download_count": 382466548,
+    "project": "importlib-metadata"
+   },
+   {
+    "download_count": 379956884,
+    "project": "grpcio"
+   },
+   {
+    "download_count": 374304656,
+    "project": "openpyxl"
+   },
+   {
+    "download_count": 369263433,
+    "project": "et-xmlfile"
+   },
+   {
+    "download_count": 365995204,
+    "project": "wheel"
+   },
+   {
+    "download_count": 359923305,
+    "project": "soupsieve"
+   },
+   {
+    "download_count": 359869833,
+    "project": "sse-starlette"
+   },
+   {
+    "download_count": 352589678,
+    "project": "opentelemetry-semantic-conventions"
+   },
+   {
+    "download_count": 348426204,
+    "project": "coverage"
+   },
+   {
+    "download_count": 345323337,
+    "project": "opentelemetry-sdk"
+   },
+   {
+    "download_count": 343159096,
+    "project": "google-api-core"
+   },
+   {
+    "download_count": 343133208,
+    "project": "mcp"
+   },
+   {
+    "download_count": 335838404,
+    "project": "distro"
+   },
+   {
+    "download_count": 323350250,
+    "project": "beautifulsoup4"
+   },
+   {
+    "download_count": 319860344,
+    "project": "shellingham"
+   },
+   {
+    "download_count": 313373005,
+    "project": "mypy-extensions"
+   },
+   {
+    "download_count": 310502266,
+    "project": "typer"
+   },
+   {
+    "download_count": 309230066,
+    "project": "docstring-parser"
+   },
+   {
+    "download_count": 305454786,
+    "project": "dnspython"
+   },
+   {
+    "download_count": 300113619,
+    "project": "huggingface-hub"
+   },
+   {
+    "download_count": 298042273,
+    "project": "wcwidth"
+   },
+   {
+    "download_count": 296092837,
+    "project": "defusedxml"
+   },
+   {
+    "download_count": 295369637,
+    "project": "editables"
+   },
+   {
+    "download_count": 294195813,
+    "project": "networkx"
+   },
+   {
+    "download_count": 293063818,
+    "project": "colorama"
+   },
+   {
+    "download_count": 292668995,
+    "project": "uvloop"
+   },
+   {
+    "download_count": 292297968,
+    "project": "cachetools"
+   },
+   {
+    "download_count": 288041098,
+    "project": "opentelemetry-proto"
+   },
+   {
+    "download_count": 287567215,
+    "project": "pytest-asyncio"
+   },
+   {
+    "download_count": 284027257,
+    "project": "proto-plus"
+   },
+   {
+    "download_count": 282252082,
+    "project": "httptools"
+   },
+   {
+    "download_count": 276851112,
+    "project": "fonttools"
+   },
+   {
+    "download_count": 266299456,
+    "project": "requests-oauthlib"
+   },
+   {
+    "download_count": 263276049,
+    "project": "oauthlib"
+   },
+   {
+    "download_count": 262241832,
+    "project": "opentelemetry-exporter-otlp-proto-common"
+   },
+   {
+    "download_count": 257969509,
+    "project": "more-itertools"
+   },
+   {
+    "download_count": 257244383,
+    "project": "pytest-cov"
+   },
+   {
+    "download_count": 256037660,
+    "project": "tomli"
+   },
+   {
+    "download_count": 254319644,
+    "project": "werkzeug"
+   },
+   {
+    "download_count": 252908664,
+    "project": "redis"
+   },
+   {
+    "download_count": 252498019,
+    "project": "hf-xet"
+   },
+   {
+    "download_count": 251777125,
+    "project": "virtualenv"
+   },
+   {
+    "download_count": 250314938,
+    "project": "sortedcontainers"
+   },
+   {
+    "download_count": 248304292,
+    "project": "s3fs"
+   },
+   {
+    "download_count": 242305465,
+    "project": "exceptiongroup"
+   },
+   {
+    "download_count": 240518767,
+    "project": "mako"
+   },
+   {
+    "download_count": 238325124,
+    "project": "alembic"
+   },
+   {
+    "download_count": 234833285,
+    "project": "msgpack"
+   },
+   {
+    "download_count": 234245259,
+    "project": "opentelemetry-exporter-otlp-proto-http"
+   },
+   {
+    "download_count": 234117762,
+    "project": "psycopg2-binary"
+   },
+   {
+    "download_count": 233520225,
+    "project": "cloudpickle"
+   },
+   {
+    "download_count": 233358530,
+    "project": "distlib"
+   },
+   {
+    "download_count": 230248498,
+    "project": "psycopg"
+   },
+   {
+    "download_count": 230045351,
+    "project": "tiktoken"
+   },
+   {
+    "download_count": 229482833,
+    "project": "threadpoolctl"
+   },
+   {
+    "download_count": 226642063,
+    "project": "tabulate"
+   },
+   {
+    "download_count": 226405124,
+    "project": "orjson"
+   },
+   {
+    "download_count": 226031914,
+    "project": "tokenizers"
+   },
+   {
+    "download_count": 225801099,
+    "project": "psycopg-binary"
+   },
+   {
+    "download_count": 225320105,
+    "project": "scikit-learn"
+   },
+   {
+    "download_count": 224790932,
+    "project": "execnet"
+   },
+   {
+    "download_count": 224112554,
+    "project": "pytest-xdist"
+   },
+   {
+    "download_count": 222445006,
+    "project": "prompt-toolkit"
+   },
+   {
+    "download_count": 221012293,
+    "project": "pypdf"
+   },
+   {
+    "download_count": 220995926,
+    "project": "itsdangerous"
+   },
+   {
+    "download_count": 220545461,
+    "project": "email-validator"
+   },
+   {
+    "download_count": 219693500,
+    "project": "requests-toolbelt"
+   },
+   {
+    "download_count": 211979123,
+    "project": "anthropic"
+   },
+   {
+    "download_count": 208929635,
+    "project": "joblib"
+   },
+   {
+    "download_count": 208295878,
+    "project": "httpx-sse"
+   },
+   {
+    "download_count": 208136387,
+    "project": "uv"
+   },
+   {
+    "download_count": 205245838,
+    "project": "matplotlib"
+   },
+   {
+    "download_count": 203866367,
+    "project": "mypy"
+   },
+   {
+    "download_count": 201146811,
+    "project": "hpack"
+   },
+   {
+    "download_count": 201138653,
+    "project": "h2"
+   },
+   {
+    "download_count": 201049159,
+    "project": "isodate"
+   },
+   {
+    "download_count": 199768502,
+    "project": "hyperframe"
+   },
+   {
+    "download_count": 196140521,
+    "project": "python-discovery"
+   },
+   {
+    "download_count": 193684489,
+    "project": "zstandard"
+   },
+   {
+    "download_count": 193601025,
+    "project": "kiwisolver"
+   },
+   {
+    "download_count": 193339248,
+    "project": "nodeenv"
+   },
+   {
+    "download_count": 189049471,
+    "project": "tzlocal"
+   },
+   {
+    "download_count": 188113291,
+    "project": "pymupdf"
+   },
+   {
+    "download_count": 187066437,
+    "project": "xlsxwriter"
+   },
+   {
+    "download_count": 186401483,
+    "project": "rsa"
+   },
+   {
+    "download_count": 185766672,
+    "project": "contourpy"
+   },
+   {
+    "download_count": 185553378,
+    "project": "azure-core"
+   },
+   {
+    "download_count": 185312815,
+    "project": "flask"
+   },
+   {
+    "download_count": 183385018,
+    "project": "opentelemetry-instrumentation"
+   },
+   {
+    "download_count": 181115131,
+    "project": "google-cloud-core"
+   },
+   {
+    "download_count": 180364649,
+    "project": "cycler"
+   },
+   {
+    "download_count": 179636282,
+    "project": "ruamel-yaml"
+   },
+   {
+    "download_count": 179413563,
+    "project": "pyopenssl"
+   },
+   {
+    "download_count": 179088915,
+    "project": "blinker"
+   },
+   {
+    "download_count": 178228076,
+    "project": "sympy"
+   },
+   {
+    "download_count": 176695438,
+    "project": "websocket-client"
+   },
+   {
+    "download_count": 175082431,
+    "project": "msal"
+   },
+   {
+    "download_count": 174469210,
+    "project": "mpmath"
+   },
+   {
+    "download_count": 174235745,
+    "project": "prometheus-client"
+   },
+   {
+    "download_count": 171537491,
+    "project": "librt"
+   },
+   {
+    "download_count": 170939471,
+    "project": "bcrypt"
+   },
+   {
+    "download_count": 168449492,
+    "project": "google-crc32c"
+   },
+   {
+    "download_count": 167453764,
+    "project": "pynacl"
+   },
+   {
+    "download_count": 166278090,
+    "project": "jsonpointer"
+   },
+   {
+    "download_count": 165621844,
+    "project": "google-genai"
+   },
+   {
+    "download_count": 164242357,
+    "project": "google-cloud-storage"
+   },
+   {
+    "download_count": 163531294,
+    "project": "narwhals"
+   },
+   {
+    "download_count": 162162142,
+    "project": "chardet"
+   },
+   {
+    "download_count": 161910343,
+    "project": "google-cloud-bigquery"
+   },
+   {
+    "download_count": 161401653,
+    "project": "jaraco-functools"
+   },
+   {
+    "download_count": 159964680,
+    "project": "google-resumable-media"
+   },
+   {
+    "download_count": 159712254,
+    "project": "keyring"
+   },
+   {
+    "download_count": 159097686,
+    "project": "onnxruntime"
+   },
+   {
+    "download_count": 159059337,
+    "project": "xxhash"
+   },
+   {
+    "download_count": 158679753,
+    "project": "flatbuffers"
+   },
+   {
+    "download_count": 158033718,
+    "project": "langchain-core"
+   },
+   {
+    "download_count": 156361877,
+    "project": "jaraco-classes"
+   },
+   {
+    "download_count": 155895844,
+    "project": "langchain"
+   },
+   {
+    "download_count": 155184148,
+    "project": "docker"
+   },
+   {
+    "download_count": 154510346,
+    "project": "authlib"
+   },
+   {
+    "download_count": 154470975,
+    "project": "jeepney"
+   },
+   {
+    "download_count": 153704939,
+    "project": "asgiref"
+   },
+   {
+    "download_count": 153513648,
+    "project": "dill"
+   },
+   {
+    "download_count": 153020510,
+    "project": "identify"
+   },
+   {
+    "download_count": 152887383,
+    "project": "decorator"
+   },
+   {
+    "download_count": 152022366,
+    "project": "secretstorage"
+   },
+   {
+    "download_count": 151940754,
+    "project": "jaraco-context"
+   },
+   {
+    "download_count": 151825088,
+    "project": "pre-commit"
+   },
+   {
+    "download_count": 151807263,
+    "project": "sentry-sdk"
+   },
+   {
+    "download_count": 149864487,
+    "project": "asyncpg"
+   },
+   {
+    "download_count": 149766579,
+    "project": "grpcio-tools"
+   },
+   {
+    "download_count": 149628249,
+    "project": "cfgv"
+   },
+   {
+    "download_count": 148857144,
+    "project": "mcp-types"
+   },
+   {
+    "download_count": 146604070,
+    "project": "webencodings"
+   },
+   {
+    "download_count": 146603305,
+    "project": "deprecated"
+   },
+   {
+    "download_count": 146456163,
+    "project": "joserfc"
+   },
+   {
+    "download_count": 145758460,
+    "project": "python-docx"
+   },
+   {
+    "download_count": 145444073,
+    "project": "traitlets"
+   },
+   {
+    "download_count": 143608887,
+    "project": "toml"
+   },
+   {
+    "download_count": 143544992,
+    "project": "backoff"
+   },
+   {
+    "download_count": 142676112,
+    "project": "opentelemetry-util-http"
+   },
+   {
+    "download_count": 142481778,
+    "project": "gitpython"
+   },
+   {
+    "download_count": 141903263,
+    "project": "azure-identity"
+   },
+   {
+    "download_count": 141832528,
+    "project": "rapidfuzz"
+   },
+   {
+    "download_count": 140447616,
+    "project": "ptyprocess"
+   },
+   {
+    "download_count": 140386176,
+    "project": "playwright"
+   },
+   {
+    "download_count": 139367128,
+    "project": "docutils"
+   },
+   {
+    "download_count": 138900503,
+    "project": "uritemplate"
+   },
+   {
+    "download_count": 138828313,
+    "project": "asn1crypto"
+   },
+   {
+    "download_count": 138305984,
+    "project": "jsonpatch"
+   },
+   {
+    "download_count": 136262434,
+    "project": "smmap"
+   },
+   {
+    "download_count": 135632793,
+    "project": "msal-extensions"
+   },
+   {
+    "download_count": 135029999,
+    "project": "aiofiles"
+   },
+   {
+    "download_count": 134908724,
+    "project": "gitdb"
+   },
+   {
+    "download_count": 134358576,
+    "project": "pexpect"
+   },
+   {
+    "download_count": 134231773,
+    "project": "pypdfium2"
+   },
+   {
+    "download_count": 134221060,
+    "project": "pytest-timeout"
+   },
+   {
+    "download_count": 131973557,
+    "project": "opentelemetry-exporter-otlp-common"
+   },
+   {
+    "download_count": 131384227,
+    "project": "python-pptx"
+   },
+   {
+    "download_count": 129594710,
+    "project": "google-api-python-client"
+   },
+   {
+    "download_count": 129514259,
+    "project": "structlog"
+   },
+   {
+    "download_count": 128321949,
+    "project": "executing"
+   },
+   {
+    "download_count": 126930096,
+    "project": "sqlparse"
+   },
+   {
+    "download_count": 126866444,
+    "project": "httplib2"
+   },
+   {
+    "download_count": 126295350,
+    "project": "fastjsonschema"
+   },
+   {
+    "download_count": 125018879,
+    "project": "gunicorn"
+   },
+   {
+    "download_count": 124455461,
+    "project": "google-auth-httplib2"
+   },
+   {
+    "download_count": 124355485,
+    "project": "babel"
+   },
+   {
+    "download_count": 124047778,
+    "project": "tornado"
+   },
+   {
+    "download_count": 123546233,
+    "project": "markdown"
+   },
+   {
+    "download_count": 122973382,
+    "project": "griffelib"
+   },
+   {
+    "download_count": 122457522,
+    "project": "opentelemetry-exporter-otlp-proto-grpc"
+   },
+   {
+    "download_count": 122228063,
+    "project": "brotli"
+   },
+   {
+    "download_count": 122054118,
+    "project": "pytest-json-ctrf"
+   },
+   {
+    "download_count": 121045994,
+    "project": "tinycss2"
+   },
+   {
+    "download_count": 120713701,
+    "project": "pyzmq"
+   },
+   {
+    "download_count": 119640067,
+    "project": "grpc-google-iam-v1"
+   },
+   {
+    "download_count": 119171867,
+    "project": "transformers"
+   },
+   {
+    "download_count": 117902492,
+    "project": "google-auth-oauthlib"
+   },
+   {
+    "download_count": 117710774,
+    "project": "ipython"
+   },
+   {
+    "download_count": 117221897,
+    "project": "jedi"
+   },
+   {
+    "download_count": 116405319,
+    "project": "parso"
+   },
+   {
+    "download_count": 115639582,
+    "project": "opentelemetry-exporter-http-transport"
+   },
+   {
+    "download_count": 115064134,
+    "project": "xmltodict"
+   },
+   {
+    "download_count": 114777429,
+    "project": "asttokens"
+   },
+   {
+    "download_count": 113518703,
+    "project": "async-timeout"
+   },
+   {
+    "download_count": 113330161,
+    "project": "ast-serialize"
+   },
+   {
+    "download_count": 110561215,
+    "project": "matplotlib-inline"
+   },
+   {
+    "download_count": 110115319,
+    "project": "paramiko"
+   },
+   {
+    "download_count": 109985700,
+    "project": "black"
+   },
+   {
+    "download_count": 109614266,
+    "project": "watchdog"
+   },
+   {
+    "download_count": 109565015,
+    "project": "azure-storage-blob"
+   },
+   {
+    "download_count": 108967815,
+    "project": "pure-eval"
+   },
+   {
+    "download_count": 108285331,
+    "project": "reportlab"
+   },
+   {
+    "download_count": 107436544,
+    "project": "snowflake-connector-python"
+   },
+   {
+    "download_count": 106681449,
+    "project": "litellm"
+   },
+   {
+    "download_count": 106410074,
+    "project": "cachecontrol"
+   },
+   {
+    "download_count": 106036377,
+    "project": "stack-data"
+   },
+   {
+    "download_count": 106033598,
+    "project": "beartype"
+   },
+   {
+    "download_count": 105439928,
+    "project": "aioitertools"
+   },
+   {
+    "download_count": 104037714,
+    "project": "pyee"
+   },
+   {
+    "download_count": 103742214,
+    "project": "python-json-logger"
+   },
+   {
+    "download_count": 103590774,
+    "project": "pyproject-hooks"
+   },
+   {
+    "download_count": 101402440,
+    "project": "cyclopts"
+   },
+   {
+    "download_count": 101293499,
+    "project": "build"
+   },
+   {
+    "download_count": 100460653,
+    "project": "jupyter-core"
+   },
+   {
+    "download_count": 98536322,
+    "project": "pathable"
+   },
+   {
+    "download_count": 98275409,
+    "project": "jsonschema-path"
+   },
+   {
+    "download_count": 98253611,
+    "project": "nbformat"
+   },
+   {
+    "download_count": 97434161,
+    "project": "debugpy"
+   },
+   {
+    "download_count": 96777392,
+    "project": "cython"
+   },
+   {
+    "download_count": 96749400,
+    "project": "sqlglot"
+   },
+   {
+    "download_count": 96687437,
+    "project": "jsonref"
+   },
+   {
+    "download_count": 96211916,
+    "project": "croniter"
+   },
+   {
+    "download_count": 96118437,
+    "project": "types-pyyaml"
+   },
+   {
+    "download_count": 95725181,
+    "project": "lark"
+   },
+   {
+    "download_count": 95449025,
+    "project": "langsmith"
+   },
+   {
+    "download_count": 93565079,
+    "project": "pyperclip"
+   },
+   {
+    "download_count": 93527878,
+    "project": "duckdb"
+   },
+   {
+    "download_count": 93393478,
+    "project": "safetensors"
+   },
+   {
+    "download_count": 93084734,
+    "project": "isort"
+   },
+   {
+    "download_count": 92783539,
+    "project": "rich-rst"
+   },
+   {
+    "download_count": 92537713,
+    "project": "fastuuid"
+   },
+   {
+    "download_count": 92385112,
+    "project": "slack-sdk"
+   },
+   {
+    "download_count": 92312374,
+    "project": "jupyter-client"
+   },
+   {
+    "download_count": 92228580,
+    "project": "uuid-utils"
+   },
+   {
+    "download_count": 91449336,
+    "project": "loguru"
+   },
+   {
+    "download_count": 91320793,
+    "project": "marshmallow"
+   },
+   {
+    "download_count": 91190658,
+    "project": "py-key-value-aio"
+   },
+   {
+    "download_count": 89763020,
+    "project": "pytest-mock"
+   },
+   {
+    "download_count": 89400856,
+    "project": "opentelemetry-instrumentation-asgi"
+   },
+   {
+    "download_count": 89101128,
+    "project": "databricks-sdk"
+   },
+   {
+    "download_count": 88014339,
+    "project": "xlrd"
+   },
+   {
+    "download_count": 87820587,
+    "project": "nest-asyncio"
+   },
+   {
+    "download_count": 87494633,
+    "project": "uncalled-for"
+   },
+   {
+    "download_count": 87293723,
+    "project": "google-cloud-aiplatform"
+   },
+   {
+    "download_count": 85710441,
+    "project": "pycryptodome"
+   },
+   {
+    "download_count": 85655094,
+    "project": "argon2-cffi-bindings"
+   },
+   {
+    "download_count": 85509597,
+    "project": "awscli"
+   },
+   {
+    "download_count": 85400326,
+    "project": "opentelemetry-instrumentation-fastapi"
+   },
+   {
+    "download_count": 85355760,
+    "project": "fastmcp"
+   },
+   {
+    "download_count": 85170750,
+    "project": "lz4"
+   },
+   {
+    "download_count": 84583718,
+    "project": "awswrangler"
+   },
+   {
+    "download_count": 84325410,
+    "project": "tomli-w"
+   },
+   {
+    "download_count": 84059434,
+    "project": "pdfminer-six"
+   },
+   {
+    "download_count": 83500800,
+    "project": "multiprocess"
+   },
+   {
+    "download_count": 83407679,
+    "project": "pymysql"
+   },
+   {
+    "download_count": 83141250,
+    "project": "argon2-cffi"
+   },
+   {
+    "download_count": 82877458,
+    "project": "setuptools-scm"
+   },
+   {
+    "download_count": 82686397,
+    "project": "caio"
+   },
+   {
+    "download_count": 82586157,
+    "project": "poetry-core"
+   },
+   {
+    "download_count": 82528496,
+    "project": "rfc3339-validator"
+   },
+   {
+    "download_count": 82523527,
+    "project": "fastmcp-slim"
+   },
+   {
+    "download_count": 82500275,
+    "project": "kubernetes"
+   },
+   {
+    "download_count": 81524795,
+    "project": "text-unidecode"
+   },
+   {
+    "download_count": 80589517,
+    "project": "openapi-pydantic"
+   },
+   {
+    "download_count": 80358430,
+    "project": "graphql-core"
+   },
+   {
+    "download_count": 79944646,
+    "project": "python-slugify"
+   },
+   {
+    "download_count": 79832349,
+    "project": "aiofile"
+   },
+   {
+    "download_count": 79740600,
+    "project": "pytokens"
+   },
+   {
+    "download_count": 79647199,
+    "project": "types-requests"
+   },
+   {
+    "download_count": 79550207,
+    "project": "typedload"
+   },
+   {
+    "download_count": 79128034,
+    "project": "aiosqlite"
+   },
+   {
+    "download_count": 79053765,
+    "project": "semver"
+   },
+   {
+    "download_count": 78404114,
+    "project": "pymupdf4llm"
+   },
+   {
+    "download_count": 78007437,
+    "project": "deprecation"
+   },
+   {
+    "download_count": 77890623,
+    "project": "ipython-pygments-lexers"
+   },
+   {
+    "download_count": 77880291,
+    "project": "shapely"
+   },
+   {
+    "download_count": 77620458,
+    "project": "termcolor"
+   },
+   {
+    "download_count": 76443058,
+    "project": "opentelemetry-instrumentation-requests"
+   },
+   {
+    "download_count": 76428344,
+    "project": "cbor2"
+   },
+   {
+    "download_count": 75777808,
+    "project": "vcs-versioning"
+   },
+   {
+    "download_count": 75749467,
+    "project": "faker"
+   },
+   {
+    "download_count": 75732434,
+    "project": "hypothesis"
+   },
+   {
+    "download_count": 75625894,
+    "project": "pymupdf-layout"
+   },
+   {
+    "download_count": 75616441,
+    "project": "mdit-py-plugins"
+   },
+   {
+    "download_count": 75298587,
+    "project": "pymongo"
+   },
+   {
+    "download_count": 73799699,
+    "project": "pdfplumber"
+   },
+   {
+    "download_count": 73730722,
+    "project": "bleach"
+   },
+   {
+    "download_count": 73682184,
+    "project": "invoke"
+   },
+   {
+    "download_count": 73532426,
+    "project": "typing-inspect"
+   },
+   {
+    "download_count": 73484162,
+    "project": "numba"
+   },
+   {
+    "download_count": 73450924,
+    "project": "llvmlite"
+   },
+   {
+    "download_count": 73405025,
+    "project": "mistune"
+   },
+   {
+    "download_count": 73289850,
+    "project": "polars"
+   },
+   {
+    "download_count": 73164824,
+    "project": "opencv-python-headless"
+   },
+   {
+    "download_count": 72776882,
+    "project": "wsproto"
+   },
+   {
+    "download_count": 72431798,
+    "project": "types-protobuf"
+   },
+   {
+    "download_count": 71695190,
+    "project": "requests-file"
+   },
+   {
+    "download_count": 71631411,
+    "project": "responses"
+   },
+   {
+    "download_count": 71134684,
+    "project": "comm"
+   },
+   {
+    "download_count": 70495010,
+    "project": "arrow"
+   },
+   {
+    "download_count": 70044422,
+    "project": "mccabe"
+   },
+   {
+    "download_count": 69924621,
+    "project": "langchain-protocol"
+   },
+   {
+    "download_count": 69591514,
+    "project": "opentelemetry-instrumentation-httpx"
+   },
+   {
+    "download_count": 69164648,
+    "project": "antlr4-python3-runtime"
+   },
+   {
+    "download_count": 69117714,
+    "project": "ruamel-yaml-clib"
+   },
+   {
+    "download_count": 68596091,
+    "project": "toolz"
+   },
+   {
+    "download_count": 68309091,
+    "project": "mmh3"
+   },
+   {
+    "download_count": 68305946,
+    "project": "ipykernel"
+   },
+   {
+    "download_count": 68113975,
+    "project": "typeguard"
+   },
+   {
+    "download_count": 67965795,
+    "project": "linkify-it-py"
+   },
+   {
+    "download_count": 67532626,
+    "project": "polars-runtime-32"
+   },
+   {
+    "download_count": 65779703,
+    "project": "psycopg-pool"
+   },
+   {
+    "download_count": 65739981,
+    "project": "durationpy"
+   },
+   {
+    "download_count": 65529619,
+    "project": "scramp"
+   },
+   {
+    "download_count": 64213950,
+    "project": "argcomplete"
+   },
+   {
+    "download_count": 64140444,
+    "project": "importlib-resources"
+   },
+   {
+    "download_count": 63957523,
+    "project": "opentelemetry-exporter-otlp"
+   },
+   {
+    "download_count": 63733479,
+    "project": "datasets"
+   },
+   {
+    "download_count": 63123040,
+    "project": "markdownify"
+   },
+   {
+    "download_count": 63069268,
+    "project": "botocore-stubs"
+   },
+   {
+    "download_count": 62929355,
+    "project": "py4j"
+   },
+   {
+    "download_count": 62912839,
+    "project": "nbclient"
+   },
+   {
+    "download_count": 62198474,
+    "project": "bracex"
+   },
+   {
+    "download_count": 62038885,
+    "project": "cssselect2"
+   },
+   {
+    "download_count": 61614110,
+    "project": "pydantic-extra-types"
+   },
+   {
+    "download_count": 61471133,
+    "project": "plotly"
+   },
+   {
+    "download_count": 61272675,
+    "project": "nbconvert"
+   },
+   {
+    "download_count": 60946663,
+    "project": "psycopg2"
+   },
+   {
+    "download_count": 60636255,
+    "project": "langgraph"
+   },
+   {
+    "download_count": 60401977,
+    "project": "deepdiff"
+   },
+   {
+    "download_count": 60291630,
+    "project": "smart-open"
+   },
+   {
+    "download_count": 59978889,
+    "project": "wcmatch"
+   },
+   {
+    "download_count": 59951546,
+    "project": "jsonpath-ng"
+   },
+   {
+    "download_count": 59920990,
+    "project": "types-s3transfer"
+   },
+   {
+    "download_count": 59449428,
+    "project": "pandocfilters"
+   },
+   {
+    "download_count": 59440901,
+    "project": "pycodestyle"
+   },
+   {
+    "download_count": 59203074,
+    "project": "jupyterlab-pygments"
+   },
+   {
+    "download_count": 58689300,
+    "project": "google-cloud-secret-manager"
+   },
+   {
+    "download_count": 58514131,
+    "project": "ormsgpack"
+   },
+   {
+    "download_count": 58477262,
+    "project": "langgraph-sdk"
+   },
+   {
+    "download_count": 58143576,
+    "project": "pyright"
+   },
+   {
+    "download_count": 58132162,
+    "project": "torch"
+   },
+   {
+    "download_count": 57967878,
+    "project": "pendulum"
+   },
+   {
+    "download_count": 57966071,
+    "project": "backports-zstd"
+   },
+   {
+    "download_count": 57957952,
+    "project": "textual"
+   },
+   {
+    "download_count": 57711719,
+    "project": "langgraph-checkpoint"
+   },
+   {
+    "download_count": 57118761,
+    "project": "av"
+   },
+   {
+    "download_count": 57082882,
+    "project": "click-plugins"
+   },
+   {
+    "download_count": 56900368,
+    "project": "redshift-connector"
+   },
+   {
+    "download_count": 56755959,
+    "project": "langgraph-prebuilt"
+   },
+   {
+    "download_count": 56633309,
+    "project": "aiohttp-retry"
+   },
+   {
+    "download_count": 56485562,
+    "project": "kombu"
+   },
+   {
+    "download_count": 56461285,
+    "project": "installer"
+   },
+   {
+    "download_count": 56071161,
+    "project": "pg8000"
+   },
+   {
+    "download_count": 55728932,
+    "project": "pycryptodomex"
+   },
+   {
+    "download_count": 55626829,
+    "project": "amqp"
+   },
+   {
+    "download_count": 55184782,
+    "project": "billiard"
+   },
+   {
+    "download_count": 55169195,
+    "project": "datadog"
+   },
+   {
+    "download_count": 54611755,
+    "project": "requests-aws4auth"
+   },
+   {
+    "download_count": 54143035,
+    "project": "msrest"
+   },
+   {
+    "download_count": 54002215,
+    "project": "boolean-py"
+   },
+   {
+    "download_count": 53933173,
+    "project": "dulwich"
+   },
+   {
+    "download_count": 53902687,
+    "project": "license-expression"
+   },
+   {
+    "download_count": 53778121,
+    "project": "celery"
+   },
+   {
+    "download_count": 53628802,
+    "project": "click-repl"
+   },
+   {
+    "download_count": 53503433,
+    "project": "moto"
+   },
+   {
+    "download_count": 52962534,
+    "project": "ty"
+   },
+   {
+    "download_count": 52726244,
+    "project": "vine"
+   },
+   {
+    "download_count": 52584376,
+    "project": "click-didyoumean"
+   },
+   {
+    "download_count": 52297335,
+    "project": "flask-cors"
+   },
+   {
+    "download_count": 52265780,
+    "project": "semantic-version"
+   },
+   {
+    "download_count": 52103766,
+    "project": "django"
+   },
+   {
+    "download_count": 51743800,
+    "project": "humanize"
+   },
+   {
+    "download_count": 51679339,
+    "project": "absl-py"
+   },
+   {
+    "download_count": 51593688,
+    "project": "stripe"
+   },
+   {
+    "download_count": 51533281,
+    "project": "zope-interface"
+   },
+   {
+    "download_count": 51238646,
+    "project": "pyflakes"
+   },
+   {
+    "download_count": 51015581,
+    "project": "types-toml"
+   },
+   {
+    "download_count": 50988368,
+    "project": "simplejson"
+   },
+   {
+    "download_count": 50887621,
+    "project": "phonenumbers"
+   },
+   {
+    "download_count": 50727014,
+    "project": "py-serializable"
+   },
+   {
+    "download_count": 50670158,
+    "project": "dataclasses-json"
+   },
+   {
+    "download_count": 50407965,
+    "project": "packageurl-python"
+   },
+   {
+    "download_count": 50388441,
+    "project": "cyclonedx-python-lib"
+   },
+   {
+    "download_count": 49891137,
+    "project": "prettytable"
+   },
+   {
+    "download_count": 49749959,
+    "project": "pkginfo"
+   },
+   {
+    "download_count": 49732132,
+    "project": "imageio"
+   },
+   {
+    "download_count": 49315443,
+    "project": "webcolors"
+   },
+   {
+    "download_count": 49307916,
+    "project": "grpclib"
+   },
+   {
+    "download_count": 49303713,
+    "project": "humanfriendly"
+   },
+   {
+    "download_count": 49196121,
+    "project": "boto3-stubs"
+   },
+   {
+    "download_count": 49185812,
+    "project": "posthog"
+   },
+   {
+    "download_count": 49185064,
+    "project": "json-repair"
+   },
+   {
+    "download_count": 49150125,
+    "project": "ijson"
+   },
+   {
+    "download_count": 49125464,
+    "project": "json5"
+   },
+   {
+    "download_count": 48767060,
+    "project": "tree-sitter"
+   },
+   {
+    "download_count": 48691221,
+    "project": "nltk"
+   },
+   {
+    "download_count": 47911489,
+    "project": "pyspark"
+   },
+   {
+    "download_count": 47751820,
+    "project": "future"
+   },
+   {
+    "download_count": 47723661,
+    "project": "filetype"
+   },
+   {
+    "download_count": 47545543,
+    "project": "colorlog"
+   },
+   {
+    "download_count": 47511340,
+    "project": "google-cloud-resource-manager"
+   },
+   {
+    "download_count": 47383554,
+    "project": "types-certifi"
+   },
+   {
+    "download_count": 47354250,
+    "project": "pytest-rerunfailures"
+   },
+   {
+    "download_count": 47258899,
+    "project": "modal"
+   },
+   {
+    "download_count": 47257974,
+    "project": "olefile"
+   },
+   {
+    "download_count": 47163604,
+    "project": "portalocker"
+   },
+   {
+    "download_count": 47095781,
+    "project": "langchain-openai"
+   },
+   {
+    "download_count": 47075264,
+    "project": "orderly-set"
+   },
+   {
+    "download_count": 47051552,
+    "project": "fastapi-cli"
+   },
+   {
+    "download_count": 46892256,
+    "project": "ddtrace"
+   },
+   {
+    "download_count": 46854809,
+    "project": "py"
+   },
+   {
+    "download_count": 46753488,
+    "project": "temporalio"
+   },
+   {
+    "download_count": 46752502,
+    "project": "synchronicity"
+   },
+   {
+    "download_count": 46697660,
+    "project": "confluent-kafka"
+   },
+   {
+    "download_count": 46556828,
+    "project": "opentelemetry-instrumentation-threading"
+   },
+   {
+    "download_count": 46410468,
+    "project": "isoduration"
+   },
+   {
+    "download_count": 46320865,
+    "project": "triton"
+   },
+   {
+    "download_count": 46081521,
+    "project": "rich-toolkit"
+   },
+   {
+    "download_count": 45851581,
+    "project": "fqdn"
+   },
+   {
+    "download_count": 45331898,
+    "project": "fakeredis"
+   },
+   {
+    "download_count": 45228899,
+    "project": "pyphen"
+   },
+   {
+    "download_count": 45120895,
+    "project": "pip-requirements-parser"
+   },
+   {
+    "download_count": 44982382,
+    "project": "uri-template"
+   },
+   {
+    "download_count": 44796111,
+    "project": "nh3"
+   },
+   {
+    "download_count": 44766908,
+    "project": "thrift"
+   },
+   {
+    "download_count": 44656825,
+    "project": "pysocks"
+   },
+   {
+    "download_count": 44600751,
+    "project": "nexus-rpc"
+   },
+   {
+    "download_count": 44540238,
+    "project": "dateparser"
+   },
+   {
+    "download_count": 44461909,
+    "project": "zopfli"
+   },
+   {
+    "download_count": 44259054,
+    "project": "weasyprint"
+   },
+   {
+    "download_count": 44009770,
+    "project": "pyotp"
+   },
+   {
+    "download_count": 43884821,
+    "project": "bytecode"
+   },
+   {
+    "download_count": 43750264,
+    "project": "azure-keyvault-secrets"
+   },
+   {
+    "download_count": 43577523,
+    "project": "pygithub"
+   },
+   {
+    "download_count": 43307280,
+    "project": "google-cloud-pubsub"
+   },
+   {
+    "download_count": 43295830,
+    "project": "poetry"
+   },
+   {
+    "download_count": 43019509,
+    "project": "statsmodels"
+   },
+   {
+    "download_count": 42967214,
+    "project": "pgvector"
+   },
+   {
+    "download_count": 42864860,
+    "project": "crashtest"
+   },
+   {
+    "download_count": 42727967,
+    "project": "pydyf"
+   },
+   {
+    "download_count": 42664043,
+    "project": "apscheduler"
+   },
+   {
+    "download_count": 42613042,
+    "project": "limits"
+   },
+   {
+    "download_count": 42510273,
+    "project": "nvidia-nccl-cu13"
+   },
+   {
+    "download_count": 42357173,
+    "project": "qrcode"
+   },
+   {
+    "download_count": 42266563,
+    "project": "grimp"
+   },
+   {
+    "download_count": 42243067,
+    "project": "cleo"
+   },
+   {
+    "download_count": 42234630,
+    "project": "lazy-loader"
+   },
+   {
+    "download_count": 42213190,
+    "project": "async-lru"
+   },
+   {
+    "download_count": 42183765,
+    "project": "omegaconf"
+   },
+   {
+    "download_count": 42168368,
+    "project": "nest-asyncio2"
+   },
+   {
+    "download_count": 41984925,
+    "project": "pip-api"
+   },
+   {
+    "download_count": 41805936,
+    "project": "pip-audit"
+   },
+   {
+    "download_count": 41583768,
+    "project": "inflection"
+   },
+   {
+    "download_count": 41581385,
+    "project": "rfc3986-validator"
+   },
+   {
+    "download_count": 41577743,
+    "project": "testcontainers"
+   },
+   {
+    "download_count": 41573699,
+    "project": "altair"
+   },
+   {
+    "download_count": 41387006,
+    "project": "ecdsa"
+   },
+   {
+    "download_count": 41292776,
+    "project": "envier"
+   },
+   {
+    "download_count": 41218420,
+    "project": "langchain-text-splitters"
+   },
+   {
+    "download_count": 41120221,
+    "project": "tldextract"
+   },
+   {
+    "download_count": 40755346,
+    "project": "flake8"
+   },
+   {
+    "download_count": 40635906,
+    "project": "msgspec"
+   },
+   {
+    "download_count": 40572703,
+    "project": "types-python-dateutil"
+   },
+   {
+    "download_count": 40390657,
+    "project": "patsy"
+   },
+   {
+    "download_count": 40316663,
+    "project": "peewee"
+   },
+   {
+    "download_count": 40090372,
+    "project": "claude-agent-sdk"
+   },
+   {
+    "download_count": 39862321,
+    "project": "astroid"
+   },
+   {
+    "download_count": 39697140,
+    "project": "freezegun"
+   },
+   {
+    "download_count": 39333357,
+    "project": "coloredlogs"
+   },
+   {
+    "download_count": 39262675,
+    "project": "import-linter"
+   },
+   {
+    "download_count": 39068506,
+    "project": "opentelemetry-instrumentation-logging"
+   },
+   {
+    "download_count": 39031663,
+    "project": "tinyhtml5"
+   },
+   {
+    "download_count": 38899916,
+    "project": "trio"
+   },
+   {
+    "download_count": 38899829,
+    "project": "pytest-split"
+   },
+   {
+    "download_count": 38804086,
+    "project": "opentelemetry-instrumentation-sqlalchemy"
+   },
+   {
+    "download_count": 38741526,
+    "project": "pylint"
+   },
+   {
+    "download_count": 38437304,
+    "project": "graphviz"
+   },
+   {
+    "download_count": 38369774,
+    "project": "mypy-boto3-s3"
+   },
+   {
+    "download_count": 38222248,
+    "project": "hiredis"
+   },
+   {
+    "download_count": 38188560,
+    "project": "strands-agents"
+   },
+   {
+    "download_count": 38111338,
+    "project": "stevedore"
+   },
+   {
+    "download_count": 37985338,
+    "project": "genai-prices"
+   },
+   {
+    "download_count": 37939396,
+    "project": "pymssql"
+   },
+   {
+    "download_count": 37804197,
+    "project": "logfire-api"
+   },
+   {
+    "download_count": 37769008,
+    "project": "ml-dtypes"
+   },
+   {
+    "download_count": 37653338,
+    "project": "pycountry"
+   },
+   {
+    "download_count": 37539472,
+    "project": "widgetsnbextension"
+   },
+   {
+    "download_count": 37458687,
+    "project": "databricks-sql-connector"
+   },
+   {
+    "download_count": 37129803,
+    "project": "pydantic-ai-slim"
+   },
+   {
+    "download_count": 37011216,
+    "project": "entrypoints"
+   },
+   {
+    "download_count": 36957541,
+    "project": "lazy-object-proxy"
+   },
+   {
+    "download_count": 36827414,
+    "project": "fastapi-cloud-cli"
+   },
+   {
+    "download_count": 36805395,
+    "project": "opentelemetry-instrumentation-dbapi"
+   },
+   {
+    "download_count": 36728478,
+    "project": "pydantic-graph"
+   },
+   {
+    "download_count": 36726120,
+    "project": "setproctitle"
+   },
+   {
+    "download_count": 36705169,
+    "project": "jupyterlab-widgets"
+   },
+   {
+    "download_count": 36677544,
+    "project": "azure-common"
+   },
+   {
+    "download_count": 36610846,
+    "project": "send2trash"
+   },
+   {
+    "download_count": 36377584,
+    "project": "ipywidgets"
+   },
+   {
+    "download_count": 36310390,
+    "project": "cattrs"
+   },
+   {
+    "download_count": 36241984,
+    "project": "rignore"
+   },
+   {
+    "download_count": 36113213,
+    "project": "jupyter-server"
+   },
+   {
+    "download_count": 36074838,
+    "project": "google-cloud-firestore"
+   },
+   {
+    "download_count": 35821114,
+    "project": "pytest-runner"
+   },
+   {
+    "download_count": 35817968,
+    "project": "h5py"
+   },
+   {
+    "download_count": 35727264,
+    "project": "elasticsearch"
+   },
+   {
+    "download_count": 35694486,
+    "project": "libcst"
+   },
+   {
+    "download_count": 35373157,
+    "project": "amazon-ion"
+   },
+   {
+    "download_count": 35343948,
+    "project": "opensearch-py"
+   },
+   {
+    "download_count": 35285845,
+    "project": "pbs-installer"
+   },
+   {
+    "download_count": 35285730,
+    "project": "cuda-bindings"
+   },
+   {
+    "download_count": 35253749,
+    "project": "soundfile"
+   },
+   {
+    "download_count": 35136402,
+    "project": "rfc3987-syntax"
+   },
+   {
+    "download_count": 35133206,
+    "project": "postgrest"
+   },
+   {
+    "download_count": 35018163,
+    "project": "realtime"
+   },
+   {
+    "download_count": 34951889,
+    "project": "storage3"
+   },
+   {
+    "download_count": 34853435,
+    "project": "google-cloud-appengine-logging"
+   },
+   {
+    "download_count": 34820427,
+    "project": "supabase"
+   },
+   {
+    "download_count": 34759035,
+    "project": "findpython"
+   },
+   {
+    "download_count": 34740434,
+    "project": "pillow-heif"
+   },
+   {
+    "download_count": 34727338,
+    "project": "fastar"
+   },
+   {
+    "download_count": 34713338,
+    "project": "backports-tarfile"
+   },
+   {
+    "download_count": 34330574,
+    "project": "curl-cffi"
+   },
+   {
+    "download_count": 34328174,
+    "project": "types-awscrt"
+   },
+   {
+    "download_count": 34241237,
+    "project": "scikit-image"
+   },
+   {
+    "download_count": 34227885,
+    "project": "dask"
+   },
+   {
+    "download_count": 34014454,
+    "project": "snowballstemmer"
+   },
+   {
+    "download_count": 33986693,
+    "project": "cuda-pathfinder"
+   },
+   {
+    "download_count": 33931074,
+    "project": "agent-client-protocol"
+   },
+   {
+    "download_count": 33887264,
+    "project": "opencv-python"
+   },
+   {
+    "download_count": 33836655,
+    "project": "terminado"
+   },
+   {
+    "download_count": 33689924,
+    "project": "passlib"
+   },
+   {
+    "download_count": 33573056,
+    "project": "tifffile"
+   },
+   {
+    "download_count": 33556852,
+    "project": "graphene"
+   },
+   {
+    "download_count": 33372106,
+    "project": "graphql-relay"
+   },
+   {
+    "download_count": 33318438,
+    "project": "google-cloud-audit-log"
+   },
+   {
+    "download_count": 33287834,
+    "project": "langchain-google-vertexai"
+   },
+   {
+    "download_count": 33282368,
+    "project": "google-cloud-logging"
+   },
+   {
+    "download_count": 33261612,
+    "project": "click-option-group"
+   },
+   {
+    "download_count": 33247595,
+    "project": "clickhouse-connect"
+   },
+   {
+    "download_count": 33181144,
+    "project": "py-partiql-parser"
+   },
+   {
+    "download_count": 33066644,
+    "project": "respx"
+   },
+   {
+    "download_count": 33060954,
+    "project": "fpdf2"
+   },
+   {
+    "download_count": 32976207,
+    "project": "cedarpy"
+   },
+   {
+    "download_count": 32959550,
+    "project": "jupyter-events"
+   },
+   {
+    "download_count": 32934059,
+    "project": "opentelemetry-instrumentation-wsgi"
+   },
+   {
+    "download_count": 32655474,
+    "project": "jupyterlab"
+   },
+   {
+    "download_count": 32567675,
+    "project": "jupyter-server-terminals"
+   },
+   {
+    "download_count": 32565477,
+    "project": "outcome"
+   },
+   {
+    "download_count": 32306853,
+    "project": "aioboto3"
+   },
+   {
+    "download_count": 32179857,
+    "project": "gspread"
+   },
+   {
+    "download_count": 32073808,
+    "project": "zeep"
+   },
+   {
+    "download_count": 32016965,
+    "project": "supabase-auth"
+   },
+   {
+    "download_count": 31997027,
+    "project": "partd"
+   },
+   {
+    "download_count": 31932167,
+    "project": "fastavro"
+   },
+   {
+    "download_count": 31904420,
+    "project": "locket"
+   },
+   {
+    "download_count": 31864780,
+    "project": "supabase-functions"
+   },
+   {
+    "download_count": 31810075,
+    "project": "xgboost"
+   },
+   {
+    "download_count": 31628299,
+    "project": "nodejs-wheel-binaries"
+   },
+   {
+    "download_count": 31474682,
+    "project": "holidays"
+   },
+   {
+    "download_count": 31455338,
+    "project": "pyroaring"
+   },
+   {
+    "download_count": 31429609,
+    "project": "langfuse"
+   },
+   {
+    "download_count": 30850253,
+    "project": "seaborn"
+   },
+   {
+    "download_count": 30826202,
+    "project": "inflect"
+   },
+   {
+    "download_count": 30799548,
+    "project": "jupyterlab-server"
+   },
+   {
+    "download_count": 30779338,
+    "project": "strenum"
+   },
+   {
+    "download_count": 30697901,
+    "project": "bandit"
+   },
+   {
+    "download_count": 30563486,
+    "project": "questionary"
+   },
+   {
+    "download_count": 30452853,
+    "project": "pyodbc"
+   },
+   {
+    "download_count": 30308331,
+    "project": "lupa"
+   },
+   {
+    "download_count": 30214178,
+    "project": "notebook-shim"
+   },
+   {
+    "download_count": 30166918,
+    "project": "python-jose"
+   },
+   {
+    "download_count": 30048100,
+    "project": "nvidia-cudnn-cu13"
+   },
+   {
+    "download_count": 30035015,
+    "project": "notebook"
+   },
+   {
+    "download_count": 29990247,
+    "project": "unidiff"
+   },
+   {
+    "download_count": 29863888,
+    "project": "imageio-ffmpeg"
+   },
+   {
+    "download_count": 29756956,
+    "project": "opentelemetry-instrumentation-urllib3"
+   },
+   {
+    "download_count": 29730605,
+    "project": "nvidia-cublas"
+   },
+   {
+    "download_count": 29676904,
+    "project": "sentencepiece"
+   },
+   {
+    "download_count": 29639225,
+    "project": "overrides"
+   },
+   {
+    "download_count": 29637325,
+    "project": "strictyaml"
+   },
+   {
+    "download_count": 29586280,
+    "project": "bidict"
+   },
+   {
+    "download_count": 29541240,
+    "project": "pytesseract"
+   },
+   {
+    "download_count": 29533643,
+    "project": "cramjam"
+   },
+   {
+    "download_count": 29525105,
+    "project": "mlflow-skinny"
+   },
+   {
+    "download_count": 29487665,
+    "project": "boltons"
+   },
+   {
+    "download_count": 29441036,
+    "project": "djangorestframework"
+   },
+   {
+    "download_count": 29282668,
+    "project": "pybreaker"
+   },
+   {
+    "download_count": 29275995,
+    "project": "jupyter-lsp"
+   },
+   {
+    "download_count": 29207787,
+    "project": "gcsfs"
+   },
+   {
+    "download_count": 29134673,
+    "project": "lazy-importer"
+   },
+   {
+    "download_count": 29058850,
+    "project": "langchain-community"
+   },
+   {
+    "download_count": 28892862,
+    "project": "mashumaro"
+   },
+   {
+    "download_count": 28866499,
+    "project": "opentelemetry-instrumentation-django"
+   },
+   {
+    "download_count": 28727370,
+    "project": "html5lib"
+   },
+   {
+    "download_count": 28575397,
+    "project": "ujson"
+   },
+   {
+    "download_count": 28398591,
+    "project": "awscrt"
+   },
+   {
+    "download_count": 28371630,
+    "project": "ply"
+   },
+   {
+    "download_count": 28279074,
+    "project": "sqlmodel"
+   },
+   {
+    "download_count": 28263119,
+    "project": "simple-websocket"
+   },
+   {
+    "download_count": 28221057,
+    "project": "nvidia-cufft"
+   },
+   {
+    "download_count": 28198768,
+    "project": "unidecode"
+   },
+   {
+    "download_count": 28118856,
+    "project": "nvidia-cusolver"
+   },
+   {
+    "download_count": 28107012,
+    "project": "ninja"
+   },
+   {
+    "download_count": 28101150,
+    "project": "dacite"
+   },
+   {
+    "download_count": 28073079,
+    "project": "nvidia-nvjitlink"
+   },
+   {
+    "download_count": 27945573,
+    "project": "opentelemetry-instrumentation-psycopg2"
+   },
+   {
+    "download_count": 27933593,
+    "project": "nvidia-cusparse"
+   },
+   {
+    "download_count": 27896205,
+    "project": "nvidia-cuda-nvrtc"
+   },
+   {
+    "download_count": 27891490,
+    "project": "selenium"
+   },
+   {
+    "download_count": 27860844,
+    "project": "nvidia-nvshmem-cu13"
+   },
+   {
+    "download_count": 27806408,
+    "project": "python-socketio"
+   },
+   {
+    "download_count": 27623512,
+    "project": "python-engineio"
+   },
+   {
+    "download_count": 27573927,
+    "project": "diff-cover"
+   },
+   {
+    "download_count": 27548838,
+    "project": "glom"
+   },
+   {
+    "download_count": 27504243,
+    "project": "cloudpathlib"
+   },
+   {
+    "download_count": 27498984,
+    "project": "retry"
+   },
+   {
+    "download_count": 27498760,
+    "project": "face"
+   },
+   {
+    "download_count": 27464353,
+    "project": "db-dtypes"
+   },
+   {
+    "download_count": 27441806,
+    "project": "diskcache"
+   },
+   {
+    "download_count": 27386313,
+    "project": "gevent"
+   },
+   {
+    "download_count": 27346182,
+    "project": "ctranslate2"
+   },
+   {
+    "download_count": 27318992,
+    "project": "pytest-django"
+   },
+   {
+    "download_count": 27278421,
+    "project": "yamllint"
+   },
+   {
+    "download_count": 27273378,
+    "project": "einops"
+   },
+   {
+    "download_count": 27250649,
+    "project": "oauth2client"
+   },
+   {
+    "download_count": 27175159,
+    "project": "nvidia-cuda-runtime"
+   },
+   {
+    "download_count": 27167277,
+    "project": "openapi-schema-validator"
+   },
+   {
+    "download_count": 27003858,
+    "project": "opentelemetry-instrumentation-redis"
+   },
+   {
+    "download_count": 26903677,
+    "project": "cuda-toolkit"
+   },
+   {
+    "download_count": 26816454,
+    "project": "appdirs"
+   },
+   {
+    "download_count": 26807309,
+    "project": "nvidia-cuda-cupti"
+   },
+   {
+    "download_count": 26803679,
+    "project": "aenum"
+   },
+   {
+    "download_count": 26795449,
+    "project": "pytimeparse"
+   },
+   {
+    "download_count": 26733436,
+    "project": "catalogue"
+   },
+   {
+    "download_count": 26718320,
+    "project": "ddtrace-internal"
+   },
+   {
+    "download_count": 26700847,
+    "project": "openapi-spec-validator"
+   },
+   {
+    "download_count": 26554779,
+    "project": "shortuuid"
+   },
+   {
+    "download_count": 26515097,
+    "project": "opentelemetry-instrumentation-aiohttp-client"
+   },
+   {
+    "download_count": 26499397,
+    "project": "uc-micro-py"
+   },
+   {
+    "download_count": 26494592,
+    "project": "tblib"
+   },
+   {
+    "download_count": 26387189,
+    "project": "zope-event"
+   },
+   {
+    "download_count": 26373414,
+    "project": "socksio"
+   },
+   {
+    "download_count": 26236443,
+    "project": "dbt-adapters"
+   },
+   {
+    "download_count": 26211715,
+    "project": "events"
+   },
+   {
+    "download_count": 26179729,
+    "project": "google-re2"
+   },
+   {
+    "download_count": 26161104,
+    "project": "langchain-anthropic"
+   },
+   {
+    "download_count": 26148331,
+    "project": "opentelemetry-instrumentation-flask"
+   },
+   {
+    "download_count": 26141075,
+    "project": "pyproj"
+   },
+   {
+    "download_count": 26018431,
+    "project": "requirements-parser"
+   },
+   {
+    "download_count": 26007209,
+    "project": "opentelemetry-instrumentation-urllib"
+   },
+   {
+    "download_count": 25946661,
+    "project": "griffe"
+   },
+   {
+    "download_count": 25745251,
+    "project": "dbt-common"
+   },
+   {
+    "download_count": 25676579,
+    "project": "pymdown-extensions"
+   },
+   {
+    "download_count": 25649688,
+    "project": "nvidia-cusparselt-cu13"
+   },
+   {
+    "download_count": 25509824,
+    "project": "types-pytz"
+   },
+   {
+    "download_count": 25471545,
+    "project": "ordered-set"
+   },
+   {
+    "download_count": 25293395,
+    "project": "mergedeep"
+   },
+   {
+    "download_count": 25225302,
+    "project": "trio-websocket"
+   },
+   {
+    "download_count": 25216900,
+    "project": "jsonconversion"
+   },
+   {
+    "download_count": 25191123,
+    "project": "retrying"
+   },
+   {
+    "download_count": 25169611,
+    "project": "accelerate"
+   },
+   {
+    "download_count": 25131763,
+    "project": "validators"
+   },
+   {
+    "download_count": 25101133,
+    "project": "nvidia-cufile"
+   },
+   {
+    "download_count": 25063838,
+    "project": "spacy"
+   },
+   {
+    "download_count": 25015848,
+    "project": "python-magic"
+   },
+   {
+    "download_count": 24995753,
+    "project": "parsedatetime"
+   },
+   {
+    "download_count": 24960667,
+    "project": "srsly"
+   },
+   {
+    "download_count": 24928498,
+    "project": "nvidia-nccl-cu12"
+   },
+   {
+    "download_count": 24918959,
+    "project": "mysql-connector-python"
+   },
+   {
+    "download_count": 24909654,
+    "project": "slowapi"
+   },
+   {
+    "download_count": 24887164,
+    "project": "murmurhash"
+   },
+   {
+    "download_count": 24836019,
+    "project": "nvidia-nvtx"
+   },
+   {
+    "download_count": 24762639,
+    "project": "azure-mgmt-core"
+   },
+   {
+    "download_count": 24714066,
+    "project": "thinc"
+   },
+   {
+    "download_count": 24693142,
+    "project": "docopt"
+   },
+   {
+    "download_count": 24651862,
+    "project": "blis"
+   },
+   {
+    "download_count": 24611207,
+    "project": "magika"
+   },
+   {
+    "download_count": 24566274,
+    "project": "factory-boy"
+   },
+   {
+    "download_count": 24504692,
+    "project": "twilio"
+   },
+   {
+    "download_count": 24447583,
+    "project": "cymem"
+   },
+   {
+    "download_count": 24362584,
+    "project": "preshed"
+   },
+   {
+    "download_count": 24330076,
+    "project": "delta-spark"
+   },
+   {
+    "download_count": 24306238,
+    "project": "dbt-core"
+   },
+   {
+    "download_count": 24272871,
+    "project": "azure-monitor-opentelemetry-exporter"
+   },
+   {
+    "download_count": 24169448,
+    "project": "lightgbm"
+   },
+   {
+    "download_count": 24152490,
+    "project": "pyiceberg"
+   },
+   {
+    "download_count": 23971614,
+    "project": "wasabi"
+   },
+   {
+    "download_count": 23858856,
+    "project": "mlflow"
+   },
+   {
+    "download_count": 23756990,
+    "project": "semgrep"
+   },
+   {
+    "download_count": 23687959,
+    "project": "sendgrid"
+   },
+   {
+    "download_count": 23540602,
+    "project": "papermill"
+   },
+   {
+    "download_count": 23525017,
+    "project": "pytest-metadata"
+   },
+   {
+    "download_count": 23482184,
+    "project": "confection"
+   },
+   {
+    "download_count": 23402610,
+    "project": "python-http-client"
+   },
+   {
+    "download_count": 23371789,
+    "project": "agate"
+   },
+   {
+    "download_count": 23279696,
+    "project": "weasel"
+   },
+   {
+    "download_count": 23188706,
+    "project": "datadog-api-client"
+   },
+   {
+    "download_count": 23133638,
+    "project": "spacy-legacy"
+   },
+   {
+    "download_count": 23106194,
+    "project": "spacy-loggers"
+   },
+   {
+    "download_count": 23052367,
+    "project": "cssselect"
+   },
+   {
+    "download_count": 23034814,
+    "project": "grpcio-health-checking"
+   },
+   {
+    "download_count": 22908882,
+    "project": "markitdown"
+   },
+   {
+    "download_count": 22862465,
+    "project": "yt-dlp"
+   },
+   {
+    "download_count": 22848272,
+    "project": "leather"
+   },
+   {
+    "download_count": 22834055,
+    "project": "snowflake-sqlalchemy"
+   },
+   {
+    "download_count": 22786153,
+    "project": "swifter"
+   },
+   {
+    "download_count": 22626301,
+    "project": "django-cors-headers"
+   },
+   {
+    "download_count": 22621796,
+    "project": "lxml-html-clean"
+   },
+   {
+    "download_count": 22587236,
+    "project": "dbt-extractor"
+   },
+   {
+    "download_count": 22531366,
+    "project": "elastic-transport"
+   },
+   {
+    "download_count": 22529467,
+    "project": "hvac"
+   },
+   {
+    "download_count": 22505101,
+    "project": "faster-whisper"
+   },
+   {
+    "download_count": 22479739,
+    "project": "types-setuptools"
+   },
+   {
+    "download_count": 22470682,
+    "project": "dask-expr"
+   },
+   {
+    "download_count": 22343091,
+    "project": "adal"
+   },
+   {
+    "download_count": 22336395,
+    "project": "streamlit"
+   },
+   {
+    "download_count": 22318301,
+    "project": "pandas-stubs"
+   },
+   {
+    "download_count": 22288971,
+    "project": "sentence-transformers"
+   },
+   {
+    "download_count": 22265549,
+    "project": "gql"
+   },
+   {
+    "download_count": 22202579,
+    "project": "pytest-env"
+   },
+   {
+    "download_count": 22198542,
+    "project": "ansicolors"
+   },
+   {
+    "download_count": 22093987,
+    "project": "cached-property"
+   },
+   {
+    "download_count": 22069126,
+    "project": "fire"
+   },
+   {
+    "download_count": 22034478,
+    "project": "maxminddb"
+   },
+   {
+    "download_count": 21994378,
+    "project": "schema"
+   },
+   {
+    "download_count": 21931658,
+    "project": "google-cloud-monitoring"
+   },
+   {
+    "download_count": 21867119,
+    "project": "time-machine"
+   },
+   {
+    "download_count": 21836456,
+    "project": "ua-parser"
+   },
+   {
+    "download_count": 21778843,
+    "project": "jupyter-builder"
+   },
+   {
+    "download_count": 21722349,
+    "project": "configargparse"
+   },
+   {
+    "download_count": 21691748,
+    "project": "rfc3986"
+   },
+   {
+    "download_count": 21605858,
+    "project": "emoji"
+   },
+   {
+    "download_count": 21601198,
+    "project": "google-cloud-bigquery-storage"
+   },
+   {
+    "download_count": 21552565,
+    "project": "universal-pathlib"
+   },
+   {
+    "download_count": 21471796,
+    "project": "pybase64"
+   },
+   {
+    "download_count": 21435972,
+    "project": "py-spy"
+   },
+   {
+    "download_count": 21401311,
+    "project": "cchardet"
+   },
+   {
+    "download_count": 21388336,
+    "project": "azure-storage-queue"
+   },
+   {
+    "download_count": 21364983,
+    "project": "eval-type-backport"
+   },
+   {
+    "download_count": 21337321,
+    "project": "types-jsonschema"
+   },
+   {
+    "download_count": 21291185,
+    "project": "maturin"
+   },
+   {
+    "download_count": 21048092,
+    "project": "basedpyright"
+   },
+   {
+    "download_count": 21039760,
+    "project": "imagesize"
+   },
+   {
+    "download_count": 20954937,
+    "project": "levenshtein"
+   },
+   {
+    "download_count": 20931526,
+    "project": "blake3"
+   },
+   {
+    "download_count": 20925324,
+    "project": "daff"
+   },
+   {
+    "download_count": 20831896,
+    "project": "pydeck"
+   },
+   {
+    "download_count": 20779197,
+    "project": "dbt-protos"
+   },
+   {
+    "download_count": 20659287,
+    "project": "pdf2image"
+   },
+   {
+    "download_count": 20653916,
+    "project": "oracledb"
+   },
+   {
+    "download_count": 20520948,
+    "project": "oss2"
+   },
+   {
+    "download_count": 20500323,
+    "project": "pyrsistent"
+   },
+   {
+    "download_count": 20382955,
+    "project": "azure-keyvault-keys"
+   },
+   {
+    "download_count": 20321698,
+    "project": "mock"
+   },
+   {
+    "download_count": 20293073,
+    "project": "pyarrow-hotfix"
+   },
+   {
+    "download_count": 20253590,
+    "project": "fastcore"
+   },
+   {
+    "download_count": 20241630,
+    "project": "snowplow-tracker"
+   },
+   {
+    "download_count": 20161142,
+    "project": "simple-salesforce"
+   },
+   {
+    "download_count": 20055292,
+    "project": "sphinx"
+   },
+   {
+    "download_count": 20053140,
+    "project": "uv-build"
+   },
+   {
+    "download_count": 20013619,
+    "project": "msoffcrypto-tool"
+   },
+   {
+    "download_count": 19963770,
+    "project": "pooch"
+   },
+   {
+    "download_count": 19852121,
+    "project": "resolvelib"
+   },
+   {
+    "download_count": 19812182,
+    "project": "openai-agents"
+   },
+   {
+    "download_count": 19786436,
+    "project": "langchain-google-genai"
+   },
+   {
+    "download_count": 19723680,
+    "project": "pywin32"
+   },
+   {
+    "download_count": 19720445,
+    "project": "opentelemetry-exporter-prometheus"
+   },
+   {
+    "download_count": 19644350,
+    "project": "ua-parser-builtins"
+   },
+   {
+    "download_count": 19590782,
+    "project": "wandb"
+   },
+   {
+    "download_count": 19584183,
+    "project": "cfn-lint"
+   },
+   {
+    "download_count": 19541436,
+    "project": "opentelemetry-distro"
+   },
+   {
+    "download_count": 19535194,
+    "project": "pydot"
+   },
+   {
+    "download_count": 19514273,
+    "project": "tld"
+   },
+   {
+    "download_count": 19491967,
+    "project": "opt-einsum"
+   },
+   {
+    "download_count": 19437586,
+    "project": "texttable"
+   },
+   {
+    "download_count": 19342763,
+    "project": "whitenoise"
+   },
+   {
+    "download_count": 19272415,
+    "project": "azure-storage-file-datalake"
+   },
+   {
+    "download_count": 19233209,
+    "project": "pybind11"
+   },
+   {
+    "download_count": 19197158,
+    "project": "mlflow-tracing"
+   },
+   {
+    "download_count": 19158529,
+    "project": "requests-mock"
+   },
+   {
+    "download_count": 19099463,
+    "project": "mammoth"
+   },
+   {
+    "download_count": 19074193,
+    "project": "great-expectations"
+   },
+   {
+    "download_count": 19052064,
+    "project": "vulture"
+   },
+   {
+    "download_count": 19011736,
+    "project": "slack-bolt"
+   },
+   {
+    "download_count": 18977125,
+    "project": "hatch-vcs"
+   },
+   {
+    "download_count": 18943658,
+    "project": "id"
+   },
+   {
+    "download_count": 18910938,
+    "project": "genson"
+   },
+   {
+    "download_count": 18889615,
+    "project": "torchvision"
+   },
+   {
+    "download_count": 18865621,
+    "project": "aws-requests-auth"
+   },
+   {
+    "download_count": 18808643,
+    "project": "ghapi"
+   },
+   {
+    "download_count": 18804052,
+    "project": "ansible-core"
+   },
+   {
+    "download_count": 18784850,
+    "project": "rdflib"
+   },
+   {
+    "download_count": 18666082,
+    "project": "alabaster"
+   },
+   {
+    "download_count": 18631093,
+    "project": "firebase-admin"
+   },
+   {
+    "download_count": 18577685,
+    "project": "ftfy"
+   },
+   {
+    "download_count": 18534458,
+    "project": "pycares"
+   },
+   {
+    "download_count": 18505493,
+    "project": "google-pasta"
+   },
+   {
+    "download_count": 18483687,
+    "project": "cobble"
+   },
+   {
+    "download_count": 18431442,
+    "project": "service-identity"
+   },
+   {
+    "download_count": 18394312,
+    "project": "jwcrypto"
+   },
+   {
+    "download_count": 18363475,
+    "project": "flask-login"
+   },
+   {
+    "download_count": 18301014,
+    "project": "cairosvg"
+   },
+   {
+    "download_count": 18268044,
+    "project": "kafka-python"
+   },
+   {
+    "download_count": 18234370,
+    "project": "cairocffi"
+   },
+   {
+    "download_count": 18223414,
+    "project": "pathvalidate"
+   },
+   {
+    "download_count": 18186694,
+    "project": "sphinxcontrib-jsmath"
+   },
+   {
+    "download_count": 18159524,
+    "project": "oscrypto"
+   },
+   {
+    "download_count": 18155810,
+    "project": "py-cpuinfo"
+   },
+   {
+    "download_count": 18135182,
+    "project": "datamodel-code-generator"
+   },
+   {
+    "download_count": 18115626,
+    "project": "langcodes"
+   },
+   {
+    "download_count": 18019027,
+    "project": "sphinxcontrib-serializinghtml"
+   },
+   {
+    "download_count": 18012831,
+    "project": "immutabledict"
+   },
+   {
+    "download_count": 17991786,
+    "project": "mkdocs"
+   },
+   {
+    "download_count": 17968350,
+    "project": "opentelemetry-instrumentation-botocore"
+   },
+   {
+    "download_count": 17917631,
+    "project": "logfire"
+   },
+   {
+    "download_count": 17865238,
+    "project": "courlan"
+   },
+   {
+    "download_count": 17857355,
+    "project": "cmake"
+   },
+   {
+    "download_count": 17827001,
+    "project": "sphinxcontrib-qthelp"
+   },
+   {
+    "download_count": 17824252,
+    "project": "sphinxcontrib-devhelp"
+   },
+   {
+    "download_count": 17823981,
+    "project": "tensorboard"
+   },
+   {
+    "download_count": 17822172,
+    "project": "ghp-import"
+   },
+   {
+    "download_count": 17820626,
+    "project": "aiodns"
+   },
+   {
+    "download_count": 17819823,
+    "project": "pbr"
+   },
+   {
+    "download_count": 17815369,
+    "project": "sphinxcontrib-htmlhelp"
+   },
+   {
+    "download_count": 17803694,
+    "project": "sphinxcontrib-applehelp"
+   },
+   {
+    "download_count": 17772635,
+    "project": "nvidia-cudnn-cu12"
+   },
+   {
+    "download_count": 17676919,
+    "project": "pyyaml-env-tag"
+   },
+   {
+    "download_count": 17657692,
+    "project": "hydra-core"
+   },
+   {
+    "download_count": 17648103,
+    "project": "azure-servicebus"
+   },
+   {
+    "download_count": 17611394,
+    "project": "onnx"
+   },
+   {
+    "download_count": 17567029,
+    "project": "htmldate"
+   },
+   {
+    "download_count": 17493433,
+    "project": "tox"
+   },
+   {
+    "download_count": 17474521,
+    "project": "cron-descriptor"
+   },
+   {
+    "download_count": 17388560,
+    "project": "skops"
+   },
+   {
+    "download_count": 17353149,
+    "project": "tree-sitter-javascript"
+   },
+   {
+    "download_count": 17345692,
+    "project": "flit-core"
+   },
+   {
+    "download_count": 17316483,
+    "project": "natsort"
+   },
+   {
+    "download_count": 17289717,
+    "project": "huey"
+   },
+   {
+    "download_count": 17288197,
+    "project": "opentelemetry-propagator-aws-xray"
+   },
+   {
+    "download_count": 17233414,
+    "project": "parse"
+   },
+   {
+    "download_count": 17189236,
+    "project": "nvidia-cublas-cu12"
+   },
+   {
+    "download_count": 17178315,
+    "project": "trafilatura"
+   },
+   {
+    "download_count": 17156934,
+    "project": "mkdocs-get-deps"
+   },
+   {
+    "download_count": 17151726,
+    "project": "pyserial"
+   },
+   {
+    "download_count": 17134854,
+    "project": "bs4"
+   },
+   {
+    "download_count": 17134059,
+    "project": "aws-xray-sdk"
+   },
+   {
+    "download_count": 17104624,
+    "project": "django-filter"
+   },
+   {
+    "download_count": 17057606,
+    "project": "formulaic"
+   },
+   {
+    "download_count": 17057123,
+    "project": "progressbar2"
+   },
+   {
+    "download_count": 17040421,
+    "project": "langchain-classic"
+   },
+   {
+    "download_count": 16960573,
+    "project": "python-utils"
+   },
+   {
+    "download_count": 16918475,
+    "project": "pathlib-abc"
+   },
+   {
+    "download_count": 16916107,
+    "project": "opentelemetry-instrumentation-grpc"
+   },
+   {
+    "download_count": 16908955,
+    "project": "jira"
+   },
+   {
+    "download_count": 16888608,
+    "project": "asyncssh"
+   },
+   {
+    "download_count": 16829797,
+    "project": "interface-meta"
+   },
+   {
+    "download_count": 16789040,
+    "project": "deptry"
+   },
+   {
+    "download_count": 16766662,
+    "project": "qdrant-client"
+   },
+   {
+    "download_count": 16766470,
+    "project": "typer-slim"
+   },
+   {
+    "download_count": 16749993,
+    "project": "pyclipper"
+   },
+   {
+    "download_count": 16721403,
+    "project": "jsonpickle"
+   },
+   {
+    "download_count": 16681277,
+    "project": "hyperlink"
+   },
+   {
+    "download_count": 16661623,
+    "project": "python-hcl2"
+   },
+   {
+    "download_count": 16649971,
+    "project": "youtube-transcript-api"
+   },
+   {
+    "download_count": 16574818,
+    "project": "ray"
+   },
+   {
+    "download_count": 16567113,
+    "project": "django-stubs-ext"
+   },
+   {
+    "download_count": 16534681,
+    "project": "rfc8785"
+   },
+   {
+    "download_count": 16510688,
+    "project": "drf-spectacular"
+   },
+   {
+    "download_count": 16468987,
+    "project": "sagemaker"
+   },
+   {
+    "download_count": 16399150,
+    "project": "pytest-html"
+   },
+   {
+    "download_count": 16378848,
+    "project": "bitarray"
+   },
+   {
+    "download_count": 16372698,
+    "project": "mkdocs-material"
+   },
+   {
+    "download_count": 16366342,
+    "project": "yfinance"
+   },
+   {
+    "download_count": 16328045,
+    "project": "cronsim"
+   },
+   {
+    "download_count": 16268314,
+    "project": "feedparser"
+   },
+   {
+    "download_count": 16248840,
+    "project": "detect-installer"
+   },
+   {
+    "download_count": 16233213,
+    "project": "trino"
+   },
+   {
+    "download_count": 16227811,
+    "project": "nvidia-ml-py"
+   },
+   {
+    "download_count": 16227433,
+    "project": "pydub"
+   },
+   {
+    "download_count": 16199956,
+    "project": "sqlalchemy-utils"
+   },
+   {
+    "download_count": 16147511,
+    "project": "pyspnego"
+   },
+   {
+    "download_count": 16112237,
+    "project": "prometheus-fastapi-instrumentator"
+   },
+   {
+    "download_count": 16019611,
+    "project": "pypdf2"
+   },
+   {
+    "download_count": 16008652,
+    "project": "databricks-labs-blueprint"
+   },
+   {
+    "download_count": 15944395,
+    "project": "ldap3"
+   },
+   {
+    "download_count": 15821882,
+    "project": "pyathena"
+   },
+   {
+    "download_count": 15802892,
+    "project": "nvidia-cuda-nvrtc-cu12"
+   },
+   {
+    "download_count": 15793355,
+    "project": "groq"
+   },
+   {
+    "download_count": 15701664,
+    "project": "justext"
+   },
+   {
+    "download_count": 15685994,
+    "project": "pandas-gbq"
+   },
+   {
+    "download_count": 15643811,
+    "project": "python-levenshtein"
+   },
+   {
+    "download_count": 15635194,
+    "project": "mkdocs-material-extensions"
+   },
+   {
+    "download_count": 15628891,
+    "project": "dockerfile-parse"
+   },
+   {
+    "download_count": 15628787,
+    "project": "frozendict"
+   },
+   {
+    "download_count": 15585359,
+    "project": "opentelemetry-resourcedetector-gcp"
+   },
+   {
+    "download_count": 15580686,
+    "project": "tree-sitter-typescript"
+   },
+   {
+    "download_count": 15571859,
+    "project": "backrefs"
+   },
+   {
+    "download_count": 15560814,
+    "project": "readchar"
+   },
+   {
+    "download_count": 15535451,
+    "project": "paginate"
+   },
+   {
+    "download_count": 15444964,
+    "project": "nvidia-cufft-cu12"
+   },
+   {
+    "download_count": 15428577,
+    "project": "opentelemetry-resource-detector-azure"
+   },
+   {
+    "download_count": 15407123,
+    "project": "pyrfc3339"
+   },
+   {
+    "download_count": 15373912,
+    "project": "tyro"
+   },
+   {
+    "download_count": 15358258,
+    "project": "aiokafka"
+   },
+   {
+    "download_count": 15350818,
+    "project": "google-cloud-kms"
+   },
+   {
+    "download_count": 15347672,
+    "project": "nvidia-cusparse-cu12"
+   },
+   {
+    "download_count": 15267425,
+    "project": "trimesh"
+   },
+   {
+    "download_count": 15264180,
+    "project": "nvidia-cusolver-cu12"
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:33:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://hugovk.dev/top-pypi-packages/top-pypi-packages.min.json"
+ },
+ "status": 200
+}

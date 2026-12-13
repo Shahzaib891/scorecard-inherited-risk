@@ -1,0 +1,20 @@
+{
+ "data": {
+  "description": "Typer, build great CLIs. Easy to code. Based on Python type hints.",
+  "forksCount": 1086,
+  "homepage": "https://typer.tiangolo.com/",
+  "license": "MIT",
+  "openIssuesCount": 52,
+  "projectKey": {
+   "id": "github.com/fastapi/typer"
+  },
+  "starsCount": 20637
+ },
+ "fetched_at": "2026-12-13T10:35:39+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Ffastapi%2Ftyper"
+ },
+ "status": 200
+}

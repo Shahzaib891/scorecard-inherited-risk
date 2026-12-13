@@ -1,0 +1,91 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": "",
+    "toNode": 1
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=2.0",
+    "toNode": 3
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=4.12",
+    "toNode": 4
+   },
+   {
+    "fromNode": 1,
+    "requirement": ">=2.0",
+    "toNode": 2
+   },
+   {
+    "fromNode": 3,
+    "requirement": ">=4.6.0",
+    "toNode": 4
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "alembic",
+     "system": "PYPI",
+     "version": "1.20.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "mako",
+     "system": "PYPI",
+     "version": "1.4.3"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "markupsafe",
+     "system": "PYPI",
+     "version": "3.0.4"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "sqlalchemy",
+     "system": "PYPI",
+     "version": "2.1.10"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "typing-extensions",
+     "system": "PYPI",
+     "version": "4.16.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:43+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/alembic/versions/1.20.1:dependencies"
+ },
+ "status": 200
+}

@@ -1,0 +1,78 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "cb49ceaf1293768c75fb9489befcafaaa327d89a",
+    "sourceRepository": "https://github.com/kjd/idna",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/idna/3.22/idna-3.22-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/kjd/idna"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/kjd/idna/issues"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/idna/3.22/idna-3.22-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-10T23:00:31Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/kjd/idna"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/kjd/idna"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/kjd/idna"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "idna",
+   "system": "PYPI",
+   "version": "3.22.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:15+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/idna/versions/3.22.0"
+ },
+ "status": 200
+}

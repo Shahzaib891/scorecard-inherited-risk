@@ -1,0 +1,138 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "mypy-extensions",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-13T17:32:48Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-05T18:02:41Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-07T19:03:32Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-15T18:16:29Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-23T14:08:24Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-17T22:38:55Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-17T22:38:56Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "0.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-04T11:55:11Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "0.4.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-04T12:11:25Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-22T14:54:22Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-03T16:26:32Z",
+    "versionKey": {
+     "name": "mypy-extensions",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:32+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/mypy-extensions"
+ },
+ "status": 200
+}

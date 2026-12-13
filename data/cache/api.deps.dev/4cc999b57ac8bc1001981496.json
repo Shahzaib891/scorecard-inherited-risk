@@ -1,0 +1,86 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "9de1418ad98e401c64806a0c206d08846b8a2a88",
+    "sourceRepository": "https://github.com/sqlalchemy/sqlalchemy",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/sqlalchemy/2.1.10/sqlalchemy-2.1.10-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/sqlalchemy/sqlalchemy"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://www.sqlalchemy.org"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://docs.sqlalchemy.org"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/sqlalchemy/sqlalchemy/issues"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/sqlalchemy/2.1.10/sqlalchemy-2.1.10-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-04T22:21:59Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/sqlalchemy/sqlalchemy"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/sqlalchemy/sqlalchemy"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/sqlalchemy/sqlalchemy"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "sqlalchemy",
+   "system": "PYPI",
+   "version": "2.1.10"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:19+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/sqlalchemy/versions/2.1.10"
+ },
+ "status": 200
+}

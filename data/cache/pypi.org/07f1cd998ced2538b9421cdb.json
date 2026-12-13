@@ -1,0 +1,21 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 2",
+    "Programming Language :: Python :: 3"
+   ],
+   "name": "tzdata",
+   "version": "2026.6"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/tzdata/2026.6.0/json"
+ },
+ "status": 200
+}

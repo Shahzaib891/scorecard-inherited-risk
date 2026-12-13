@@ -1,0 +1,232 @@
+{
+ "data": {
+  "description": "High level asynchronous concurrency and networking framework that works on top of either Trio or asyncio",
+  "forksCount": 378,
+  "homepage": "",
+  "license": "MIT",
+  "openIssuesCount": 170,
+  "projectKey": {
+   "id": "github.com/agronholm/anyio"
+  },
+  "scorecard": {
+   "checks": [
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#code-review"
+     },
+     "name": "Code-Review",
+     "reason": "Found 22/27 approved changesets -- score normalized to 8",
+     "score": 8
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project is \"actively maintained\".",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#maintained"
+     },
+     "name": "Maintained",
+     "reason": "30 commit(s) and 20 issue activity found in the last 90 days -- score normalized to 10",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#binary-artifacts"
+     },
+     "name": "Binary-Artifacts",
+     "reason": "no binaries found in the repo",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#dangerous-workflow"
+     },
+     "name": "Dangerous-Workflow",
+     "reason": "no dangerous workflow patterns detected",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#cii-best-practices"
+     },
+     "name": "CII-Best-Practices",
+     "reason": "no effort to earn an OpenSSF best practices badge detected",
+     "score": 0
+    },
+    {
+     "details": [
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:17: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/publish.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:19: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/publish.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/publish.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:41: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/publish.yml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/publish.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/publish.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:55: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/publish.yml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/publish.yml:57: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/publish.yml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/publish.yml:60: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/publish.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-downstream.yml:16: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test-downstream.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-downstream.yml:40: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test-downstream.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-downstream.yml:44: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test-downstream.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-downstream.yml:66: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test-downstream.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-downstream.yml:69: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test-downstream.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-downstream.yml:97: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test-downstream.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-downstream.yml:101: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test-downstream.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-downstream.yml:125: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test-downstream.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/test.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:49: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:51: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:54: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:103: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:105: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/test.yml:140: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:156: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:158: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/test.yml:174: update your workflow using https://app.stepsecurity.io/secureworkflow/agronholm/anyio/test.yml/master?enable=pin",
+      "Warn: pipCommand not pinned by hash: .github/workflows/publish.yml:24",
+      "Warn: pipCommand not pinned by hash: .github/workflows/test-downstream.yml:26",
+      "Warn: pipCommand not pinned by hash: .github/workflows/test-downstream.yml:50",
+      "Warn: pipCommand not pinned by hash: .github/workflows/test.yml:60",
+      "Warn: pipCommand not pinned by hash: .github/workflows/test.yml:114",
+      "Warn: pipCommand not pinned by hash: .github/workflows/test.yml:117",
+      "Warn: pipCommand not pinned by hash: .github/workflows/test.yml:165",
+      "Info:   0 out of  21 GitHub-owned GitHubAction dependencies pinned",
+      "Info:   4 out of  10 third-party GitHubAction dependencies pinned",
+      "Info:   0 out of   7 pipCommand dependencies pinned"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has declared and pinned the dependencies of its build process.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#pinned-dependencies"
+     },
+     "name": "Pinned-Dependencies",
+     "reason": "dependency not pinned by hash detected -- score normalized to 1",
+     "score": 1
+    },
+    {
+     "details": [
+      "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/publish.yml:53",
+      "Warn: no topLevel permission defined: .github/workflows/publish.yml:1",
+      "Warn: no topLevel permission defined: .github/workflows/test-downstream.yml:1",
+      "Warn: no topLevel permission defined: .github/workflows/test.yml:1"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project's workflows follow the principle of least privilege.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#token-permissions"
+     },
+     "name": "Token-Permissions",
+     "reason": "detected GitHub workflow tokens with excessive permissions",
+     "score": 0
+    },
+    {
+     "details": [
+      "Warn: no security policy file detected",
+      "Warn: no security file to analyze",
+      "Warn: no security file to analyze",
+      "Warn: no security file to analyze"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has published a security policy.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#security-policy"
+     },
+     "name": "Security-Policy",
+     "reason": "security policy file not detected",
+     "score": 0
+    },
+    {
+     "details": [
+      "Warn: no fuzzer integrations found"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses fuzzing.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#fuzzing"
+     },
+     "name": "Fuzzing",
+     "reason": "project is not fuzzed",
+     "score": 0
+    },
+    {
+     "details": [
+      "Info: project has a license file: LICENSE:0",
+      "Info: FSF or OSI recognized license: MIT License: LICENSE:0"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has defined a license.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#license"
+     },
+     "name": "License",
+     "reason": "license file detected",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project cryptographically signs release artifacts.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#signed-releases"
+     },
+     "name": "Signed-Releases",
+     "reason": "no releases found",
+     "score": -1
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#branch-protection"
+     },
+     "name": "Branch-Protection",
+     "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+     "score": -1
+    },
+    {
+     "details": [
+      "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/publish.yml:32"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#packaging"
+     },
+     "name": "Packaging",
+     "reason": "packaging workflow detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: 0 commits out of 26 are checked with a SAST tool"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses static code analysis.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#sast"
+     },
+     "name": "SAST",
+     "reason": "SAST tool is not run on all commits -- score normalized to 0",
+     "score": 0
+    }
+   ],
+   "date": "2026-08-24T00:00:00Z",
+   "metadata": [],
+   "overallScore": 5.6,
+   "repository": {
+    "commit": "b4e79a842706816eafc721e6203340af9a970469",
+    "name": "github.com/agronholm/anyio"
+   },
+   "scorecard": {
+    "commit": "d1fab88f54636ff366076edfc5c239f97b3c8e66",
+    "version": "v5.5.1-0.20260815060127-d1fab88f5463"
+   }
+  },
+  "starsCount": 2583
+ },
+ "fetched_at": "2026-12-13T10:35:38+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fagronholm%2Fanyio"
+ },
+ "status": 200
+}

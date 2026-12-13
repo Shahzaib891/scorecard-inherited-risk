@@ -1,0 +1,22 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+   ],
+   "name": "flatbuffers",
+   "version": "26.12.11"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:54+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/flatbuffers/26.12.11/json"
+ },
+ "status": 200
+}

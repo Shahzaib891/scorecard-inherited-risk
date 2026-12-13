@@ -1,0 +1,677 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "prometheus-client",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-09T22:53:50Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-23T22:16:50Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-07-15T20:42:01Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-09T13:09:48Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-09T15:15:46Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-07-15T18:50:28Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-02T08:45:12Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-10T16:36:46Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-19T09:39:17Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-24T20:46:13Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-31T12:00:57Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-10T22:08:11Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-19T11:36:20Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-09-14T10:37:28Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.21"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-10T22:46:18Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-11T17:18:22Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-17T19:55:47Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-23T19:38:08Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-23T19:56:53Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-06T13:36:44Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-22T08:28:54Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.0.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-14T14:39:24Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-01-15T16:28:55Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-02T15:52:09Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-08T16:34:33Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-01T17:38:52Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-29T17:38:51Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-25T20:30:57Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-28T16:02:39Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-05T21:00:56Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-08T16:07:14Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-13T14:49:11Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-23T22:09:24Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-24T21:34:42Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-10T21:20:16Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-30T17:15:31Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-21T00:46:11Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-04-03T10:53:17Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-14T15:55:03Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-20T15:24:04Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-03T14:59:10Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-16T20:50:16Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-02T14:29:00Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-11T19:50:12Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-18T20:47:23Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-12T20:12:47Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-14T15:26:24Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-09T19:53:41Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-24T19:36:40Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-10T12:16:30Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-30T10:15:20Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-03T14:28:17Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-09T13:22:47Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-15T12:41:06Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-06T15:45:49Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-19T16:30:25Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-07T10:38:57Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-20T13:35:09Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-25T12:14:33Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-16T13:34:22Z",
+    "versionKey": {
+     "name": "prometheus-client",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:50+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/prometheus-client"
+ },
+ "status": 200
+}

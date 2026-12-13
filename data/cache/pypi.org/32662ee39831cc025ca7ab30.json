@@ -1,0 +1,21 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only"
+   ],
+   "name": "importlib-metadata",
+   "version": "10.2.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:30+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/importlib-metadata/10.2.0/json"
+ },
+ "status": 200
+}

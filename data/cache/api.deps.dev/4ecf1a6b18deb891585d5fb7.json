@@ -1,0 +1,56 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://rich.readthedocs.io/en/latest/"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/Textualize/rich"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/Textualize/rich"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-04-12T08:24:02Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/textualize/rich"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "rich",
+   "system": "PYPI",
+   "version": "15.0.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:19+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/rich/versions/15.0.0"
+ },
+ "status": 200
+}

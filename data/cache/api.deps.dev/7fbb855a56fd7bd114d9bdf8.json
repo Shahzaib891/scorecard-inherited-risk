@@ -1,0 +1,86 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "a8a8b63515592650532ef49ca3992f81839d1570",
+    "sourceRepository": "https://github.com/fastapi/annotated-doc",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/annotated-doc/0.0.3/annotated_doc-0.0.3-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://github.com/fastapi/annotated-doc"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/fastapi/annotated-doc"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/fastapi/annotated-doc/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/fastapi/annotated-doc"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/annotated-doc/0.0.3/annotated_doc-0.0.3-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2025-10-24T14:57:09Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/annotated-doc"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/annotated-doc"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/annotated-doc"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "annotated-doc",
+   "system": "PYPI",
+   "version": "0.0.3"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:41+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/annotated-doc/versions/0.0.3"
+ },
+ "status": 200
+}

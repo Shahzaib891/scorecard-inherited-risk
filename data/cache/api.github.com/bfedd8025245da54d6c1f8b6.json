@@ -1,0 +1,12 @@
+{
+ "data": {
+  "full_name": "authlib/authlib"
+ },
+ "fetched_at": "2026-12-13T10:40:36+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.github.com/repos/lepture/authlib"
+ },
+ "status": 200
+}

@@ -1,0 +1,16 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [],
+   "name": "tiktoken",
+   "version": "0.14.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:40+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/tiktoken/0.14.0/json"
+ },
+ "status": 200
+}

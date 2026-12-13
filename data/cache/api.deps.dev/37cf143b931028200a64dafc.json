@@ -1,0 +1,67 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "Apache-2.0"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/huggingface/xet-core"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://huggingface.co/docs/hub/en/storage-backends#using-xet-storage"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/huggingface/xet-core/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/huggingface/xet-core"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2025-08-27T23:05:12Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/huggingface/xet-core"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/huggingface/xet-core"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "hf-xet",
+   "system": "PYPI",
+   "version": "1.1.9"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:47+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/hf-xet/versions/1.1.9"
+ },
+ "status": 200
+}

@@ -1,0 +1,86 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "4410996dd9a96864a2733ce0778bcaa112b72811",
+    "sourceRepository": "https://github.com/jd/tenacity",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/tenacity/9.2.1/tenacity-9.2.1-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "Apache-2.0"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/jd/tenacity"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://tenacity.readthedocs.io"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/jd/tenacity/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/jd/tenacity"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/tenacity/9.2.1/tenacity-9.2.1-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-10-07T12:13:00Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/jd/tenacity"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/jd/tenacity"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/jd/tenacity"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "tenacity",
+   "system": "PYPI",
+   "version": "9.2.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:19+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/tenacity/versions/9.2.1"
+ },
+ "status": 200
+}

@@ -1,0 +1,67 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/fastapi/fastapi"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/fastapi/fastapi"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://fastapi.tiangolo.com/"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/fastapi/fastapi/issues"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-07-16T15:06:19Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/fastapi"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/fastapi"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "fastapi",
+   "system": "PYPI",
+   "version": "0.139.2"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:43+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/fastapi/versions/0.139.2"
+ },
+ "status": 200
+}

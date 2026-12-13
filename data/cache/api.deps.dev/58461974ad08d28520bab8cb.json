@@ -1,0 +1,336 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "httpcore2",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-11T09:18:47Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "0.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-12T17:59:18Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-11T16:04:35Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-15T14:46:46Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-09T09:11:29Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-18T08:03:50Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-18T13:22:05Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-14T14:18:02Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-23T07:47:19Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-18T16:29:19Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-19T20:08:48Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-19T20:14:21Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-21T07:09:42Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-16T08:51:38Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-16T10:12:16Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.16.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-30T15:51:45Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-03T14:47:38Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-04T09:17:53Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.17.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-04T11:08:46Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-07T12:51:52Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-17T05:29:52Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-01T13:15:00Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-11T06:35:50Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-25T14:16:53Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-14T10:48:31Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-14T20:39:58Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-23T11:54:37Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-23T14:09:46Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-24T09:21:01Z",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.9.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:24+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/httpcore2"
+ },
+ "status": 200
+}

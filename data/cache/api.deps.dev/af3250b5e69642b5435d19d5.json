@@ -1,0 +1,82 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "ecf71a99ca739479d450b9830f43416ea0c519c7",
+    "sourceRepository": "https://github.com/cpburnz/python-pathspec",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/pathspec/1.1.1/pathspec-1.1.1-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MPL-2.0"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://python-path-specification.readthedocs.io/en/latest/index.html"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/cpburnz/python-pathspec/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/cpburnz/python-pathspec"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/pathspec/1.1.1/pathspec-1.1.1-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-04-27T01:46:07Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/cpburnz/python-pathspec"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/cpburnz/python-pathspec"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/cpburnz/python-pathspec"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "pathspec",
+   "system": "PYPI",
+   "version": "1.1.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:17+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pathspec/versions/1.1.1"
+ },
+ "status": 200
+}

@@ -1,0 +1,1095 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "cachetools",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-03-22T12:06:53Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-03-27T05:17:58Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-04-02T18:41:50Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-06T18:31:41Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-07T16:29:02Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-06-16T18:30:28Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-09-23T16:59:21Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-09-25T16:08:46Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-10-23T17:45:24Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-12T07:02:33Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-24T04:38:46Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-12-03T17:57:22Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-12-07T16:55:23Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-12-15T18:35:14Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "0.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-12-19T17:38:21Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-06T13:28:30Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-18T17:57:57Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-26T06:22:17Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-08-28T18:39:16Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-09-07T18:59:20Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-09-15T18:13:33Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-09-15T18:55:56Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-24T20:42:29Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-25T14:03:28Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-01T10:07:46Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "1.1.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-03T12:13:40Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-11T16:54:34Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "2.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-12T16:26:31Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-04T17:42:32Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-29T20:47:19Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-23T19:56:01Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "3.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-15T19:54:16Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "4.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-08T11:42:35Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "4.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-28T19:42:38Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "4.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-10T22:46:12Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "4.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-24T22:40:11Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "4.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-27T21:19:55Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "4.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "yanked",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-09-29T20:31:52Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "4.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-30T10:26:20Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "4.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-21T20:27:26Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-15T20:48:56Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-29T20:53:04Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-08T20:36:41Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-22T22:31:10Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-27T20:43:58Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-24T18:12:02Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-26T20:33:20Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-15T18:46:23Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-18T20:28:43Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-21T21:27:54Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-20T21:01:16Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "5.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-23T20:01:11Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "6.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-16T18:51:01Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "6.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-25T18:57:29Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "6.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-12T14:55:28Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "6.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-13T17:42:50Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "6.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-12T21:18:04Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "6.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-15T18:24:52Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "6.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-25T14:57:39Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "6.2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-27T20:32:58Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "6.2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-01T18:59:45Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-10T22:24:03Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-02T19:45:15Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-05T21:00:56Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-08T21:37:15Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-09T20:51:27Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-20T19:02:21Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-01T21:20:02Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-03T20:00:27Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-16T19:59:01Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-18T18:21:02Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-21T22:40:41Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-22T23:51:30Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-23T22:47:52Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.1.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-01T21:20:38Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.1.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-31T19:02:52Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.1.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-16T20:48:25Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-05T18:40:04Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-15T20:46:14Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-17T11:41:24Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-19T19:09:43Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-25T08:53:15Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-26T21:46:42Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-28T22:15:15Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-31T21:37:50Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.2.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-05T20:38:44Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-12T21:25:10Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-14T21:19:05Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-19T17:49:09Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-25T21:05:25Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-29T20:04:32Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-01T12:37:01Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "7.3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-07T07:30:30Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "8.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-17T20:20:31Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "8.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-18T21:18:26Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "8.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-25T20:20:21Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "8.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-29T21:22:46Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "8.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-01T22:56:23Z",
+    "versionKey": {
+     "name": "cachetools",
+     "system": "PYPI",
+     "version": "8.0.5"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:36+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/cachetools"
+ },
+ "status": 200
+}

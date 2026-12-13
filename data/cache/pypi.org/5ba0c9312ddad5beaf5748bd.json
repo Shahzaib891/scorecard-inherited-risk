@@ -1,0 +1,21 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy"
+   ],
+   "name": "identify",
+   "version": "2.6.20"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:55+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/identify/2.6.20/json"
+ },
+ "status": 200
+}

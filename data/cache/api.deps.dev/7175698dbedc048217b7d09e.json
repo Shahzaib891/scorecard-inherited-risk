@@ -1,0 +1,908 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "azure-core",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-29T22:16:21Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-27T16:42:34Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-05T16:27:38Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.0.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-09T16:27:24Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.0.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-07T20:03:38Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.0.0b4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-26T21:31:26Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-04T01:07:18Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-11T17:32:16Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-08T20:21:49Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-08T19:32:50Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-09T19:09:26Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.12.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-02T18:02:15Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-09T21:25:43Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.13.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-13T19:10:46Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-05T19:55:53Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.14.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-04T16:47:13Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-13T22:32:57Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.15.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-01T17:03:32Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-05T17:02:37Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-02T19:55:22Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-30T17:45:04Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-01T23:49:12Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-14T17:13:37Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-15T02:53:16Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-10T22:24:48Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-04T17:55:24Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-08T19:13:28Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-03T00:25:23Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-07T01:30:55Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "Unforeseen downstream impacts, yanking for remediation.",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2022-02-03T19:39:23Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-09T21:06:25Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-03T19:18:50Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-31T20:24:08Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-06T17:30:51Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-01T20:02:32Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-30T17:45:12Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.24.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-04T16:59:55Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-01T16:56:51Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-06T16:27:04Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-03T21:21:12Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-05T17:45:57Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.26.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-02T23:12:15Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.26.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-06T22:19:53Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.26.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-01T19:00:01Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-13T19:08:48Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.27.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-10T17:07:57Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-08T20:12:16Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-10T05:09:59Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.29.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-14T22:20:15Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.29.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-22T20:43:06Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.29.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-07T19:49:16Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.29.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-20T02:16:23Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.29.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-14T21:49:55Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.29.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-18T18:08:20Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.29.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-09T18:51:57Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-01T22:03:59Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-29T21:06:11Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.30.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-06T16:53:49Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.30.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-12T21:55:55Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-31T17:45:19Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-03T23:51:03Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-01T23:17:29Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-03T00:55:25Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-11T22:58:06Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.35.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-15T00:33:51Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-11T20:05:14Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-12T17:03:07Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.38.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-11T02:03:07Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.38.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-18T19:33:07Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.38.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-12T20:28:22Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.38.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-19T01:31:31Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.39.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-06T17:34:02Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-01T00:59:47Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.40.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-07T23:30:56Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.41.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-04T18:32:56Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-03T21:19:02Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-06T18:20:22Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-10T16:52:07Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-08T16:54:22Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-05T17:11:59Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-09T20:37:55Z",
+    "versionKey": {
+     "name": "azure-core",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:48+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/azure-core"
+ },
+ "status": 200
+}

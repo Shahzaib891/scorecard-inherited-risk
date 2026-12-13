@@ -1,0 +1,35 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "Apache-2.0"
+  ],
+  "links": [],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2025-01-10T23:31:35Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "hf-xet",
+   "system": "PYPI",
+   "version": "0.1.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:47+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/hf-xet/versions/0.1.0"
+ },
+ "status": 200
+}

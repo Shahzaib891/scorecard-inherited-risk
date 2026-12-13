@@ -1,0 +1,1073 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "typer",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-20T15:37:05Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-10T17:56:57Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-16T12:31:07Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-24T16:33:08Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-24T17:08:32Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-24T20:32:03Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-28T14:34:50Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-30T13:50:02Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-31T21:34:04Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-05T21:53:24Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-08T18:17:30Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.0.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-19T13:59:03Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-29T13:51:31Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-23T17:21:32Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-26T22:35:54Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-28T23:22:11Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-30T02:20:46Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-30T01:28:50Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.12.0.dev1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-30T01:51:48Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.12.0.dev2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-05T00:42:14Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-04T23:51:25Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.12.1.dev1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-05T00:21:05Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.12.1.dev2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-08T19:19:13Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.12.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-09T17:13:25Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.12.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-17T03:33:11Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.12.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-24T21:17:55Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.12.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-07T21:14:26Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-18T22:39:17Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-28T22:48:40Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-03T15:36:58Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-04T17:44:57Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-27T19:17:32Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.15.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-28T21:40:56Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.15.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-14T16:34:55Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.15.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-26T14:30:30Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-18T19:18:21Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-30T11:22:55Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-30T11:50:33Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-30T12:16:55Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.17.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-30T12:35:22Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.17.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-05T18:14:39Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.17.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-19T18:34:28Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.17.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-19T19:21:30Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-20T08:07:40Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-20T08:59:21Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-23T09:47:46Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-26T10:56:55Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-26T13:52:22Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-20T17:03:47Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-19T16:48:53Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-25T09:54:51Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-06T11:21:09Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-10T19:33:48Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.21.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-11T11:00:13Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-11T15:22:21Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-13T10:04:32Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-16T18:52:39Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.23.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-16T22:08:47Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-21T16:54:41Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-22T17:45:33Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.24.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-26T08:46:15Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-30T19:32:18Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-26T14:37:07Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-26T17:49:09Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-27T10:41:40Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.26.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-28T20:30:49Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.26.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-30T17:05:05Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.26.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-01T14:42:51Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.26.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-02T13:47:51Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.26.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-03T07:18:05Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.26.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-26T09:22:44Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.26.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-15T19:21:05Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-03T14:41:04Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.27.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-28T10:26:53Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.27.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-06T17:24:15Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.27.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-06T08:37:18Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-09T18:48:11Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-11T09:18:38Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.29.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-18T11:09:45Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.29.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-26T08:20:49Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.29.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-24T19:30:45Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-19T11:19:34Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-16T14:57:19Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-30T08:58:56Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-30T19:18:48Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-02T18:05:26Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-06T18:56:31Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-12T19:57:15Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-12T20:30:38Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-05T19:43:53Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-01T11:35:14Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-02T05:20:55Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-23T15:23:26Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-23T16:40:57Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-23T17:03:46Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.9.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-23T17:07:53Z",
+    "versionKey": {
+     "name": "typer",
+     "system": "PYPI",
+     "version": "0.9.4"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:32+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/typer"
+ },
+ "status": 200
+}

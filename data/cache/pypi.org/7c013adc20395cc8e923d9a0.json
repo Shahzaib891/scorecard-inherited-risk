@@ -1,0 +1,29 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Environment :: Web Environment",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: BSD License",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+   ],
+   "name": "nodeenv",
+   "version": "1.12.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:47+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/nodeenv/1.12.0/json"
+ },
+ "status": 200
+}

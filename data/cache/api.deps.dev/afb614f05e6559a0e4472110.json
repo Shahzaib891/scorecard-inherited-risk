@@ -1,0 +1,41 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": "<2.8,>=2.0.0",
+    "toNode": 1
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "scipy",
+     "system": "PYPI",
+     "version": "1.18.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "numpy",
+     "system": "PYPI",
+     "version": "2.5.5"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:34+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/scipy/versions/1.18.1:dependencies"
+ },
+ "status": 200
+}

@@ -1,0 +1,3619 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "pandas",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2009-12-25T23:58:31Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.1.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-12-17T16:52:06Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0.win-amd64-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.0.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-01-22T05:22:09Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.1.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.1.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.1.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.1.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.10.1.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-04-23T01:05:34Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.11.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.11.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.11.0.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.11.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.11.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.11.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.11.0.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.11.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-07-24T20:23:04Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.12.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.12.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.12.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.12.0.win-amd64-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.12.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.12.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.12.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.12.0.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-01-16T23:10:24Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.0.win-amd64-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.0.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-02-09T22:21:00Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.1.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.1.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.1.win-amd64-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.1.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.13.1.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-30T12:40:19Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0.win-amd64-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.0.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-07-10T23:59:03Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1.win-amd64-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.14.1.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-10-19T00:57:18Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0.win-amd64-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.0.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-08T13:35:24Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1.win-amd64-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.1.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-12-11T16:53:55Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2.win-amd64-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.15.2.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-22T13:45:05Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-05-11T01:20:48Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-13T14:13:11Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.16.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-09T14:17:29Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-11-20T19:02:00Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-03-12T15:44:29Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-05T00:26:01Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-02T15:47:13Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-03T16:32:09Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-24T17:02:06Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-05-18T15:14:26Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-05T02:46:47Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-05T17:32:13Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-05T12:30:29Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.20.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-07T21:52:03Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.20.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-28T18:51:31Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-13T04:22:18Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-31T12:44:22Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-16T02:13:32Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-13T02:18:31Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-06T15:49:22Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.23.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-07T20:28:35Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.23.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-04T18:50:30Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.23.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-25T21:22:12Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-04T03:30:07Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-14T10:12:38Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.24.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-19T00:14:18Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-22T19:21:16Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-19T02:05:01Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.25.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-01T14:48:21Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.25.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-02-20T02:00:14Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.3.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.3.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.3.0.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.3.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.3.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-09-12T22:35:52Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.0.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-09-26T03:55:34Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.1.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.1.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-10-03T06:48:14Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.2.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.2.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.2.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.2.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.2.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-10-09T23:59:30Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.3.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.3.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.3.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.3.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.3.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.3.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.4.3.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-10-25T04:35:01Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.5.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.5.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.5.0.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.5.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.5.0.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.5.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.5.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.5.0.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.5.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-11-26T04:23:05Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0.win-amd64-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-12-14T00:08:35Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.1.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.1.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.1.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.6.1.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-02-09T23:30:09Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.0.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.0.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.0.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-02-29T23:06:17Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.1.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.1.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.1.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.1.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.1.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.1.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-03-16T21:39:20Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.2.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.2.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.2.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.2.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.2.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.2.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.2.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.2.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.2.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-04-12T19:36:20Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.3.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.3.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.3.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.3.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.3.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.3.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.3.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.3.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.7.3.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-06-29T18:21:08Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.0.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.0.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.0.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-07-22T21:48:35Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.1.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.1.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.1.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.1.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.1.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.8.1.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-10-08T00:17:55Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.0.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.0.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.0.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.0.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.0.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-11-15T00:41:47Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.1.win-amd64-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.1.win-amd64-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.1.win-amd64-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.1.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.1.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "0.9.1.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-30T11:59:50Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-05T20:54:38Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-15T14:00:55Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-18T17:10:34Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-29T11:52:12Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-18T11:33:18Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-28T18:09:11Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-20T21:16:06Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-08T19:53:16Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-29T13:11:54Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-30T20:13:12Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-07T15:10:50Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-26T17:03:06Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-20T13:38:55Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-09T13:23:58Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-02T12:10:02Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-12T18:45:17Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-22T13:44:35Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-04T13:26:00Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-25T12:25:24Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-15T16:17:35Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-12T13:21:19Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-17T16:43:17Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-12T14:39:44Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-22T14:47:46Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-12T11:22:01Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-02T10:33:12Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-23T13:30:31Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-31T12:19:12Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.4.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-19T15:53:58Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-19T06:30:48Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-23T05:50:47Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-19T08:30:06Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "1.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-03T14:13:05Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-24T10:20:00Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-29T06:43:27Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-28T23:17:11Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-30T13:13:55Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-20T21:04:48Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-26T19:23:53Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-10T19:17:37Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-08T15:37:59Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-20T02:37:40Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-23T15:31:26Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-10T19:45:09Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-20T13:09:30Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-05T03:27:09Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-07T19:19:19Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-21T10:27:43Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-29T23:27:51Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "2.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-21T15:51:35Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-03T17:39:10Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.0.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-19T22:25:09Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-14T22:43:14Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.0.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-17T22:19:43Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-31T06:47:53Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-11T18:53:49Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-28T15:31:11Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-22T22:18:57Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-17T23:21:50Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-22T11:55:53Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-30T13:56:43Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.1.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-04T15:06:43Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-30T17:13:53Z",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.1.2"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pandas"
+ },
+ "status": 200
+}

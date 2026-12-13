@@ -1,0 +1,82 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "8c3143458ca38858ffea258ea1d5f22702f99da2",
+    "sourceRepository": "https://github.com/authlib/authlib",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/authlib/1.10.0b3/authlib-1.10.0b3-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/authlib/authlib/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/authlib/authlib"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://docs.authlib.org/"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/authlib/1.10.0b3/authlib-1.10.0b3-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-11T08:48:59Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/authlib/authlib"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/authlib/authlib"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/authlib/authlib"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "authlib",
+   "system": "PYPI",
+   "version": "1.10.0b3"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:34+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/authlib/versions/1.10.0b3"
+ },
+ "status": 200
+}

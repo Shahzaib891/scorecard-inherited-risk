@@ -1,0 +1,101 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": ">=8.4",
+    "toNode": 5
+   },
+   {
+    "fromNode": 5,
+    "requirement": ">=2",
+    "toNode": 1
+   },
+   {
+    "fromNode": 5,
+    "requirement": ">=24",
+    "toNode": 2
+   },
+   {
+    "fromNode": 5,
+    "requirement": "<2,>=1.6",
+    "toNode": 3
+   },
+   {
+    "fromNode": 5,
+    "requirement": ">=2.15",
+    "toNode": 4
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "pytest-asyncio",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "iniconfig",
+     "system": "PYPI",
+     "version": "2.3.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "packaging",
+     "system": "PYPI",
+     "version": "26.4.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "pluggy",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "pygments",
+     "system": "PYPI",
+     "version": "2.21.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "pytest",
+     "system": "PYPI",
+     "version": "9.2.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:42+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pytest-asyncio/versions/1.5.0:dependencies"
+ },
+ "status": 200
+}

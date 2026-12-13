@@ -1,0 +1,316 @@
+{
+ "data": {
+  "description": "The fundamental package for scientific computing with Python.",
+  "forksCount": 13114,
+  "homepage": "https://numpy.org",
+  "license": "non-standard",
+  "openIssuesCount": 2278,
+  "ossFuzz": {
+   "configUrl": "https://github.com/google/oss-fuzz/tree/master/projects/numpy",
+   "date": "2025-10-01T00:00:00Z",
+   "lineCount": 638,
+   "lineCoverCount": 128
+  },
+  "projectKey": {
+   "id": "github.com/numpy/numpy"
+  },
+  "scorecard": {
+   "checks": [
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#code-review"
+     },
+     "name": "Code-Review",
+     "reason": "all changesets reviewed",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project is \"actively maintained\".",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#maintained"
+     },
+     "name": "Maintained",
+     "reason": "30 commit(s) and 16 issue activity found in the last 90 days -- score normalized to 10",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#cii-best-practices"
+     },
+     "name": "CII-Best-Practices",
+     "reason": "no effort to earn an OpenSSF best practices badge detected",
+     "score": 0
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#dangerous-workflow"
+     },
+     "name": "Dangerous-Workflow",
+     "reason": "no dangerous workflow patterns detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: no GitHub/GitLab publishing workflow detected."
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#packaging"
+     },
+     "name": "Packaging",
+     "reason": "packaging workflow not detected",
+     "score": -1
+    },
+    {
+     "details": [
+      "Info: project has a license file: LICENSE.txt:0",
+      "Warn: project license file does not contain an FSF or OSI license."
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has defined a license.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#license"
+     },
+     "name": "License",
+     "reason": "license file detected",
+     "score": 9
+    },
+    {
+     "details": [
+      "Warn: jobLevel 'statuses' permission set to 'write': .github/workflows/circleci.yml:17",
+      "Info: jobLevel 'actions' permission set to 'read': .github/workflows/codeql.yml:31",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/codeql.yml:32",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/mypy_primer.yml:98",
+      "Info: topLevel permissions set to 'read-all': .github/workflows/circleci.yml:9",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/codeql.yml:24",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/compiler_sanitizers.yml:30",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/cygwin.yml:18",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/dependency-review.yml:11",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/emscripten.yml:15",
+      "Info: found token with 'none' permissions: .github/workflows/labeler.yml:1",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/lint.yml:24",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/linux-ibm.yml:16",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/linux.yml:32",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/linux_blas.yml:58",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/linux_qemu.yml:38",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/linux_riscv64.yml:27",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/linux_simd.yml:56",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/macos.yml:15",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/mypy_primer.yml:20",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/mypy_primer_comment.yml:11",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/pixi-packages.yml:14",
+      "Info: found token with 'none' permissions: .github/workflows/scorecards.yml:1",
+      "Info: topLevel permissions set to 'read-all': .github/workflows/stubtest.yml:2",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/typecheck.yml:43",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/wheels.yml:24",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/windows.yml:19"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project's workflows follow the principle of least privilege.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#token-permissions"
+     },
+     "name": "Token-Permissions",
+     "reason": "GitHub workflow tokens follow principle of least privilege",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#binary-artifacts"
+     },
+     "name": "Binary-Artifacts",
+     "reason": "no binaries found in the repo",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: release artifact v2.5.2 not signed: https://api.github.com/repos/numpy/numpy/releases/367542872",
+      "Warn: release artifact v2.5.1 not signed: https://api.github.com/repos/numpy/numpy/releases/349000462",
+      "Warn: release artifact v2.5.0 not signed: https://api.github.com/repos/numpy/numpy/releases/342604807",
+      "Warn: release artifact v2.5.0rc1 not signed: https://api.github.com/repos/numpy/numpy/releases/333142661",
+      "Warn: release artifact v2.4.6 not signed: https://api.github.com/repos/numpy/numpy/releases/324656344",
+      "Warn: release artifact v2.5.2 does not have provenance: https://api.github.com/repos/numpy/numpy/releases/367542872",
+      "Warn: release artifact v2.5.1 does not have provenance: https://api.github.com/repos/numpy/numpy/releases/349000462",
+      "Warn: release artifact v2.5.0 does not have provenance: https://api.github.com/repos/numpy/numpy/releases/342604807",
+      "Warn: release artifact v2.5.0rc1 does not have provenance: https://api.github.com/repos/numpy/numpy/releases/333142661",
+      "Warn: release artifact v2.4.6 does not have provenance: https://api.github.com/repos/numpy/numpy/releases/324656344"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project cryptographically signs release artifacts.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#signed-releases"
+     },
+     "name": "Signed-Releases",
+     "reason": "Project has not signed or included provenance with any releases.",
+     "score": 0
+    },
+    {
+     "details": [
+      "Info: 'allow deletion' disabled on branch 'main'",
+      "Info: 'force pushes' disabled on branch 'main'",
+      "Warn: branch 'main' does not require approvers",
+      "Warn: codeowners review is not required on branch 'main'",
+      "Warn: no status checks found to merge onto branch 'main'"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#branch-protection"
+     },
+     "name": "Branch-Protection",
+     "reason": "branch protection is not maximal on development and all release branches",
+     "score": 3
+    },
+    {
+     "details": [
+      "Info: security policy file detected: github.com/numpy/.github/SECURITY.md:1",
+      "Info: Found linked content: github.com/numpy/.github/SECURITY.md:1",
+      "Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy",
+      "Info: Found text in security policy: github.com/numpy/.github/SECURITY.md:1"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has published a security policy.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#security-policy"
+     },
+     "name": "Security-Policy",
+     "reason": "security policy file detected",
+     "score": 9
+    },
+    {
+     "details": [
+      "Info: OSSFuzz integration found"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses fuzzing.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#fuzzing"
+     },
+     "name": "Fuzzing",
+     "reason": "project is fuzzed",
+     "score": 10
+    },
+    {
+     "details": [
+      "Info: Possibly incomplete results: error parsing job operating system: .github/workflows/typecheck.yml:71",
+      "Info: Possibly incomplete results: error parsing job operating system: .github/workflows/typecheck.yml:79",
+      "Info: Possibly incomplete results: error parsing job operating system: .github/workflows/typecheck.yml:82",
+      "Info: Possibly incomplete results: error parsing job operating system: .github/workflows/typecheck.yml:85",
+      "Warn: pipCommand not pinned by hash: tools/wheels/cibw_before_build.sh:39",
+      "Warn: pipCommand not pinned by hash: tools/wheels/cibw_before_build.sh:44",
+      "Warn: pipCommand not pinned by hash: tools/wheels/cibw_before_build.sh:61",
+      "Warn: pipCommand not pinned by hash: tools/wheels/cibw_before_build.sh:64",
+      "Warn: pipCommand not pinned by hash: .github/workflows/compiler_sanitizers.yml:72",
+      "Warn: pipCommand not pinned by hash: .github/workflows/compiler_sanitizers.yml:73",
+      "Warn: pipCommand not pinned by hash: .github/workflows/compiler_sanitizers.yml:74",
+      "Warn: pipCommand not pinned by hash: .github/workflows/compiler_sanitizers.yml:116",
+      "Warn: pipCommand not pinned by hash: .github/workflows/compiler_sanitizers.yml:142",
+      "Warn: pipCommand not pinned by hash: .github/workflows/compiler_sanitizers.yml:216",
+      "Warn: pipCommand not pinned by hash: .github/workflows/compiler_sanitizers.yml:217",
+      "Warn: pipCommand not pinned by hash: .github/workflows/compiler_sanitizers.yml:218",
+      "Warn: pipCommand not pinned by hash: .github/workflows/lint.yml:43",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux-ibm.yml:75",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux-ibm.yml:76",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:76",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:77",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:78",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:124",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:125",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:132",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:141",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:254",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:261",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:266",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:276",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:304",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:305",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:306",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:309",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:446",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:447",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:448",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:452",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:216",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:346",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:347",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:348",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:349",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:352",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:356",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:364",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:394",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:395",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:396",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:87",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:90",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:92",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:177",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:211",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:240",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:273",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:283",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:142",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:303",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:304",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:305",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:369",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:370",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:407",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:408",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_simd.yml:133",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_simd.yml:207",
+      "Warn: pipCommand not pinned by hash: .github/workflows/linux_simd.yml:261",
+      "Warn: pipCommand not pinned by hash: .github/workflows/macos.yml:137",
+      "Warn: pipCommand not pinned by hash: .github/workflows/macos.yml:157",
+      "Warn: pipCommand not pinned by hash: .github/workflows/mypy_primer.yml:41",
+      "Info: 101 out of 101 GitHub-owned GitHubAction dependencies pinned",
+      "Info:  18 out of  18 third-party GitHubAction dependencies pinned",
+      "Info:   1 out of  68 pipCommand dependencies pinned"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has declared and pinned the dependencies of its build process.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#pinned-dependencies"
+     },
+     "name": "Pinned-Dependencies",
+     "reason": "dependency not pinned by hash detected -- score normalized to 3",
+     "score": 3
+    },
+    {
+     "details": [
+      "Info: SAST configuration detected: CodeQL",
+      "Info: all commits (30) are checked with a SAST tool"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses static code analysis.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#sast"
+     },
+     "name": "SAST",
+     "reason": "SAST tool is run on all commits",
+     "score": 10
+    }
+   ],
+   "date": "2026-08-24T00:00:00Z",
+   "metadata": [],
+   "overallScore": 7.6,
+   "repository": {
+    "commit": "c3fddc4df7c7d751ad956f1f008825efd475b3f7",
+    "name": "github.com/numpy/numpy"
+   },
+   "scorecard": {
+    "commit": "d1fab88f54636ff366076edfc5c239f97b3c8e66",
+    "version": "v5.5.1-0.20260815060127-d1fab88f5463"
+   }
+  },
+  "starsCount": 33690
+ },
+ "fetched_at": "2026-12-13T10:35:41+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fnumpy%2Fnumpy"
+ },
+ "status": 200
+}

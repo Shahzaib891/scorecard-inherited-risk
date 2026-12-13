@@ -1,0 +1,75 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "ef53c697b0dc7898c38b077844ed30ee69dedf5c",
+    "sourceRepository": "https://github.com/numpy/numpy-release",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/numpy/2.5.5/numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "0BSD AND BSD-3-Clause AND CC0-1.0 AND MIT AND Zlib"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/numpy/numpy"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://numpy.org"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://numpy.org/doc/"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/numpy/2.5.5/numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-15T21:31:08Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/numpy/numpy"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/numpy/numpy-release"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "numpy",
+   "system": "PYPI",
+   "version": "2.5.5"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:17+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/numpy/versions/2.5.5"
+ },
+ "status": 200
+}

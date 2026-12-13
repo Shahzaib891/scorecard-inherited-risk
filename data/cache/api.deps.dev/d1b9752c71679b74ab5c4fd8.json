@@ -1,0 +1,358 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "google-crc32c",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-10T18:39:18Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "0.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-16T22:58:59Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "0.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-11T18:20:12Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "0.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-21T00:50:54Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-07T22:20:29Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-14T19:24:31Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-14T16:55:59Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-20T17:47:52Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-30T20:28:24Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-02T16:57:44Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-07T21:27:34Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-20T20:30:17Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-05T22:43:14Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-01T14:32:35Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-03T11:53:50Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-23T19:19:15Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.6.0.dev2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-23T20:18:39Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.6.0.dev3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-27T19:40:51Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.6.0.dev4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-29T16:19:42Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.6.0.dev5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-29T22:42:27Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.6.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-17T22:26:45Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-17T18:34:58Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.7.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-26T14:41:35Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-25T00:07:18Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.7.1rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-16T00:40:26Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-11T17:52:43Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.8.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-11T18:50:00Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.8.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-12T20:18:30Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.8.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-24T21:38:14Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-24T02:37:27Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.9.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-04T01:26:34Z",
+    "versionKey": {
+     "name": "google-crc32c",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:50+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/google-crc32c"
+ },
+ "status": 200
+}

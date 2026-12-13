@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "c5229074fbd5489593a5b15daea1a7e73893806e",
+    "sourceRepository": "https://github.com/pydantic/httpx2",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/httpcore2/2.16.1/httpcore2-2.16.1-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/pydantic/httpx2"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pydantic/httpx2"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/httpcore2/2.16.1/httpcore2-2.16.1-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-16T08:51:38Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pydantic/httpx2"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pydantic/httpx2"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "httpcore2",
+   "system": "PYPI",
+   "version": "2.16.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:55+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/httpcore2/versions/2.16.1"
+ },
+ "status": 200
+}

@@ -1,0 +1,10 @@
+{
+ "data": null,
+ "fetched_at": "2026-12-13T10:35:28+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.securityscorecards.dev/projects/github.com/langchain-ai/langsmith-python"
+ },
+ "status": 404
+}

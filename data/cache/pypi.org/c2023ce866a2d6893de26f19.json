@@ -1,0 +1,26 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.9"
+   ],
+   "name": "httpx-sse",
+   "version": "0.4.3"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:45+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/httpx-sse/0.4.3/json"
+ },
+ "status": 200
+}

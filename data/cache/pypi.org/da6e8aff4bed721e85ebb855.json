@@ -1,0 +1,21 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy"
+   ],
+   "name": "cfgv",
+   "version": "3.5.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:56+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/cfgv/3.5.0/json"
+ },
+ "status": 200
+}

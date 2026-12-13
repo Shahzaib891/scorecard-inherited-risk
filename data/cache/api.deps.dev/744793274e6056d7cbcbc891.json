@@ -1,0 +1,1986 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "google-api-core",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-26T21:59:01Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-30T21:49:46Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "0.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-08T23:39:38Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "0.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-21T17:22:52Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "0.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-01-11T17:24:03Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "0.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-02-27T21:14:45Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-03-15T16:44:50Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-04-18T22:07:21Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-01T16:38:26Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-29T17:53:50Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-15T18:01:00Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-28T20:09:24Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-18T20:22:46Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-24T21:08:08Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-18T20:10:32Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-30T20:10:22Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-30T23:27:22Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.14.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-07T19:40:02Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.14.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-17T00:10:19Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-14T01:30:53Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-14T23:20:14Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-04T18:21:17Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-05T01:34:22Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-06T02:49:14Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-25T21:29:35Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-14T20:46:14Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "Pinned protobuf version was too low. See https://github.com/googleapis/python-api-core/issues/48",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2020-06-09T20:49:15Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-16T17:07:08Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-18T23:49:17Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-21T18:19:46Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-12T16:35:09Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-03T19:05:31Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.22.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-02T20:35:26Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.22.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-05T20:05:23Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.22.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-20T16:50:11Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-14T19:26:36Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-16T18:39:55Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-14T22:07:23Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-25T19:56:41Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-08T17:38:27Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-28T18:29:04Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.26.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-04T18:26:55Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-23T19:37:36Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.26.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-29T19:52:33Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.26.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-18T00:36:18Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-20T19:07:08Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-03T11:52:17Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-27T18:24:48Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-08T15:06:19Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-09T18:08:19Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-27T16:21:16Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.31.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-16T20:49:55Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.31.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-20T16:53:46Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.31.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-08T21:38:18Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.31.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-15T19:24:05Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.31.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-27T17:04:30Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.31.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-13T14:27:52Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-07T15:26:42Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-06T19:28:55Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.33.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-15T14:42:57Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.33.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-10T16:42:41Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.33.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-01T20:30:26Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-14T15:18:23Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.34.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-13T18:09:12Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.34.1rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-11T18:21:01Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-28T17:35:53Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-16T16:51:00Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-30T14:36:02Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-09T22:59:39Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-03T20:28:19Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-19T16:19:47Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.6.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-17T22:24:44Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-25T18:19:26Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-13T23:38:08Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-23T02:26:26Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-05T18:01:48Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-18T22:36:12Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-03T18:08:20Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-31T19:50:57Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-05T21:22:21Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-13T22:20:37Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-02T01:30:02Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-14T15:20:56Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-08T00:45:42Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-01T15:31:52Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-10T15:37:00Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.11.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-14T18:47:05Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-12T16:42:42Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.11.1rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-25T16:31:14Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-21T18:41:37Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.12.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-16T18:38:05Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.12.0.dev1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-11T14:57:15Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.12.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-07T18:33:43Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-02T21:02:20Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.13.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-09T21:14:48Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-09T23:16:19Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-07T16:38:25Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-04T20:14:43Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.15.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-29T21:54:32Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-13T18:59:28Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.16.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-30T21:38:47Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-02T20:05:29Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.16.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-08T16:38:56Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-06T00:14:11Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.17.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-14T15:19:43Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-13T15:16:48Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.17.1rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-21T20:16:53Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-20T20:25:40Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.18.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-30T17:02:13Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-29T21:11:58Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.19.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-24T16:51:15Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-19T15:51:32Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.19.1rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-27T20:59:17Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-26T16:21:09Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-28T17:36:58Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-02T22:21:09Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-19T18:22:40Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-12T23:40:59Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.20.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-26T23:40:59Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.20.1rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-09T13:48:37Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-08T19:59:22Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.21.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-28T16:29:51Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-23T21:19:53Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.22.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-11T17:55:09Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-28T16:30:41Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.23.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-09T20:19:35Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-27T20:49:29Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-17T00:26:45Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.24.1rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-24T00:04:59Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.24.1rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-10T15:55:24Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.24.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-02T14:45:33Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-23T16:35:55Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.25.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-07T19:35:25Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.25.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-12T20:52:19Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-12T00:01:55Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.25.1rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-03T00:07:32Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.25.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-08T21:37:36Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-22T23:54:12Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-27T22:50:25Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-28T21:34:50Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.28.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-08T22:21:36Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-07T23:36:58Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "Wheels is broken",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-12-15T18:53:55Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-16T12:43:06Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-18T20:28:10Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-30T22:48:50Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.30.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-02T21:23:06Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.30.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-09T22:57:16Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.30.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-03T14:51:26Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-16T20:35:41Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-22T16:28:22Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-06T06:22:47Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "regression in path_template.expand. See issue #18213",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2026-08-24T21:55:02Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-03T22:30:06Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-14T18:52:24Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-17T20:29:32Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.38.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-24T23:19:36Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.39.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-11T23:52:50Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-29T19:25:29Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.40.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-05T17:11:06Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.41.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-08T18:12:04Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.42.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-22T23:42:44Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.43.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-28T21:45:18Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.43.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-29T17:20:17Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.43.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-05T18:39:01Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.44.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-02T19:27:48Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.45.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-07T19:50:15Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.46.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-10T20:52:10Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.46.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-02T22:34:53Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-03T19:48:03Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-07T19:09:32Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-08T18:19:39Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-09T21:42:19Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-13T16:30:31Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-02T09:28:20Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-18T21:49:41Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-26T20:34:09Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-15T16:07:41Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-02T00:46:17Z",
+    "versionKey": {
+     "name": "google-api-core",
+     "system": "PYPI",
+     "version": "2.9.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:31+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/google-api-core"
+ },
+ "status": 200
+}

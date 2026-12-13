@@ -1,0 +1,82 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "4ec538028476f81e306bd48d96cb5247791702c5",
+    "sourceRepository": "https://github.com/aminalaee/uuid-utils",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/uuid-utils/0.17.1/uuid_utils-0.17.1-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://github.com/aminalaee/uuid-utils"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/aminalaee/uuid-utils/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/aminalaee/uuid-utils"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/uuid-utils/0.17.1/uuid_utils-0.17.1-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-09-08T11:28:53Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/aminalaee/uuid-utils"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/aminalaee/uuid-utils"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/aminalaee/uuid-utils"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "uuid-utils",
+   "system": "PYPI",
+   "version": "0.17.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:32+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/uuid-utils/versions/0.17.1"
+ },
+ "status": 200
+}

@@ -1,0 +1,52 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/pytest-dev/iniconfig"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pytest-dev/iniconfig"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2023-01-07T11:08:09Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pytest-dev/iniconfig"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "iniconfig",
+   "system": "PYPI",
+   "version": "2.0.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:58+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/iniconfig/versions/2.0.0"
+ },
+ "status": 200
+}

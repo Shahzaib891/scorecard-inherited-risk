@@ -1,0 +1,3020 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "ruamel-yaml",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-05-28T05:54:09Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-22T06:27:18Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-07-03T05:25:52Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-09-15T15:35:07Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-09-17T18:03:42Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-08T11:25:15Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-08T21:34:48Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-18T10:36:33Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-18T13:44:46Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-22T18:03:57Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-22T20:32:33Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-30T19:31:05Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-31T09:25:12Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-07-04T14:46:52Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-31T10:47:44Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-16T20:17:28Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.21"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-16T21:20:27Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.22"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-17T00:11:44Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.23"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-08-07T12:42:17Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-08-25T20:03:33Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-08-27T09:08:31Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-08-28T20:54:07Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-09-12T22:34:30Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-09-14T19:13:19Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.10.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-18T16:52:01Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-18T17:08:48Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-19T08:10:14Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-02T06:50:24Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-07-07T09:33:45Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-07T21:59:36Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-27T09:15:12Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-27T15:33:56Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-29T14:32:34Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-29T16:43:00Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-03-05T13:07:39Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-07T08:08:11Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-14T13:52:49Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.11.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-15T20:48:44Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-16T08:11:10Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-05T13:20:28Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-06T13:16:40Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-06T13:55:22Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-15T15:53:24Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-21T08:12:10Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-28T13:48:59Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-13T11:12:57Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-15T08:17:36Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-16T15:09:37Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-16T17:25:57Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-18T10:59:32Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-19T13:30:03Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-20T09:00:36Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-03T15:19:44Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-04T12:03:31Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-05T07:28:28Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-05T12:29:58Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.12.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-20T18:32:04Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-22T08:27:27Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-22T10:38:05Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-23T11:26:04Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-28T08:58:47Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-12T16:57:51Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-28T17:05:44Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-05T12:22:08Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-05T17:09:06Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-25T13:50:01Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-27T07:49:38Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-27T15:31:38Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-18T08:34:31Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-18T23:05:44Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.13.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-21T16:21:12Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-22T14:55:52Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-26T13:33:40Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-01T07:18:54Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-14T08:37:55Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-23T13:26:25Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-31T12:15:44Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-31T12:28:18Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-04T09:43:41Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-14T06:51:20Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-18T16:47:45Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-19T13:15:24Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-22T07:49:54Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.14.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-04T12:30:25Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-07T08:28:21Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-23T09:50:37Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-17T08:37:33Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.100"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-24T05:43:31Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-24T07:38:41Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-24T19:45:33Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-25T06:46:20Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-27T09:56:09Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-01T14:34:35Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-03T06:51:11Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-04T21:20:29Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-13T21:36:10Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-07T09:48:42Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-23T19:32:00Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-25T06:10:27Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.21"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-28T05:26:00Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.22"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-01T19:38:35Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.23"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-09T14:51:32Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.24"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-09T18:06:21Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.25"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-10T16:52:08Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.26"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-13T11:18:42Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.27"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-13T12:34:16Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.28"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-14T18:46:48Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.29"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-07T11:18:11Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-14T20:28:24Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.30"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-15T14:01:57Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.31"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-21T15:53:18Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-31T06:21:26Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.33"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-09-17T11:01:45Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.34"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-03T10:09:54Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.35"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-03-21T20:32:05Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.37"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-13T11:00:00Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.38"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-16T22:14:43Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.39"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-08T08:05:58Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-18T07:45:32Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.40"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-27T08:25:58Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.41"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-01T14:42:03Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.42"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-12T17:51:44Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.43"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-14T07:42:16Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.44"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-26T21:46:52Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.45"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-29T13:26:08Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.46"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-31T22:07:34Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.47"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-03T20:29:20Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.48"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-05T10:36:51Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.49"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-08T16:43:18Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-05T21:32:29Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.50"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-08T16:18:06Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.51"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-09T06:56:45Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.52"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-12T08:30:02Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.53"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-13T09:32:53Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.54"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-14T19:13:19Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.55"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-15T14:35:39Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.56"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-15T19:31:17Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.57"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-17T06:45:51Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.58"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-17T16:36:11Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.59"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-10T21:01:31Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-19T18:01:52Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.60"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-23T06:38:21Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.61"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-29T11:29:43Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.62"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-29T15:44:07Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.63"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-30T19:44:51Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.64"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-07T08:39:22Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.65"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-07T12:34:43Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.66"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-19T19:42:32Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.67"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-20T12:42:47Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.68"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-20T15:05:06Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.69"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-14T20:31:08Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-21T18:51:02Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.70"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-26T21:17:08Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.71"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-06T17:57:55Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.72"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-16T15:41:36Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.73"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-17T08:08:35Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.74"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-27T16:37:30Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.75"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-01T15:05:06Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.76"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-09T10:10:38Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.77"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-15T17:21:17Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.78"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-21T09:32:12Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.79"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-15T18:58:09Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-26T09:01:02Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.80"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-06T17:56:07Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.81"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-28T17:13:48Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.82"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-02T19:57:32Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.83"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-07T14:55:27Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.84"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-08T08:25:24Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.85"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-16T08:45:52Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.86"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-22T21:53:39Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.87"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-12T21:52:52Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.88"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-27T22:06:43Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.89"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-16T07:42:09Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-04T06:42:25Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.90"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-05T20:17:17Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.91"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-16T07:03:32Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.92"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-21T15:55:28Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.93"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-23T07:06:35Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.94"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-15T22:45:39Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.95"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-16T20:59:19Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.96"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-06T05:29:08Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.97"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-09T11:09:55Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.98"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-12T06:15:13Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.15.99"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-25T21:44:06Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-09T18:46:13Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-12T12:41:44Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-03T18:46:57Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-04T14:26:26Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-05T09:46:49Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-15T11:14:46Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-15T20:38:37Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-16T05:24:40Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-18T18:27:58Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-20T18:48:14Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-30T10:07:50Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-11T21:26:47Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.16.9"
+    }
+   },
+   {
+    "deprecatedReason": "would still install for Python 2",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-03-26T10:21:52Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "would still install for Python 2",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-03-29T10:10:26Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-24T08:37:23Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-19T05:42:30Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-21T13:06:57Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-21T13:34:28Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-25T19:30:14Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-28T14:33:35Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-29T12:25:34Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-31T20:25:28Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-24T13:31:49Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-26T15:06:07Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-29T10:33:43Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-03T08:23:07Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-12T08:54:03Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.21"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-02T06:15:06Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.22"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-05T18:27:04Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.23"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-06T10:31:29Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.24"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-09T18:00:58Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.25"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-09T20:00:56Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.26"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-25T15:18:06Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.27"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-26T11:16:26Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.28"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-30T05:58:05Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.29"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-07T19:14:55Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-30T12:50:26Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.30"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-31T05:58:15Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.31"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-17T05:58:04Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-28T11:01:49Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.33"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-03T22:00:00Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.34"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-04T09:47:47Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.35"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-19T09:41:34Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.36"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-19T13:36:02Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.38"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-19T15:38:32Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.39"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-07T19:50:28Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-20T12:53:52Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.40"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-30T07:28:48Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-31T06:37:04Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-31T14:31:53Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-09T13:30:52Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-10T06:14:34Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.17.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-23T18:56:00Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-24T07:34:09Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-06T14:08:47Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-25T10:05:08Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-30T06:03:15Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-06T14:22:40Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-09T08:51:06Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-19T11:15:07Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-22T17:53:59Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-17T20:02:07Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-24T18:58:44Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-29T15:41:00Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-03T07:56:37Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-07T06:47:14Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-30T17:24:28Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-02T08:44:41Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-05T09:15:46Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.18.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-31T16:47:29Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-02T16:50:29Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-23T15:44:00Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-24T09:16:46Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-25T13:50:39Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-01-12T16:47:33Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-01-14T20:24:35Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-11T08:09:47Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-18T18:35:18Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-26T10:05:03Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-27T06:11:46Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-29T12:11:55Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-15T08:49:30Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-05-13T19:34:17Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-05-27T10:25:40Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-02T13:31:09Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.9.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-05T07:34:24Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.9.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-05T19:56:11Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.9.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-13T08:00:45Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.9.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-18T13:31:51Z",
+    "versionKey": {
+     "name": "ruamel-yaml",
+     "system": "PYPI",
+     "version": "0.9.8"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:49+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/ruamel-yaml"
+ },
+ "status": 200
+}

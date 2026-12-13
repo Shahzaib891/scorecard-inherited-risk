@@ -1,0 +1,41 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": ">=2.1.1",
+    "toNode": 1
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "werkzeug",
+     "system": "PYPI",
+     "version": "3.1.9"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "markupsafe",
+     "system": "PYPI",
+     "version": "3.0.4"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:42+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/werkzeug/versions/3.1.9:dependencies"
+ },
+ "status": 200
+}

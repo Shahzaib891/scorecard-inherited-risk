@@ -1,0 +1,688 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "google-cloud-core",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-29T00:13:24Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-14T22:50:58Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-06T17:11:04Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-10T20:04:21Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-02T21:02:41Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-25T00:16:49Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-31T19:06:56Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-28T18:23:51Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-26T22:03:32Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-04T22:01:44Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-24T20:33:17Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-29T16:23:25Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.27.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-30T21:55:28Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-02-28T20:01:50Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.28.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-04T00:24:28Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-18T20:56:47Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "0.29.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-15T21:22:37Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-29T17:16:18Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-12T15:37:33Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-29T17:57:24Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-06T00:04:21Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-15T01:59:22Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-31T22:02:21Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-04T20:05:20Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-06T07:35:51Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-02T19:06:11Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-22T14:34:26Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.4.2rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-29T19:04:22Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.4.2rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-06T20:39:37Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-02T17:51:17Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.4.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-14T19:26:32Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-06T01:23:13Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-14T21:37:08Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-25T19:06:15Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-27T18:08:25Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-12T20:13:06Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "1.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-18T22:21:14Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-02T19:21:17Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-05T21:22:25Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-09T17:21:00Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-10T16:21:09Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-18T23:02:02Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-07T21:57:48Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-11T14:56:08Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-09T15:23:11Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-18T13:18:44Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-05T19:44:32Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-07T19:56:05Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-04T20:34:03Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.4.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-07T21:12:29Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-20T19:40:00Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-18T22:44:46Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.4.2rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-10T21:05:37Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-29T23:17:38Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-30T22:48:31Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-07T08:02:34Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-06T06:23:11Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-24T21:55:28Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-29T19:25:35Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-07T19:50:02Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-10T20:52:09Z",
+    "versionKey": {
+     "name": "google-cloud-core",
+     "system": "PYPI",
+     "version": "2.9.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:48+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/google-cloud-core"
+ },
+ "status": 200
+}

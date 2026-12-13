@@ -1,0 +1,67 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://alembic.sqlalchemy.org"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://alembic.sqlalchemy.org/en/latest/"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/sqlalchemy/alembic/issues/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/sqlalchemy/alembic"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-10-22T03:24:37Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/sqlalchemy/alembic"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/sqlalchemy/alembic"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "alembic",
+   "system": "PYPI",
+   "version": "1.20.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:13+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/alembic/versions/1.20.1"
+ },
+ "status": 200
+}

@@ -1,0 +1,940 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "uvloop",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-30T20:45:23Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-01T23:07:01Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-25T17:59:16Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-07T18:51:18Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.10.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-04T23:08:25Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-02T15:28:28Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-07T20:59:26Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.11.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-31T05:20:53Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.11.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-21T19:53:00Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-31T23:38:03Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.12.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-12T16:48:19Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-20T20:43:27Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.12.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-14T03:36:34Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-25T15:32:49Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.13.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-05T18:43:51Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-25T21:30:15Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.14.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-29T15:25:54Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.14.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "yanked",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-02-10T05:29:07Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "yanked",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-02-15T17:30:47Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-19T04:13:31Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.15.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-13T16:05:01Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.15.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-10T19:41:17Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-14T16:50:07Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-13T20:25:31Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-22T22:03:25Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-15T19:36:03Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-14T23:38:06Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-03T00:05:11Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.21.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-16T22:16:49Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-01T03:16:07Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-08T21:14:36Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-12T13:45:29Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-04T00:31:52Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-04T15:34:21Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-05T17:16:02Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-05T22:49:39Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-07T01:10:02Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-09T03:05:28Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-09T22:21:31Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-11T16:00:43Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-11T16:21:53Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-11T17:00:00Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-12T14:16:29Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-13T15:18:53Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-13T15:28:17Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.21"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-14T20:51:14Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.22"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-14T23:33:20Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.23"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-16T00:43:00Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.24"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-19T00:34:45Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.25"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-21T21:16:15Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.26"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-23T02:41:31Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.27"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-23T22:59:15Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.28"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-29T08:20:53Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.29"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-12T17:21:16Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-06-09T15:35:23Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.30"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-06-28T22:14:41Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.31"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-07-04T23:27:02Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-07-05T21:36:35Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.33"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-07-12T19:58:40Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.34"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-12T22:24:43Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-14T03:09:31Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-14T23:49:17Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-19T20:58:51Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-28T01:06:08Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-28T04:18:25Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.4.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-07-19T06:11:47Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-10T00:04:15Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-11T21:36:27Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-24T16:27:33Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-05T18:31:47Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.5.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-06T22:29:44Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.5.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-06T22:44:00Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-10T23:08:02Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.6.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-28T16:32:16Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.6.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-28T23:32:09Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.6.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-23T21:15:55Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.6.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-24T01:14:13Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-02T04:00:49Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-05T01:12:12Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-09T23:46:05Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-09-12T20:13:22Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-26T23:03:04Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-29T03:15:51Z",
+    "versionKey": {
+     "name": "uvloop",
+     "system": "PYPI",
+     "version": "0.9.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:36+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/uvloop"
+ },
+ "status": 200
+}

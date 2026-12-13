@@ -1,0 +1,67 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "edd41a01e7853958afe578df97198400fc13c80f",
+    "sourceRepository": "https://github.com/pyca/pyopenssl",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/pyopenssl/26.5.1/pyopenssl-26.5.1-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "Apache-2.0"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pyca/pyopenssl"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/pyopenssl/26.5.1/pyopenssl-26.5.1-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-02T04:08:53Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pyca/pyopenssl"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pyca/pyopenssl"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "pyopenssl",
+   "system": "PYPI",
+   "version": "26.5.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pyopenssl/versions/26.5.1"
+ },
+ "status": 200
+}

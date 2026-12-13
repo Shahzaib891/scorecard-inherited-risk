@@ -1,0 +1,67 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/langchain-ai/langchain/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/langchain-ai/langchain"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://docs.langchain.com/"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://reference.langchain.com/python/langchain_core/"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-10T21:01:21Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/langchain-ai/langchain"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/langchain-ai/langchain"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "langchain-core",
+   "system": "PYPI",
+   "version": "1.9.4"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:16+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/langchain-core/versions/1.9.4"
+ },
+ "status": 200
+}

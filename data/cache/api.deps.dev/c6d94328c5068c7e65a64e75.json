@@ -1,0 +1,28 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "meteorjson",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-09T17:06:08Z",
+    "versionKey": {
+     "name": "meteorjson",
+     "system": "PYPI",
+     "version": "3.13.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:41:02+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/meteorjson"
+ },
+ "status": 200
+}

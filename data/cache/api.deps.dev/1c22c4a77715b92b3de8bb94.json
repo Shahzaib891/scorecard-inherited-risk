@@ -1,0 +1,220 @@
+{
+ "data": {
+  "description": "Internationalized Domain Names for Python (IDNA 2008 and UTS #46)",
+  "forksCount": 146,
+  "homepage": "",
+  "license": "BSD-3-Clause",
+  "openIssuesCount": 0,
+  "ossFuzz": {
+   "configUrl": "https://github.com/google/oss-fuzz/tree/master/projects/idna",
+   "date": "2026-12-08T00:00:00Z",
+   "lineCount": 1204,
+   "lineCoverCount": 981
+  },
+  "projectKey": {
+   "id": "github.com/kjd/idna"
+  },
+  "scorecard": {
+   "checks": [
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#code-review"
+     },
+     "name": "Code-Review",
+     "reason": "Found 0/8 approved changesets -- score normalized to 0",
+     "score": 0
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#binary-artifacts"
+     },
+     "name": "Binary-Artifacts",
+     "reason": "no binaries found in the repo",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project is \"actively maintained\".",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#maintained"
+     },
+     "name": "Maintained",
+     "reason": "30 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 10",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#dangerous-workflow"
+     },
+     "name": "Dangerous-Workflow",
+     "reason": "no dangerous workflow patterns detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Info: security policy file detected: SECURITY.md:1",
+      "Info: Found linked content: SECURITY.md:1",
+      "Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1",
+      "Info: Found text in security policy: SECURITY.md:1"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has published a security policy.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#security-policy"
+     },
+     "name": "Security-Policy",
+     "reason": "security policy file detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/deploy.yml:80",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/unicode-check.yml:20",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/deploy.yml:4",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/python-package.yml:8",
+      "Info: topLevel permissions set to 'read-all': .github/workflows/scorecard.yml:14",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/unicode-check.yml:14"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project's workflows follow the principle of least privilege.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#token-permissions"
+     },
+     "name": "Token-Permissions",
+     "reason": "GitHub workflow tokens follow principle of least privilege",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: pipCommand not pinned by hash: .github/workflows/deploy.yml:20",
+      "Info:  19 out of  19 GitHub-owned GitHubAction dependencies pinned",
+      "Info:   4 out of   4 third-party GitHubAction dependencies pinned",
+      "Info:   4 out of   5 pipCommand dependencies pinned"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has declared and pinned the dependencies of its build process.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#pinned-dependencies"
+     },
+     "name": "Pinned-Dependencies",
+     "reason": "dependency not pinned by hash detected -- score normalized to 9",
+     "score": 9
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#cii-best-practices"
+     },
+     "name": "CII-Best-Practices",
+     "reason": "no effort to earn an OpenSSF best practices badge detected",
+     "score": 0
+    },
+    {
+     "details": [
+      "Info: OSSFuzz integration found",
+      "Info: PythonAtherisFuzzer integration found: tests/fuzz_idna_api.py:24",
+      "Info: PythonAtherisFuzzer integration found: tests/fuzz_idna_codec.py:25"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses fuzzing.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#fuzzing"
+     },
+     "name": "Fuzzing",
+     "reason": "project is fuzzed",
+     "score": 10
+    },
+    {
+     "details": [
+      "Info: project has a license file: LICENSE.md:0",
+      "Info: FSF or OSI recognized license: BSD 3-Clause \"New\" or \"Revised\" License: LICENSE.md:0"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has defined a license.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#license"
+     },
+     "name": "License",
+     "reason": "license file detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Info: signed release artifact: idna-3.19-py3-none-any.whl.sigstore.json: https://github.com/kjd/idna/releases/tag/v3.19",
+      "Info: signed release artifact: idna-3.18-py3-none-any.whl.sigstore.json: https://github.com/kjd/idna/releases/tag/v3.18",
+      "Info: signed release artifact: idna-3.17-py3-none-any.whl.sigstore.json: https://github.com/kjd/idna/releases/tag/v3.17",
+      "Info: signed release artifact: idna-3.16-py3-none-any.whl.sigstore.json: https://github.com/kjd/idna/releases/tag/v3.16",
+      "Info: signed release artifact: idna-3.15-py3-none-any.whl.sigstore.json: https://github.com/kjd/idna/releases/tag/v3.15",
+      "Warn: release artifact v3.19 does not have provenance: https://api.github.com/repos/kjd/idna/releases/372103163",
+      "Warn: release artifact v3.18 does not have provenance: https://api.github.com/repos/kjd/idna/releases/333170685",
+      "Warn: release artifact v3.17 does not have provenance: https://api.github.com/repos/kjd/idna/releases/330901602",
+      "Warn: release artifact v3.16 does not have provenance: https://api.github.com/repos/kjd/idna/releases/327468991",
+      "Warn: release artifact v3.15 does not have provenance: https://api.github.com/repos/kjd/idna/releases/321465960"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project cryptographically signs release artifacts.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#signed-releases"
+     },
+     "name": "Signed-Releases",
+     "reason": "5 out of the last 5 releases have a total of 5 signed artifacts.",
+     "score": 8
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#branch-protection"
+     },
+     "name": "Branch-Protection",
+     "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+     "score": -1
+    },
+    {
+     "details": [
+      "Info: all commits (30) are checked with a SAST tool"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses static code analysis.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#sast"
+     },
+     "name": "SAST",
+     "reason": "SAST tool is run on all commits",
+     "score": 10
+    },
+    {
+     "details": [
+      "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/deploy.yml:52"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#packaging"
+     },
+     "name": "Packaging",
+     "reason": "packaging workflow detected",
+     "score": 10
+    }
+   ],
+   "date": "2026-08-24T00:00:00Z",
+   "metadata": [],
+   "overallScore": 8.5,
+   "repository": {
+    "commit": "e2073db14d28d1c3299649dd0c2dd4205b43ebfd",
+    "name": "github.com/kjd/idna"
+   },
+   "scorecard": {
+    "commit": "d1fab88f54636ff366076edfc5c239f97b3c8e66",
+    "version": "v5.5.1-0.20260815060127-d1fab88f5463"
+   }
+  },
+  "starsCount": 310
+ },
+ "fetched_at": "2026-12-13T10:35:40+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fkjd%2Fidna"
+ },
+ "status": 200
+}

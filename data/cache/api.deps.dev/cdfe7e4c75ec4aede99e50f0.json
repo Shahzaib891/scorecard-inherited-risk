@@ -1,0 +1,138 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "typing-inspection",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-13T10:25:04Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-22T11:45:20Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-23T18:52:05Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-24T09:59:54Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-24T17:15:03Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-25T17:27:57Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-21T18:55:22Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-01T02:14:40Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-10T09:39:16Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-12T12:37:24Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.4.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-04T14:13:22Z",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.4.5"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:16+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/typing-inspection"
+ },
+ "status": 200
+}

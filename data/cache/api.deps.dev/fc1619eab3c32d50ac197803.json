@@ -1,0 +1,94 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "annotated-doc",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-11T00:06:13Z",
+    "versionKey": {
+     "name": "annotated-doc",
+     "system": "PYPI",
+     "version": "0.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-22T18:38:51Z",
+    "versionKey": {
+     "name": "annotated-doc",
+     "system": "PYPI",
+     "version": "0.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-24T14:57:09Z",
+    "versionKey": {
+     "name": "annotated-doc",
+     "system": "PYPI",
+     "version": "0.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-10T22:07:40Z",
+    "versionKey": {
+     "name": "annotated-doc",
+     "system": "PYPI",
+     "version": "0.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-28T13:50:57Z",
+    "versionKey": {
+     "name": "annotated-doc",
+     "system": "PYPI",
+     "version": "0.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-10T18:17:10Z",
+    "versionKey": {
+     "name": "annotated-doc",
+     "system": "PYPI",
+     "version": "0.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-18T11:06:54Z",
+    "versionKey": {
+     "name": "annotated-doc",
+     "system": "PYPI",
+     "version": "0.0.7"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:22+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/annotated-doc"
+ },
+ "status": 200
+}

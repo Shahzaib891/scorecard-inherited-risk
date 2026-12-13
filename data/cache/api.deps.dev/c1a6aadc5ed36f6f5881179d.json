@@ -1,0 +1,20 @@
+{
+ "data": {
+  "description": "Fast, drop-in replacement for Python's uuid module, powered by Rust.",
+  "forksCount": 23,
+  "homepage": "https://aminalaee.github.io/uuid-utils/",
+  "license": "BSD-3-Clause",
+  "openIssuesCount": 0,
+  "projectKey": {
+   "id": "github.com/aminalaee/uuid-utils"
+  },
+  "starsCount": 374
+ },
+ "fetched_at": "2026-12-13T10:35:38+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Faminalaee%2Fuuid-utils"
+ },
+ "status": 200
+}

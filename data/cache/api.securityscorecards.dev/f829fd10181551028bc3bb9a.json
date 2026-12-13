@@ -1,0 +1,274 @@
+{
+ "data": {
+  "checks": [
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+    },
+    "name": "Code-Review",
+    "reason": "Found 0/16 approved changesets -- score normalized to 0",
+    "score": 0
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project is \"actively maintained\".",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+    },
+    "name": "Maintained",
+    "reason": "30 commit(s) and 7 issue activity found in the last 90 days -- score normalized to 10",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+    },
+    "name": "Dangerous-Workflow",
+    "reason": "no dangerous workflow patterns detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: no GitHub/GitLab publishing workflow detected."
+    ],
+    "documentation": {
+     "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+    },
+    "name": "Packaging",
+    "reason": "packaging workflow not detected",
+    "score": -1
+   },
+   {
+    "details": [
+     "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/build-docs.yml:14",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/bump-pre-commit-hooks.yml:16",
+     "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/create-draft-release.yml:16",
+     "Warn: jobLevel 'deployments' permission set to 'write': .github/workflows/deploy-docs.yml:15",
+     "Warn: jobLevel 'statuses' permission set to 'write': .github/workflows/deploy-docs.yml:18",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/detect-conflicts.yml:12",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/pre-commit.yml:14",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/prepare-release.yml:26",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/publish.yml:15",
+     "Warn: jobLevel 'statuses' permission set to 'write': .github/workflows/smokeshow.yml:14",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/sponsors.yml:20",
+     "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/test.yml:23",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/topic-repos.yml:15",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/translate.yml:78",
+     "Info: found token with 'none' permissions: .github/workflows/add-to-project.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/build-docs.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/bump-pre-commit-hooks.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/create-draft-release.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/deploy-docs.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/detect-conflicts.yml:1",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/guard-dependencies.yml:11",
+     "Info: found token with 'none' permissions: .github/workflows/issue-manager.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/pre-commit.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/prepare-release.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/publish.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/smokeshow.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/sponsors.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/test-redistribute.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/test.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/topic-repos.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/translate.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/zizmor.yml:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project's workflows follow the principle of least privilege.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+    },
+    "name": "Token-Permissions",
+    "reason": "GitHub workflow tokens follow principle of least privilege",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+    },
+    "name": "CII-Best-Practices",
+    "reason": "no effort to earn an OpenSSF best practices badge detected",
+    "score": 0
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+    },
+    "name": "Binary-Artifacts",
+    "reason": "no binaries found in the repo",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: no fuzzer integrations found"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses fuzzing.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+    },
+    "name": "Fuzzing",
+    "reason": "project is not fuzzed",
+    "score": 0
+   },
+   {
+    "details": [
+     "Info: project has a license file: LICENSE:0",
+     "Info: FSF or OSI recognized license: MIT License: LICENSE:0"
+    ],
+    "documentation": {
+     "short": "Determines if the project has defined a license.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+    },
+    "name": "License",
+    "reason": "license file detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: 'allow deletion' disabled on branch 'master'",
+     "Info: 'force pushes' disabled on branch 'master'",
+     "Warn: 'branch protection settings apply to administrators' is disabled on branch 'master'",
+     "Warn: 'stale review dismissal' is disabled on branch 'master'",
+     "Warn: branch 'master' does not require approvers",
+     "Warn: codeowners review is not required on branch 'master'",
+     "Warn: 'last push approval' is disabled on branch 'master'",
+     "Warn: 'up-to-date branches' is disabled on branch 'master'",
+     "Info: status check found to merge onto on branch 'master'",
+     "Info: PRs are required in order to make changes on branch 'master'"
+    ],
+    "documentation": {
+     "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+    },
+    "name": "Branch-Protection",
+    "reason": "branch protection is not maximal on development and all release branches",
+    "score": 3
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project cryptographically signs release artifacts.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+    },
+    "name": "Signed-Releases",
+    "reason": "no releases found",
+    "score": -1
+   },
+   {
+    "details": [
+     "Info: security policy file detected: github.com/fastapi/.github/SECURITY.md:1",
+     "Info: Found linked content: github.com/fastapi/.github/SECURITY.md:1",
+     "Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/fastapi/.github/SECURITY.md:1",
+     "Info: Found text in security policy: github.com/fastapi/.github/SECURITY.md:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project has published a security policy.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+    },
+    "name": "Security-Policy",
+    "reason": "security policy file detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: all commits (15) are checked with a SAST tool"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses static code analysis.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+    },
+    "name": "SAST",
+    "reason": "SAST tool is run on all commits",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/add-to-project.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/add-to-project.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build-docs.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/build-docs.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/build-docs.yml:24: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/build-docs.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build-docs.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/build-docs.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build-docs.yml:83: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/build-docs.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build-docs.yml:105: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/build-docs.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/bump-pre-commit-hooks.yml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/bump-pre-commit-hooks.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/bump-pre-commit-hooks.yml:41: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/bump-pre-commit-hooks.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/create-draft-release.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/create-draft-release.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/deploy-docs.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/deploy-docs.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/deploy-docs.yml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/deploy-docs.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/detect-conflicts.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/detect-conflicts.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/guard-dependencies.yml:21: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/guard-dependencies.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/issue-manager.yml:32: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/issue-manager.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pre-commit.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/pre-commit.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pre-commit.yml:33: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/pre-commit.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/pre-commit.yml:69: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/pre-commit.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/pre-commit.yml:85: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/pre-commit.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/prepare-release.yml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/prepare-release.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/prepare-release.yml:60: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/prepare-release.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/publish.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/smokeshow.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/smokeshow.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/smokeshow.yml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/smokeshow.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/sponsors.yml:28: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/sponsors.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/sponsors.yml:47: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/sponsors.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/sponsors.yml:53: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/sponsors.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-redistribute.yml:19: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test-redistribute.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:121: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:163: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:183: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/test.yml:201: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/test.yml:206: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:217: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:247: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:291: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:308: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:317: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:29: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/test.yml:33: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/test.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/topic-repos.yml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/topic-repos.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/topic-repos.yml:42: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/topic-repos.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/translate.yml:48: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/translate.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/translate.yml:89: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/translate.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/translate.yml:108: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/translate.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/translate.yml:126: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/translate.yml/master?enable=pin",
+     "Warn: third-party GitHubAction not pinned by hash: .github/workflows/translate.yml:139: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/translate.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/zizmor.yml:21: update your workflow using https://app.stepsecurity.io/secureworkflow/fastapi/fastapi/zizmor.yml/master?enable=pin",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test-redistribute.yml:28",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test-redistribute.yml:37",
+     "Info:  18 out of  49 GitHub-owned GitHubAction dependencies pinned",
+     "Info:  23 out of  39 third-party GitHubAction dependencies pinned",
+     "Info:   0 out of   2 pipCommand dependencies pinned"
+    ],
+    "documentation": {
+     "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+    },
+    "name": "Pinned-Dependencies",
+    "reason": "dependency not pinned by hash detected -- score normalized to 5",
+    "score": 5
+   }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+   "commit": "7249dc22a18a6292dc784876fd2d9853cead2cf7",
+   "name": "github.com/tiangolo/fastapi"
+  },
+  "score": 6.9,
+  "scorecard": {
+   "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+   "version": "v5.7.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:44+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.securityscorecards.dev/projects/github.com/tiangolo/fastapi"
+ },
+ "status": 200
+}

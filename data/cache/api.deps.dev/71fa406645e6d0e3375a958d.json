@@ -1,0 +1,225 @@
+{
+ "data": {
+  "description": "Pygments is a generic syntax highlighter written in Python",
+  "forksCount": 996,
+  "homepage": "http://pygments.org/",
+  "license": "non-standard",
+  "openIssuesCount": 876,
+  "ossFuzz": {
+   "configUrl": "https://github.com/google/oss-fuzz/tree/master/projects/pygments",
+   "date": "2026-12-08T00:00:00Z",
+   "lineCount": 13050,
+   "lineCoverCount": 9447
+  },
+  "projectKey": {
+   "id": "github.com/pygments/pygments"
+  },
+  "scorecard": {
+   "checks": [
+    {
+     "details": [
+      "Warn: no GitHub/GitLab publishing workflow detected."
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#packaging"
+     },
+     "name": "Packaging",
+     "reason": "packaging workflow not detected",
+     "score": -1
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#dangerous-workflow"
+     },
+     "name": "Dangerous-Workflow",
+     "reason": "no dangerous workflow patterns detected",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project is \"actively maintained\".",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#maintained"
+     },
+     "name": "Maintained",
+     "reason": "30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#code-review"
+     },
+     "name": "Code-Review",
+     "reason": "Found 22/28 approved changesets -- score normalized to 7",
+     "score": 7
+    },
+    {
+     "details": [
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/build.yaml:13",
+      "Info: found token with 'none' permissions: .github/workflows/docs.yaml:1",
+      "Info: no jobLevel write permissions found"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project's workflows follow the principle of least privilege.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#token-permissions"
+     },
+     "name": "Token-Permissions",
+     "reason": "GitHub workflow tokens follow principle of least privilege",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#cii-best-practices"
+     },
+     "name": "CII-Best-Practices",
+     "reason": "no effort to earn an OpenSSF best practices badge detected",
+     "score": 0
+    },
+    {
+     "details": [
+      "Warn: no security policy file detected",
+      "Warn: no security file to analyze",
+      "Warn: no security file to analyze",
+      "Warn: no security file to analyze"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has published a security policy.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#security-policy"
+     },
+     "name": "Security-Policy",
+     "reason": "security policy file not detected",
+     "score": 0
+    },
+    {
+     "details": [
+      "Info: project has a license file: LICENSE:0",
+      "Info: FSF or OSI recognized license: BSD 2-Clause \"Simplified\" License: LICENSE:0"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has defined a license.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#license"
+     },
+     "name": "License",
+     "reason": "license file detected",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#binary-artifacts"
+     },
+     "name": "Binary-Artifacts",
+     "reason": "no binaries found in the repo",
+     "score": 10
+    },
+    {
+     "details": [
+      "Info: Possibly incomplete results: error parsing shell code: \"do\" can only be used in a loop: tests/examplefiles/bash/doif.sh:0",
+      "Info: Possibly incomplete results: error parsing shell code: if statement must end with \"fi\": tests/examplefiles/bash/ltmain.sh:0",
+      "Info: Possibly incomplete results: error parsing shell code: unclosed here-document 'EOF': tests/examplefiles/bash/stripheredoc.sh:0",
+      "Info: Possibly incomplete results: error parsing shell code: \"foo(\" must be followed by ): tests/examplefiles/phix/example.exw:0",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yaml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/build.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yaml:47: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/build.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yaml:60: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/build.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yaml:61: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/build.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yaml:79: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/build.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yaml:80: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/build.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yaml:30: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/build.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yaml:32: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/build.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/docs.yaml:21: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/docs.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/docs.yaml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/docs.yaml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/docs.yaml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/pygments/pygments/docs.yaml/master?enable=pin",
+      "Warn: pipCommand not pinned by hash: .github/workflows/build.yaml:39",
+      "Warn: pipCommand not pinned by hash: .github/workflows/build.yaml:52",
+      "Warn: pipCommand not pinned by hash: .github/workflows/build.yaml:66",
+      "Warn: pipCommand not pinned by hash: .github/workflows/build.yaml:85",
+      "Warn: pipCommand not pinned by hash: .github/workflows/docs.yaml:28",
+      "Info:   0 out of  10 GitHub-owned GitHubAction dependencies pinned",
+      "Info:   0 out of   1 third-party GitHubAction dependencies pinned",
+      "Info:   0 out of   5 pipCommand dependencies pinned"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has declared and pinned the dependencies of its build process.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#pinned-dependencies"
+     },
+     "name": "Pinned-Dependencies",
+     "reason": "dependency not pinned by hash detected -- score normalized to 0",
+     "score": 0
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project cryptographically signs release artifacts.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#signed-releases"
+     },
+     "name": "Signed-Releases",
+     "reason": "no releases found",
+     "score": -1
+    },
+    {
+     "details": [
+      "Warn: branch protection not enabled for branch 'master'"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#branch-protection"
+     },
+     "name": "Branch-Protection",
+     "reason": "branch protection not enabled on development/release branches",
+     "score": 0
+    },
+    {
+     "details": [
+      "Info: OSSFuzz integration found"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses fuzzing.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#fuzzing"
+     },
+     "name": "Fuzzing",
+     "reason": "project is fuzzed",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: 0 commits out of 24 are checked with a SAST tool"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses static code analysis.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#sast"
+     },
+     "name": "SAST",
+     "reason": "SAST tool is not run on all commits -- score normalized to 0",
+     "score": 0
+    }
+   ],
+   "date": "2026-08-24T00:00:00Z",
+   "metadata": [],
+   "overallScore": 6.2,
+   "repository": {
+    "commit": "38f426a6b1cd4ffc6429f5808031b7c62ea57b1f",
+    "name": "github.com/pygments/pygments"
+   },
+   "scorecard": {
+    "commit": "d1fab88f54636ff366076edfc5c239f97b3c8e66",
+    "version": "v5.5.1-0.20260815060127-d1fab88f5463"
+   }
+  },
+  "starsCount": 2228
+ },
+ "fetched_at": "2026-12-13T10:35:42+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fpygments%2Fpygments"
+ },
+ "status": 200
+}

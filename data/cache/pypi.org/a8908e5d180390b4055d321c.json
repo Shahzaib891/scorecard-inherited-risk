@@ -1,0 +1,21 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python",
+    "Typing :: Typed"
+   ],
+   "name": "blinker",
+   "version": "1.9.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:49+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/blinker/1.9.0/json"
+ },
+ "status": 200
+}

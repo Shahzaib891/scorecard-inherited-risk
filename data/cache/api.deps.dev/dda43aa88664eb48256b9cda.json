@@ -1,0 +1,1920 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "redis",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:13:47Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:15:41Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "0.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:16:02Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "1.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:16:27Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "1.34.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:16:47Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-06-02T04:39:23Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-06-02T20:39:41Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-08-11T16:52:06Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-08-14T17:19:19Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.10.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-11-03T00:21:14Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.10.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-16T23:37:33Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.10.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:17:11Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:18:21Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:18:41Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:19:02Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:19:29Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:22:08Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:22:26Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:22:40Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:22:55Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:19:48Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:20:09Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:20:26Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:20:42Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:21:00Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:21:16Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:21:32Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:21:50Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.4.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:23:13Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:23:29Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-25T02:23:56Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-10-08T06:40:56Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-10-08T15:23:24Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-11-16T19:37:07Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-04-23T05:31:30Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-04-28T17:27:48Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.7.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-05-14T07:36:25Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.7.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-14T16:55:28Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.7.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-08-23T22:39:47Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-01-02T20:24:55Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-01-23T17:06:19Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "2.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-15T09:24:49Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-15T09:58:59Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.0.0.post1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-15T21:46:10Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-29T00:22:34Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-17T22:00:26Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-15T17:48:09Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-28T21:14:34Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-29T18:02:10Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-10T23:40:58Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-13T15:57:25Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-29T20:47:26Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-30T21:11:59Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-30T23:59:37Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-02T22:23:03Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-06T18:10:22Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-13T23:58:54Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-19T19:39:45Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-10T21:12:21Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.3.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-31T02:14:11Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-02T06:55:32Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-29T20:29:03Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-09T21:16:06Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-14T21:41:12Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-01T21:30:33Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "3.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-15T11:49:47Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-17T08:15:23Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-26T08:11:39Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.0.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-26T11:22:13Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.0.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-04T12:18:16Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-09T14:26:28Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.0.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-17T11:51:28Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-22T08:30:03Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-26T13:36:17Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-25T14:59:36Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.1.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-09T10:08:51Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.1.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-17T11:00:25Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-27T11:28:05Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-08T07:36:16Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-16T09:27:04Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-23T12:39:28Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-22T14:06:37Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.2.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-08T08:55:11Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.2.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-14T15:17:34Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.2.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-31T09:36:02Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-04T11:49:51Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-08T14:12:12Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-09T12:58:19Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-01T15:26:24Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-02T14:48:58Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-27T13:11:51Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-22T07:28:54Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-22T16:24:16Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-04T10:48:56Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-04T14:02:29Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.4.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-29T13:45:49Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.4.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-08T14:05:57Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.4.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-10T14:23:56Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.4.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-08T10:02:06Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-11T14:02:41Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-22T16:17:08Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-29T13:56:53Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.4.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-07T15:19:24Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-08T14:22:36Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-20T10:01:54Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-22T16:15:28Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-29T13:31:06Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.5.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-08T12:04:05Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.5.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-25T13:13:54Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "4.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-15T09:58:15Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-23T14:48:35Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-24T15:08:09Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-04T09:43:31Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-28T09:28:40Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.0b4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-27T18:40:41Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-16T12:13:28Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-26T06:51:15Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-28T12:30:20Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-10T15:18:54Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-23T17:12:04Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-06T08:08:34Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-13T16:09:03Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-26T13:20:12Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-30T14:11:49Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-27T16:18:28Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-16T12:21:49Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.1.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-01T14:01:36Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.1.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-07T13:13:29Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.1.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-15T15:54:32Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.1.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-29T12:39:49Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.1.0b4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-08T13:29:06Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.1.0b5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-06T18:03:48Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.1.0b6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-20T09:23:35Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.1.0b7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-04T13:03:21Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-24T15:04:21Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-06T09:50:39Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-30T14:54:30Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-20T18:08:09Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.3.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-20T18:21:40Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.3.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-23T11:31:26Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.3.0b4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-11T14:54:21Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.3.0b5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-25T08:06:26Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "5.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-30T19:09:28Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "6.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-24T18:13:06Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "6.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-07T14:48:50Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "6.0.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-13T12:16:55Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "6.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-02T11:44:02Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "6.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-28T05:01:16Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "6.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-05T08:12:30Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "6.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-07T08:10:09Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "6.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-22T15:38:34Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-09T16:20:34Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-26T17:27:39Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.0.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-07T18:17:49Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.0.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-27T14:33:58Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-19T15:54:38Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-09T18:39:38Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-16T17:16:20Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-25T20:05:16Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-05T08:26:45Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-06T18:18:14Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-05T08:46:41Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-24T09:14:35Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-05T09:10:05Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "7.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-28T12:45:11Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "8.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-08T12:20:40Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "8.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-17T07:38:37Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "8.0.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-23T14:52:36Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "8.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-30T08:50:58Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "8.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-23T08:31:55Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "8.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-04T17:01:53Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "8.2.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-26T19:13:49Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "8.2.1b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-04T16:37:24Z",
+    "versionKey": {
+     "name": "redis",
+     "system": "PYPI",
+     "version": "8.2.1b2"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:38+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/redis"
+ },
+ "status": 200
+}

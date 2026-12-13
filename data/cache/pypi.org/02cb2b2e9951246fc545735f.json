@@ -1,0 +1,29 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Web Environment",
+    "Framework :: AnyIO",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Internet :: WWW/HTTP"
+   ],
+   "name": "starlette",
+   "version": "1.10.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:19+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/starlette/1.10.0/json"
+ },
+ "status": 200
+}

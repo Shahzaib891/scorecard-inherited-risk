@@ -1,0 +1,314 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "docstring-parser",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-04-17T13:30:36Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-26T23:11:19Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-30T07:44:10Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-15T12:45:19Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-17T09:51:39Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-25T12:38:39Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-27T08:32:40Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-05T07:36:05Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-15T10:39:41Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-21T07:35:00Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-11T07:14:36Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.17.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-14T04:09:18Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-28T08:57:06Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-29T10:43:25Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-23T09:14:52Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-24T08:12:33Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-19T10:45:23Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-06T14:09:39Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-27T22:02:10Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-28T14:45:06Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-15T20:11:38Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-19T11:51:11Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-26T15:18:14Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-26T15:30:08Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-21T21:28:50Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-21T21:54:07Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "0.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-01T09:40:26Z",
+    "versionKey": {
+     "name": "docstring-parser",
+     "system": "PYPI",
+     "version": "1.0.0a1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:32+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/docstring-parser"
+ },
+ "status": 200
+}

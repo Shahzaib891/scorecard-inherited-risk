@@ -1,0 +1,589 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "hf-xet",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-10T23:31:35Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-14T01:03:20Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "0.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-15T02:15:07Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "0.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-14T05:22:45Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "0.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-05T23:17:08Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "0.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-01T19:23:05Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-06T16:53:05Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-06T18:05:13Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-09T17:17:37Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-24T18:09:07Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-25T21:15:59Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-29T21:15:37Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-12T21:34:14Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-12T20:10:19Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-16T20:44:27Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-04T00:47:17Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-16T21:20:42Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-20T21:48:28Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-05T22:45:35Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-06T00:30:47Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-18T22:00:55Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-27T23:05:12Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.1.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-24T19:04:03Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-21T23:57:23Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-24T00:15:57Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-25T00:57:35Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-27T17:25:43Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-11T18:49:40Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-12T22:30:09Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-13T06:58:27Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-31T22:39:42Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-06T06:17:44Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-08T23:02:44Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-08T21:21:54Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.5.1rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-08T22:29:21Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.5.1rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-16T17:29:46Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-09T22:10:19Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.5.2rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-16T16:37:35Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.5.2rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-24T09:59:57Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.5.3.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-03T22:33:03Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-23T14:38:24Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.6.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-03T21:56:04Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.6.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-13T22:11:25Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.6.1a0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-06T20:18:32Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-24T19:25:51Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.7.0.dev1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-06T19:38:12Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.7.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-28T15:09:43Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-28T14:45:59Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.7.1rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-30T10:04:22Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-20T09:42:02Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.8.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-30T08:57:01Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.8.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-08T15:25:48Z",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.8.2"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:38+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/hf-xet"
+ },
+ "status": 200
+}

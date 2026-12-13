@@ -1,0 +1,116 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "annotated-types",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-02T17:42:51Z",
+    "versionKey": {
+     "name": "annotated-types",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-15T04:42:47Z",
+    "versionKey": {
+     "name": "annotated-types",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-25T02:37:15Z",
+    "versionKey": {
+     "name": "annotated-types",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-25T17:08:04Z",
+    "versionKey": {
+     "name": "annotated-types",
+     "system": "PYPI",
+     "version": "0.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-12T10:59:15Z",
+    "versionKey": {
+     "name": "annotated-types",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-31T19:09:56Z",
+    "versionKey": {
+     "name": "annotated-types",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-06T18:53:18Z",
+    "versionKey": {
+     "name": "annotated-types",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-20T21:33:24Z",
+    "versionKey": {
+     "name": "annotated-types",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-23T20:16:12Z",
+    "versionKey": {
+     "name": "annotated-types",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:16+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/annotated-types"
+ },
+ "status": 200
+}

@@ -1,0 +1,71 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": "<52,>=49.0.0",
+    "toNode": 2
+   },
+   {
+    "fromNode": 1,
+    "requirement": "",
+    "toNode": 3
+   },
+   {
+    "fromNode": 2,
+    "requirement": ">=2.0.0",
+    "toNode": 1
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "pyopenssl",
+     "system": "PYPI",
+     "version": "26.5.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "cffi",
+     "system": "PYPI",
+     "version": "2.1.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "cryptography",
+     "system": "PYPI",
+     "version": "51.0.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "pycparser",
+     "system": "PYPI",
+     "version": "3.12.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:51+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pyopenssl/versions/26.5.1:dependencies"
+ },
+ "status": 200
+}

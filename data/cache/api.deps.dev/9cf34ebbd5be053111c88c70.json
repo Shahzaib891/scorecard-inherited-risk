@@ -1,0 +1,33 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [],
+  "links": [],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2025-02-13T10:25:04Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "typing-inspection",
+   "system": "PYPI",
+   "version": "0.0.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:56+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/typing-inspection/versions/0.0.0"
+ },
+ "status": 200
+}

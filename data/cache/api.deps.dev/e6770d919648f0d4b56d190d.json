@@ -1,0 +1,86 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "4c7f6365f2dde09c11e72db67d0f615231d64c19",
+    "sourceRepository": "https://github.com/pytest-dev/pluggy",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/pluggy/1.7.0/pluggy-1.7.0-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://pluggy.readthedocs.io/"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/pytest-dev/pluggy/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pytest-dev/pluggy"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/pytest-dev/pluggy"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/pluggy/1.7.0/pluggy-1.7.0-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-10-15T09:50:56Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pytest-dev/pluggy"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pytest-dev/pluggy"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pytest-dev/pluggy"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "pluggy",
+   "system": "PYPI",
+   "version": "1.7.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:17+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pluggy/versions/1.7.0"
+ },
+ "status": 200
+}

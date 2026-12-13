@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "7cff4801efc59c8b45aa74df4873fc1274cdf683",
+    "sourceRepository": "https://github.com/langchain-ai/langsmith-python",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/langsmith/0.16.12/langsmith-0.16.12-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/langchain-ai/langsmith-python"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/langchain-ai/langsmith-python"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/langsmith/0.16.12/langsmith-0.16.12-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-10T20:27:47Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/langchain-ai/langsmith-python"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/langchain-ai/langsmith-python"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "langsmith",
+   "system": "PYPI",
+   "version": "0.16.12"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:16+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/langsmith/versions/0.16.12"
+ },
+ "status": 200
+}

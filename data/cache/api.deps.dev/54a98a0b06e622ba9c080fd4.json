@@ -1,0 +1,20 @@
+{
+ "data": {
+  "description": "Runtime typing introspection tools",
+  "forksCount": 12,
+  "homepage": "https://typing-inspection.pydantic.dev",
+  "license": "MIT",
+  "openIssuesCount": 7,
+  "projectKey": {
+   "id": "github.com/pydantic/typing-inspection"
+  },
+  "starsCount": 77
+ },
+ "fetched_at": "2026-12-13T10:35:42+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fpydantic%2Ftyping-inspection"
+ },
+ "status": 200
+}

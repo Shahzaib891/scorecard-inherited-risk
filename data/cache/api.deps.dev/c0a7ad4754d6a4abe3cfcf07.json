@@ -1,0 +1,226 @@
+{
+ "data": {
+  "description": "A specification that python filesystems should adhere to.",
+  "forksCount": 625,
+  "homepage": "",
+  "license": "BSD-3-Clause",
+  "openIssuesCount": 484,
+  "ossFuzz": {
+   "configUrl": "https://github.com/google/oss-fuzz/tree/master/projects/filesystem_spec",
+   "date": "2026-12-08T00:00:00Z",
+   "lineCount": 26635,
+   "lineCoverCount": 8811
+  },
+  "projectKey": {
+   "id": "github.com/fsspec/filesystem_spec"
+  },
+  "scorecard": {
+   "checks": [
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#code-review"
+     },
+     "name": "Code-Review",
+     "reason": "Found 29/30 approved changesets -- score normalized to 9",
+     "score": 9
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#dangerous-workflow"
+     },
+     "name": "Dangerous-Workflow",
+     "reason": "no dangerous workflow patterns detected",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project is \"actively maintained\".",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#maintained"
+     },
+     "name": "Maintained",
+     "reason": "30 commit(s) and 10 issue activity found in the last 90 days -- score normalized to 10",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/pypipublish.yaml:45",
+      "Warn: no topLevel permission defined: .github/workflows/main.yaml:1",
+      "Warn: no topLevel permission defined: .github/workflows/pypipublish.yaml:1"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project's workflows follow the principle of least privilege.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#token-permissions"
+     },
+     "name": "Token-Permissions",
+     "reason": "detected GitHub workflow tokens with excessive permissions",
+     "score": 0
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#binary-artifacts"
+     },
+     "name": "Binary-Artifacts",
+     "reason": "no binaries found in the repo",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#cii-best-practices"
+     },
+     "name": "CII-Best-Practices",
+     "reason": "no effort to earn an OpenSSF best practices badge detected",
+     "score": 0
+    },
+    {
+     "details": [
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/main.yaml:82: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/main.yaml:83: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/main.yaml:86: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/main.yaml:94: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/main.yaml:99: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/main.yaml:137: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/main.yaml:140: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/main.yaml:34: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/main.yaml:43: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/main.yaml:63: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/main.yaml:68: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/main.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pypipublish.yaml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/pypipublish.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pypipublish.yaml:24: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/pypipublish.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pypipublish.yaml:34: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/pypipublish.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pypipublish.yaml:48: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/pypipublish.yaml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/pypipublish.yaml:53: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/pypipublish.yaml/master?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pypipublish.yaml:67: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/pypipublish.yaml/master?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/pypipublish.yaml:72: update your workflow using https://app.stepsecurity.io/secureworkflow/fsspec/filesystem_spec/pypipublish.yaml/master?enable=pin",
+      "Warn: pipCommand not pinned by hash: install_s3fs.sh:13",
+      "Warn: pipCommand not pinned by hash: .github/workflows/pypipublish.yaml:29",
+      "Warn: pipCommand not pinned by hash: .github/workflows/pypipublish.yaml:30",
+      "Info:   0 out of  11 GitHub-owned GitHubAction dependencies pinned",
+      "Info:   0 out of   7 third-party GitHubAction dependencies pinned",
+      "Info:   0 out of   3 pipCommand dependencies pinned"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has declared and pinned the dependencies of its build process.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#pinned-dependencies"
+     },
+     "name": "Pinned-Dependencies",
+     "reason": "dependency not pinned by hash detected -- score normalized to 0",
+     "score": 0
+    },
+    {
+     "details": [
+      "Warn: no security policy file detected",
+      "Warn: no security file to analyze",
+      "Warn: no security file to analyze",
+      "Warn: no security file to analyze"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has published a security policy.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#security-policy"
+     },
+     "name": "Security-Policy",
+     "reason": "security policy file not detected",
+     "score": 0
+    },
+    {
+     "details": [
+      "Info: project has a license file: LICENSE:0",
+      "Info: FSF or OSI recognized license: BSD 3-Clause \"New\" or \"Revised\" License: LICENSE:0"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has defined a license.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#license"
+     },
+     "name": "License",
+     "reason": "license file detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Info: OSSFuzz integration found"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses fuzzing.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#fuzzing"
+     },
+     "name": "Fuzzing",
+     "reason": "project is fuzzed",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project cryptographically signs release artifacts.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#signed-releases"
+     },
+     "name": "Signed-Releases",
+     "reason": "no releases found",
+     "score": -1
+    },
+    {
+     "details": [
+      "Warn: no GitHub/GitLab publishing workflow detected."
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#packaging"
+     },
+     "name": "Packaging",
+     "reason": "packaging workflow not detected",
+     "score": -1
+    },
+    {
+     "details": [
+      "Warn: branch protection not enabled for branch 'master'"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#branch-protection"
+     },
+     "name": "Branch-Protection",
+     "reason": "branch protection not enabled on development/release branches",
+     "score": 0
+    },
+    {
+     "details": [
+      "Warn: 0 commits out of 30 are checked with a SAST tool"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses static code analysis.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#sast"
+     },
+     "name": "SAST",
+     "reason": "SAST tool is not run on all commits -- score normalized to 0",
+     "score": 0
+    }
+   ],
+   "date": "2026-08-24T00:00:00Z",
+   "metadata": [],
+   "overallScore": 5.4,
+   "repository": {
+    "commit": "c45f6011c37a74e4cf64d4378bad3e0af38382d0",
+    "name": "github.com/fsspec/filesystem_spec"
+   },
+   "scorecard": {
+    "commit": "d1fab88f54636ff366076edfc5c239f97b3c8e66",
+    "version": "v5.5.1-0.20260815060127-d1fab88f5463"
+   }
+  },
+  "starsCount": 1392
+ },
+ "fetched_at": "2026-12-13T10:35:39+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Ffsspec%2Ffilesystem_spec"
+ },
+ "status": 200
+}

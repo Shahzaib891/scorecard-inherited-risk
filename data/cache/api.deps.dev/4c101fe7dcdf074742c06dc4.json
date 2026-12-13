@@ -1,0 +1,2217 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "google-cloud-bigquery",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-29T00:15:39Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-14T22:49:35Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-06T17:13:17Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-10T20:18:57Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-24T23:42:58Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-31T19:14:07Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-26T23:46:02Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-05T00:10:03Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-24T22:33:30Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-31T16:40:10Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-01-08T18:28:02Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-02-08T17:16:56Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-02-28T21:03:46Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-04-04T21:22:19Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "0.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-04-11T23:53:42Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-04-18T22:04:09Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-06T23:49:18Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:39:31Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-04T16:38:42Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-05T15:55:12Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.11.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-15T16:39:25Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.11.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:38:14Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.11.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-17T15:41:53Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-21T19:38:18Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:37:42Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.12.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-31T18:40:01Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:36:56Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-05T16:55:03Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:35:53Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-14T17:36:53Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:35:17Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-02T16:53:08Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:34:04Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-12T16:09:23Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:33:03Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-08T21:09:02Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:31:40Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-03T23:11:51Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:28:48Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-30T22:26:33Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-16T21:41:07Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-17T19:43:07Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-14T00:41:14Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-12T00:54:17Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-16T18:55:43Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-03T15:09:17Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-09T15:49:20Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-21T22:04:16Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-27T19:51:15Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-18T22:01:17Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.27.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-22T18:36:15Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-06T23:33:11Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.28.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-09T14:42:39Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.28.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-18T14:26:53Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.28.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-07T17:25:52Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-13T16:36:55Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-02T22:48:21Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-21T20:03:53Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:45:49Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-03T03:08:15Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-18T00:07:18Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:45:10Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-06T17:40:27Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:44:17Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-10T21:52:17Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-18T20:33:44Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:40:43Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-05T00:06:13Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-17T23:40:09Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-30T22:40:02Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-08T15:53:01Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-25T19:01:59Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-09T20:21:39Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-16T16:23:20Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-22T15:09:58Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-23T20:37:35Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-26T16:07:38Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-29T17:38:37Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-06T09:52:24Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-13T07:21:30Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-21T17:51:23Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-02T08:08:18Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-07T07:07:46Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-19T15:21:03Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-07T13:36:36Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-13T17:21:18Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-19T21:36:46Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-22T19:37:18Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-27T19:06:16Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-28T15:55:03Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-29T15:23:25Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.23.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-09T17:36:18Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.23.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-11T19:52:18Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-19T14:06:20Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-24T21:51:32Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-25T17:52:21Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-01T13:06:07Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.25.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-01T20:50:56Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-27T08:52:07Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-27T19:36:04Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.27.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-30T18:20:59Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-07T17:25:24Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.28.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-27T17:20:57Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-05T18:07:18Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-03T19:52:11Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-04T20:38:10Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.30.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-02T20:21:01Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-13T16:57:33Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-17T14:13:26Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-18T19:53:40Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-02T21:51:13Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.34.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-07T14:51:08Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.34.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-30T14:16:05Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.34.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-09T14:43:55Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.34.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-16T22:21:14Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-02T19:53:38Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-07T20:37:48Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-09T21:06:40Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-11T17:51:32Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-27T21:22:26Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-10T08:38:22Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-18T17:24:36Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "2.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "missing dependency python-dateutil",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2022-03-30T14:30:45Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-16T22:30:10Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-30T19:54:19Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-09T17:09:47Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-19T13:41:57Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-01T16:44:43Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-13T15:15:15Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-22T12:23:03Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.11.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-27T16:56:41Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.11.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-19T23:12:09Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.11.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-03T15:16:10Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-30T19:50:13Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-11T23:54:40Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-30T20:34:42Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.14.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-13T23:13:37Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-09T21:43:12Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-12T18:44:12Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-24T19:42:55Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-25T16:44:04Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-06T15:07:21Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.17.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-04T17:06:26Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-11T16:34:40Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-08T19:54:33Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "undeclared dependency on pyarrow",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2024-03-27T21:42:42Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-01T12:46:12Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-18T17:26:56Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-06T14:19:38Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-16T17:12:49Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-21T20:56:16Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-04T21:20:23Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-20T17:10:35Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-26T18:57:33Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-11T16:49:58Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-15T18:29:45Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-21T18:15:03Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-26T20:10:01Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-09T10:12:24Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-17T20:43:57Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-29T17:52:12Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-10T21:40:26Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-04T15:43:13Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-27T18:49:43Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-25T18:54:38Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-12T17:09:34Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-19T23:42:31Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-29T17:18:02Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-16T00:36:43Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-24T15:09:02Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.35.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-20T20:12:27Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-09T17:24:15Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-17T20:33:31Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.38.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-15T23:48:45Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.39.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-18T17:00:55Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-12T15:27:23Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-18T14:42:35Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-08T01:07:23Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.40.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-12T18:44:16Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.40.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-30T22:48:45Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.41.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-15T22:55:32Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.42.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-22T23:18:42Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.42.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-08T17:03:09Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.42.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-30T18:15:17Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.42.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-06T06:23:04Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.43.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-24T21:55:19Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.44.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-03T22:30:15Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.45.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-14T18:52:27Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.45.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-17T20:29:41Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.45.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-01T18:08:43Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.46.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-02T10:37:35Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.46.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-15T17:49:06Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.46.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-29T17:35:31Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.47.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-03T20:37:22Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.47.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-10T21:08:20Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.47.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-01T18:45:34Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-22T21:43:27Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-13T17:50:12Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-27T14:08:42Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-28T16:33:36Z",
+    "versionKey": {
+     "name": "google-cloud-bigquery",
+     "system": "PYPI",
+     "version": "3.9.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:53+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/google-cloud-bigquery"
+ },
+ "status": 200
+}

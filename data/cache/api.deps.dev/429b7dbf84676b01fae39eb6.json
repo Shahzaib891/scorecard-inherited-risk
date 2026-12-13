@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "c93b5427189f68a1f113b7f282b5ad11cecf00f0",
+    "sourceRepository": "https://github.com/pypa/hatch",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/hatchling/1.33.0/hatchling-1.33.0-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://hatch.pypa.io/latest/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/sponsors/ofek"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/hatchling/1.33.0/hatchling-1.33.0-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-10-28T02:27:29Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/sponsors/ofek"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pypa/hatch"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "hatchling",
+   "system": "PYPI",
+   "version": "1.33.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:14+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/hatchling/versions/1.33.0"
+ },
+ "status": 200
+}

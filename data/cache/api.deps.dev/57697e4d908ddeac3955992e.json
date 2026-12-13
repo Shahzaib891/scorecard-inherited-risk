@@ -1,0 +1,68 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-3644-q5cj-c5c7"
+   },
+   {
+    "id": "GHSA-f4xh-w4cj-qxq8"
+   },
+   {
+    "id": "GHSA-rr7j-v2q5-chgv"
+   },
+   {
+    "id": "PYSEC-2026-2582"
+   },
+   {
+    "id": "PYSEC-2026-2583"
+   }
+  ],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/langchain-ai/langsmith-sdk"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://docs.smith.langchain.com/"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2024-03-04T19:54:05Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/langchain-ai/langsmith-sdk"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "langsmith",
+   "system": "PYPI",
+   "version": "0.1.15"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:53+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/langsmith/versions/0.1.15"
+ },
+ "status": 200
+}

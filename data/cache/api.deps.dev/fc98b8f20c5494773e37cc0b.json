@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "f345ff71cd6c36452a4e11e47b805ad450a95dd8",
+    "sourceRepository": "https://github.com/authlib/joserfc",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/joserfc/1.8.0/joserfc-1.8.0-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://jose.authlib.org/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/authlib/joserfc"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/joserfc/1.8.0/joserfc-1.8.0-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-03T10:45:56Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/authlib/joserfc"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/authlib/joserfc"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "joserfc",
+   "system": "PYPI",
+   "version": "1.8.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:15+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/joserfc/versions/1.8.0"
+ },
+ "status": 200
+}

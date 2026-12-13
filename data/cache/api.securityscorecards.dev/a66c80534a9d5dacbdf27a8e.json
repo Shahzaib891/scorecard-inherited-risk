@@ -1,0 +1,192 @@
+{
+ "data": {
+  "checks": [
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+    },
+    "name": "Code-Review",
+    "reason": "Found 24/25 approved changesets -- score normalized to 9",
+    "score": 9
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+    },
+    "name": "Dangerous-Workflow",
+    "reason": "no workflows found",
+    "score": -1
+   },
+   {
+    "details": [
+     "Warn: no GitHub/GitLab publishing workflow detected."
+    ],
+    "documentation": {
+     "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+    },
+    "name": "Packaging",
+    "reason": "packaging workflow not detected",
+    "score": -1
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project's workflows follow the principle of least privilege.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+    },
+    "name": "Token-Permissions",
+    "reason": "No tokens found",
+    "score": -1
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project is \"actively maintained\".",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+    },
+    "name": "Maintained",
+    "reason": "30 commit(s) and 12 issue activity found in the last 90 days -- score normalized to 10",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+    },
+    "name": "CII-Best-Practices",
+    "reason": "no effort to earn an OpenSSF best practices badge detected",
+    "score": 0
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+    },
+    "name": "Binary-Artifacts",
+    "reason": "no binaries found in the repo",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: pipCommand not pinned by hash: tools/wheels/cibw_before_build_pyodide.sh:24",
+     "Info:   0 out of   1 pipCommand dependencies pinned"
+    ],
+    "documentation": {
+     "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+    },
+    "name": "Pinned-Dependencies",
+    "reason": "dependency not pinned by hash detected -- score normalized to 0",
+    "score": 0
+   },
+   {
+    "details": [
+     "Info: project has a license file: LICENSE.txt:0",
+     "Info: FSF or OSI recognized license: BSD 3-Clause \"New\" or \"Revised\" License: LICENSE.txt:0"
+    ],
+    "documentation": {
+     "short": "Determines if the project has defined a license.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+    },
+    "name": "License",
+    "reason": "license file detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: OSSFuzz integration found"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses fuzzing.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+    },
+    "name": "Fuzzing",
+    "reason": "project is fuzzed",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: security policy file detected: github.com/scipy/.github/SECURITY.md:1",
+     "Info: Found linked content: github.com/scipy/.github/SECURITY.md:1",
+     "Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/scipy/.github/SECURITY.md:1",
+     "Info: Found text in security policy: github.com/scipy/.github/SECURITY.md:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project has published a security policy.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+    },
+    "name": "Security-Policy",
+    "reason": "security policy file detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: 'allow deletion' disabled on branch 'main'",
+     "Info: 'force pushes' disabled on branch 'main'",
+     "Warn: branch 'main' does not require approvers",
+     "Warn: codeowners review is not required on branch 'main'",
+     "Warn: no status checks found to merge onto branch 'main'"
+    ],
+    "documentation": {
+     "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+    },
+    "name": "Branch-Protection",
+    "reason": "branch protection is not maximal on development and all release branches",
+    "score": 3
+   },
+   {
+    "details": [
+     "Info: immutable release: v1.18.1: https://api.github.com/repos/scipy/scipy/releases/374742789",
+     "Info: immutable release: v1.18.0: https://api.github.com/repos/scipy/scipy/releases/342005332",
+     "Info: immutable release: v1.18.0rc2: https://api.github.com/repos/scipy/scipy/releases/336746766",
+     "Info: immutable release: v1.18.0rc1: https://api.github.com/repos/scipy/scipy/releases/328980640",
+     "Info: immutable release: v1.17.1: https://api.github.com/repos/scipy/scipy/releases/289215831"
+    ],
+    "documentation": {
+     "short": "Determines if the project cryptographically signs release artifacts.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+    },
+    "name": "Signed-Releases",
+    "reason": "5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: 0 commits out of 30 are checked with a SAST tool"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses static code analysis.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+    },
+    "name": "SAST",
+    "reason": "SAST tool is not run on all commits -- score normalized to 0",
+    "score": 0
+   }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+   "commit": "99a9e746aae9afb575ad0336a11ad17c567ed97a",
+   "name": "github.com/scipy/scipy"
+  },
+  "score": 7,
+  "scorecard": {
+   "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+   "version": "v5.7.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:35+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.securityscorecards.dev/projects/github.com/scipy/scipy"
+ },
+ "status": 200
+}

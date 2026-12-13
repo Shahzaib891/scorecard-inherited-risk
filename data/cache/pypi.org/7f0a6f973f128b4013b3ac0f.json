@@ -1,0 +1,27 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 4 - Beta",
+    "Environment :: Web Environment",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP"
+   ],
+   "name": "httpx",
+   "version": "1.0.dev6"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/httpx/1.0.0.dev6/json"
+ },
+ "status": 200
+}

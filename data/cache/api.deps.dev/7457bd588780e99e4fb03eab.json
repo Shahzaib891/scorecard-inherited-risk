@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+    "sourceRepository": "https://github.com/pallets/click",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/click/8.5.1/click-8.5.1-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://click.palletsprojects.com/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pallets/click"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/click/8.5.1/click-8.5.1-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-06T17:36:59Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pallets/click"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pallets/click"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "click",
+   "system": "PYPI",
+   "version": "8.5.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:14+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/click/versions/8.5.1"
+ },
+ "status": 200
+}

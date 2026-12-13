@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "ddb380b919e4589c188e2fbc4f615fed49a37626",
+    "sourceRepository": "https://github.com/sethmlarson/truststore",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/truststore/0.10.5/truststore-0.10.5-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/sethmlarson/truststore"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://truststore.readthedocs.io"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/truststore/0.10.5/truststore-0.10.5-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-10-12T22:27:30Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/sethmlarson/truststore"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/sethmlarson/truststore"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "truststore",
+   "system": "PYPI",
+   "version": "0.10.5"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:20+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/truststore/versions/0.10.5"
+ },
+ "status": 200
+}

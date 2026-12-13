@@ -1,0 +1,3801 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "huggingface-hub",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-23T09:22:13Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-08T13:20:39Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-23T10:34:51Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-23T16:22:50Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-28T12:50:02Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-16T17:29:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-28T12:32:56Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-27T13:00:06Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-14T00:08:52Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-04T20:53:00Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-06T16:01:06Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-12T18:59:55Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-20T19:32:30Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.3rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-23T19:44:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.3rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-02T14:42:25Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-02T15:04:29Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-18T17:55:15Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-07T23:58:07Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-20T15:18:31Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.0.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-02T16:25:05Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-05T18:39:06Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-08T19:04:18Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-28T07:12:33Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-26T10:13:29Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.10.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-27T07:10:39Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.10.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-27T14:16:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.10.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-11T07:45:30Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-16T14:07:03Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-14T11:51:36Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.11.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-15T10:51:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.11.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-28T10:37:33Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-25T12:24:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-20T09:16:00Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.12.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-17T08:48:34Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-08T14:39:12Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-08T08:50:05Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.13.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-08T11:40:34Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.13.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-09T14:21:20Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-13T17:44:20Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.13.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-20T12:20:01Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.13.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-06T14:49:35Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.13.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-24T12:39:21Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-18T19:27:30Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.14.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-20T12:21:35Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.14.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-25T14:35:47Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-01T13:59:04Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-01T09:49:19Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.15.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-01T15:01:13Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-04T14:26:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.16.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "yanked",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2023-07-05T09:52:52Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-05T10:40:13Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.16.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-07T07:33:10Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.16.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-07T14:34:02Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.16.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-11T12:57:25Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-08T14:11:07Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.17.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-11T16:00:25Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-18T13:56:49Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.17.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-26T08:22:59Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.17.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-10T11:51:37Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-06T11:51:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.18.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-08T13:25:44Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-06T17:20:05Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.19.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-13T16:02:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-15T09:02:18Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-15T14:54:02Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.19.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-16T16:16:42Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.19.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-01T17:39:20Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-03T08:02:59Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-20T09:37:31Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-19T14:11:34Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.20.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-19T14:26:59Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.20.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-20T11:44:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-05T10:51:28Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.20.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-22T08:53:21Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.20.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-27T10:50:50Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-27T09:58:38Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.21.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-27T14:13:18Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-28T15:45:19Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.21.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-29T08:21:49Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.21.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-06T12:12:04Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.21.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-25T13:59:45Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-21T14:40:19Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.22.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-25T13:38:51Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.22.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-26T13:40:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-29T11:58:22Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.22.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-02T12:46:34Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-30T15:26:25Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.23.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-30T15:31:54Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.23.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-21T16:18:27Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-27T08:30:13Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.23.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-05T12:46:05Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.23.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-14T14:16:51Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.23.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-16T12:12:14Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.23.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-18T12:20:33Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-17T12:06:17Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.24.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-23T14:40:44Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-24T14:22:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.24.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-29T12:22:13Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.24.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-31T08:38:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.24.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-31T09:02:32Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.24.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-19T15:15:01Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.24.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-12T08:58:22Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.24.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-17T16:34:23Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-16T10:15:48Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.25.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-17T15:03:33Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.25.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-23T13:23:36Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-09T08:32:39Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.25.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-18T08:01:21Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-17T08:16:32Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.26.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-21T13:35:29Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-28T14:41:54Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.26.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-28T10:14:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.26.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-06T18:08:10Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.26.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-06T18:24:27Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.26.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-16T13:13:32Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-13T15:54:32Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.27.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-16T11:32:24Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.27.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-06T12:04:19Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.27.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-28T13:58:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-28T11:20:03Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.28.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-28T12:17:03Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.28.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-28T12:34:33Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.28.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-28T13:52:08Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.28.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-28T14:08:27Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.28.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-28T14:42:53Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.28.0rc5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-30T13:45:39Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.28.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-19T10:44:50Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-18T15:56:42Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-18T16:08:24Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-18T16:17:33Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-18T16:30:45Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-18T16:36:38Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-18T16:39:39Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.0rc5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-18T16:44:27Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.0rc6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-18T16:53:33Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.0rc7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-20T09:24:57Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-05T13:21:55Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-11T10:49:38Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-11T10:42:44Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.29.3rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-31T09:39:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-27T15:37:18Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.30.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-27T16:06:33Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.30.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-27T16:20:52Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.30.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-28T14:35:20Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.30.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-31T15:02:17Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.30.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-08T08:32:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.30.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-07T14:14:54Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-06T20:47:42Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.31.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-07T15:25:17Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.31.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-13T09:45:41Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.31.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-19T09:31:05Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.31.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-19T09:37:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.31.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-23T12:12:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-22T21:34:44Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.32.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-23T08:08:38Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.32.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-26T09:51:19Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.32.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-27T09:22:57Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.32.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-30T08:23:54Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.32.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-03T09:59:44Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.32.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-10T16:03:10Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.32.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-11T08:17:50Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.32.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-11T17:08:05Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-11T13:58:48Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.33.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-25T12:02:55Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.33.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-02T06:26:03Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.33.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-11T08:54:58Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.33.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-11T12:32:46Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.33.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-24T12:30:29Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.33.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-25T08:52:18Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-24T14:03:56Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.34.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-25T14:54:52Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.34.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-28T10:12:07Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.34.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-29T08:38:51Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.34.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-08T09:14:50Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.34.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-15T14:24:22Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.34.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-16T08:10:49Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.34.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-16T13:49:30Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-24T14:02:08Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.35.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-16T09:51:27Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.35.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-23T13:43:45Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.35.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-29T09:50:27Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.35.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-29T14:29:55Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.35.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-23T12:11:59Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-21T15:08:17Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.36.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-02T10:46:56Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.36.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-06T09:24:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.36.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-11T10:51:32Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-05T17:31:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-06T12:19:09Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-11T18:11:57Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-09T18:43:50Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.6.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-24T23:43:58Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-24T14:04:04Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.7.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "Lacking commits",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2022-06-16T15:11:27Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-15T14:40:59Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.8.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-16T15:15:42Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.8.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-16T18:13:02Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.8.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-17T15:26:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.8.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-20T10:07:14Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.8.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-21T15:21:13Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-23T12:15:57Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "yanked",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2022-08-18T12:13:54Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.9.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "yanked",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2022-08-18T10:14:34Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.9.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-18T12:17:46Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.9.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-23T07:15:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.9.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-25T15:37:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "0.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-27T13:29:50Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-15T12:58:05Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.0.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-24T09:52:55Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-25T15:03:18Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.0.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-08T07:25:25Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.0.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-08T11:50:33Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.0.0rc4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-10T09:56:28Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.0.0rc5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-13T09:12:22Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.0.0rc6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-21T15:07:22Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.0.0rc7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-28T12:48:41Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-05T15:24:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-05T11:32:35Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-05T12:17:16Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-05T13:46:40Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-05T16:41:35Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-06T10:04:36Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-13T10:14:15Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-13T10:51:55Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-20T15:49:30Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-28T10:23:33Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-01T11:05:25Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.1.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-09T13:00:54Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-09T12:08:30Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.10.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-09T12:19:14Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.10.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-09T15:01:17Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-14T10:42:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-16T13:07:37Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-16T11:50:41Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.11.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-24T13:32:06Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-24T12:43:50Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.12.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-24T13:12:18Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.12.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-29T09:32:08Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-29T09:45:07Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.12.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-30T11:57:31Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-30T10:56:12Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.13.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-06T14:14:32Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-06T13:54:21Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.14.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-15T11:42:50Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-15T11:09:28Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.15.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-21T12:26:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-21T10:04:42Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.16.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-21T18:39:58Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-26T17:04:36Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.16.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-26T17:19:08Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.16.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-28T15:12:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-28T14:20:05Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.17.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-05T09:26:31Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-05T09:08:12Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.18.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-11T12:33:16Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-11T09:17:09Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.19.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-11T10:02:09Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.19.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-05T14:51:20Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-04T15:49:28Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.2.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-05T15:11:20Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-10T14:51:48Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-12T15:31:40Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-06T11:01:27Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-18T13:52:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-18T11:47:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.20.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-18T22:06:51Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-25T13:09:24Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-25T12:38:07Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.21.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-03T09:46:42Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-03T09:19:55Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.22.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-09T14:49:30Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-09T13:38:51Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.23.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-17T09:53:59Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-17T08:36:10Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.24.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-17T09:34:47Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.24.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-17T09:39:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.24.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-27T08:52:49Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-27T08:04:48Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.25.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-27T09:24:08Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-30T14:12:01Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-30T10:06:01Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.26.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-30T11:19:50Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.26.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-30T11:23:21Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.26.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-06T09:42:22Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-07T12:48:02Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-07T11:52:00Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.27.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-18T12:27:12Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-18T11:54:35Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.28.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-27T12:18:35Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-27T10:44:41Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.29.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-09T09:54:43Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-08T16:04:32Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.3.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-09T14:08:14Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-14T13:57:37Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-22T13:59:45Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-26T14:05:08Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-29T10:34:17Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-02T10:40:08Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-03T10:05:12Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-03T09:16:48Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.30.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-10T10:27:20Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-10T09:27:31Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.31.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-10T10:12:21Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.31.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-17T10:27:46Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-17T10:04:22Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.32.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-24T09:49:28Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-24T09:25:59Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.33.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-24T09:45:39Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.33.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-04T13:48:53Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-03T16:25:01Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.4.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-06T09:20:00Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-26T15:35:31Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-26T13:36:48Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.5.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-06T14:19:16Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-06T13:43:17Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.6.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-13T08:51:02Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-12T16:18:29Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.7.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-12T17:58:05Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.7.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-13T09:36:06Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-20T10:36:06Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-25T16:01:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-25T15:37:48Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.8.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-03T08:35:53Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-02T15:30:35Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.9.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-07T13:47:57Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-08T08:43:09Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "1.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-24T12:01:21Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-24T10:37:46Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.0.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-01T12:12:11Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-01T09:57:58Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.1.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-01T12:32:32Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-08T15:30:57Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-08T14:42:17Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.2.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-23T08:52:04Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-22T12:06:28Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.3.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-22T13:22:58Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.3.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-29T15:30:10Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-29T14:11:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.4.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-26T15:42:19Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-26T15:36:23Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.5.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-04T13:42:26Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-04T13:24:04Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.6.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-10T14:11:02Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-10T13:50:40Z",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.7.0rc0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:33+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/huggingface-hub"
+ },
+ "status": 200
+}

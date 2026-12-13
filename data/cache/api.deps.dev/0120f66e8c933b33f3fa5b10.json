@@ -1,0 +1,75 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "625a59ed613ac60e60d577dd64b8641d59ecb2b1",
+    "sourceRepository": "https://github.com/python-websockets/websockets",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/websockets/17.4/websockets-17.4-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/python-websockets/websockets"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/python-websockets/websockets"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://websockets.readthedocs.io/"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/websockets/17.4/websockets-17.4-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-10-30T15:08:18Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/python-websockets/websockets"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/python-websockets/websockets"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "websockets",
+   "system": "PYPI",
+   "version": "17.4.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:20+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/websockets/versions/17.4.0"
+ },
+ "status": 200
+}

@@ -1,0 +1,2778 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "anthropic",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-18T20:47:13Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-06T15:07:12Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.100.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-11T15:46:32Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.101.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-13T18:12:43Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.102.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-19T07:08:02Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.103.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-19T15:43:29Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.103.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-21T20:02:07Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.104.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-22T15:36:59Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.104.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-28T16:52:53Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.105.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-29T00:21:15Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.105.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-05T21:13:28Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.106.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-06T17:13:38Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.107.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-07T17:18:58Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.107.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-09T16:37:44Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.108.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-09T20:04:26Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.109.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-09T23:55:23Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.109.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-15T17:30:23Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.109.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-23T18:53:47Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-18T17:18:49Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.110.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-18T17:31:43Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.111.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-24T18:45:58Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.112.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-29T14:57:23Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.113.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-30T17:48:54Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.114.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-30T19:47:32Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.115.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-01T21:54:17Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.115.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-02T19:08:08Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.116.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-16T19:36:11Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.117.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-21T22:27:35Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.117.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-22T16:43:55Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.118.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-23T17:34:41Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.119.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-26T04:34:25Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-24T16:32:50Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.120.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-28T16:37:43Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.120.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-28T17:38:25Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.120.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-07T17:11:08Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.121.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-13T18:36:01Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.122.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-19T13:32:06Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.123.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-19T16:51:33Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.124.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-19T22:00:44Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.125.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-31T00:23:00Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-31T22:07:09Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-02T20:08:19Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-02T22:40:22Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-07T22:40:51Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-13T16:22:42Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-04T14:02:54Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-04T17:28:25Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-04T20:22:28Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-06T18:47:53Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-07T00:05:46Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-11T16:30:11Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-02T19:49:42Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.2.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-09T06:19:01Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-20T16:57:58Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-28T23:46:08Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-29T23:17:46Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-03T18:31:24Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-15T03:43:47Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-08T20:08:09Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.2.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-15T15:43:08Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.2.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-13T17:27:42Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-19T23:51:56Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-20T16:04:30Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-21T16:04:02Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.21.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-21T16:10:38Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.21.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-04T12:59:15Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-04T17:04:35Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-04T18:55:37Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-04T19:53:35Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-09T17:03:42Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-09T20:03:12Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-11T08:03:53Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-15T20:03:05Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.25.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-17T08:03:34Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.25.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-17T20:55:44Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.25.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-18T00:07:03Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.25.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-18T18:04:22Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.25.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-29T14:08:09Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.25.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-08T00:06:34Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.25.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-14T22:38:00Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.25.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-16T15:23:43Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-21T17:06:35Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-30T15:48:52Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-30T17:30:25Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-14T18:07:18Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.28.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-20T13:56:18Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-26T15:54:52Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.29.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-28T15:47:23Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-29T15:22:10Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-16T21:07:14Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-28T16:11:30Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-01T00:23:41Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-11T00:16:42Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-11T13:44:53Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-20T00:10:19Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-22T02:17:05Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-31T16:21:12Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-02T20:25:01Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-12T01:15:14Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.3.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-26T18:15:02Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-02T01:53:45Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.30.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-10T14:29:17Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-15T13:37:23Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.31.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-17T14:53:46Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.31.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-29T21:26:27Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-09T07:20:09Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-12T16:08:19Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.33.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-14T16:00:48Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-20T00:44:34Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.34.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-04T17:55:40Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.34.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-04T15:41:47Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-08T15:48:55Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-15T18:42:26Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.36.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-17T18:43:42Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.36.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-22T16:06:23Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-22T19:15:01Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.37.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-01T15:41:49Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.38.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-04T18:25:17Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.39.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-16T21:07:32Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-28T16:29:47Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.40.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-17T15:53:14Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.41.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-17T20:41:57Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.42.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-14T19:07:48Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.43.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-17T19:49:17Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.43.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-21T16:53:37Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.44.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-23T16:53:38Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.45.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-27T16:18:09Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.45.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-27T22:02:19Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.45.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-18T20:35:28Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.46.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-24T18:06:50Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.47.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-24T23:34:16Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.47.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-25T16:27:48Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.47.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-27T19:36:25Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.48.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-28T19:35:44Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.49.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-18T21:07:31Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-22T23:11:36Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.50.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-07T15:39:20Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.51.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-22T16:42:20Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.52.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-28T13:13:39Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.52.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-02T11:27:57Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.52.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-09T16:20:29Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.53.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-11T02:46:25Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.54.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-23T18:52:24Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.55.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-01T19:39:08Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.56.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-03T16:25:39Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.57.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-03T16:57:34Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.57.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-18T13:34:42Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.58.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-18T13:36:47Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.58.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-18T13:38:54Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.58.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-23T16:23:14Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.59.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-09T11:07:18Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-28T19:53:45Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.60.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-05T16:29:36Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.61.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-08T13:28:53Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.62.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-12T16:59:56Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.63.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-13T17:09:47Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.64.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-02T16:12:26Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.65.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-03T14:55:39Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.66.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-10T14:47:16Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.67.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-17T15:20:17Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.68.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-26T16:27:29Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.68.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-29T15:42:07Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.68.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-29T16:53:43Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.69.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-16T01:32:34Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-17T05:07:39Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-18T00:22:42Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-21T21:07:40Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-23T06:08:28Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.7.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-27T14:07:42Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.7.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-28T18:08:11Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.7.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-29T15:07:48Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.7.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-13T18:07:52Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.7.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-15T16:54:32Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.70.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-16T15:54:38Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.71.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-28T17:28:40Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.71.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-28T19:13:00Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.72.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-11T16:53:27Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.72.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-14T18:47:51Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.73.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-18T15:29:45Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.74.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-19T22:17:29Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.74.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-24T20:41:43Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.75.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-13T18:41:13Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.76.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-29T18:20:39Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.77.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-03T17:44:20Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.77.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-05T17:52:03Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.78.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-07T18:06:20Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.79.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-19T16:30:51Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-22T14:54:32Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-17T19:26:29Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.80.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-18T04:00:53Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.81.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-18T20:25:18Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.82.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-19T19:26:40Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.83.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-25T05:22:40Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.84.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-16T17:00:45Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.85.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-18T18:43:06Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.86.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-31T17:52:40Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.87.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-01T19:59:03Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.88.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-03T18:56:59Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.89.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-08T20:51:21Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-07T18:01:54Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.90.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-07T18:41:15Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.91.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-08T16:55:33Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.92.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-09T18:13:51Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.93.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-10T22:27:57Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.94.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-13T18:08:19Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.94.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-14T19:04:35Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.95.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-16T14:28:01Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.96.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-23T20:52:32Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.97.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-04T17:13:49Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.98.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-04T21:40:41Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.98.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-05T16:03:06Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "0.99.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-20T19:58:58Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-26T17:14:51Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-30T18:28:56Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-30T22:58:22Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-07T17:57:18Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-08T03:41:58Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-09T15:29:10Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-14T17:13:35Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-15T19:45:32Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-20T17:50:14Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-20T22:13:32Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-27T20:29:11Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-01T17:37:08Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-04T22:20:33Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-10T17:45:34Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-15T15:14:54Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-18T16:13:03Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-22T16:25:36Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-28T18:04:01Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-21T15:51:54Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-21T22:00:54Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-17T18:28:50Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-19T19:14:57Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-20T15:57:01Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-23T18:35:01Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-24T21:01:46Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-30T19:30:59Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-01T16:39:39Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-03T18:31:49Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-07T18:37:03Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-09T18:49:56Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-23T13:10:31Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-10T18:10:38Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-23T23:18:45Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-02T19:08:03Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-04T20:27:48Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-05T18:59:11Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-09T18:52:39Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-10T16:33:21Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-16T16:47:53Z",
+    "versionKey": {
+     "name": "anthropic",
+     "system": "PYPI",
+     "version": "2.9.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:44+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/anthropic"
+ },
+ "status": 200
+}

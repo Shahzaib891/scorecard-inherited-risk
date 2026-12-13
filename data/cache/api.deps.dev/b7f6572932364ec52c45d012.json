@@ -1,0 +1,25 @@
+{
+ "data": {
+  "edges": [],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "coverage",
+     "system": "PYPI",
+     "version": "7.18.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:35+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/coverage/versions/7.18.0:dependencies"
+ },
+ "status": 200
+}

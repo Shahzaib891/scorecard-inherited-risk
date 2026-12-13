@@ -1,0 +1,20 @@
+{
+ "data": {
+  "description": "Implementations of JOSE RFCs in Python",
+  "forksCount": 39,
+  "homepage": "https://jose.authlib.org",
+  "license": "BSD-3-Clause",
+  "openIssuesCount": 8,
+  "projectKey": {
+   "id": "github.com/authlib/joserfc"
+  },
+  "starsCount": 185
+ },
+ "fetched_at": "2026-12-13T10:35:38+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fauthlib%2Fjoserfc"
+ },
+ "status": 200
+}

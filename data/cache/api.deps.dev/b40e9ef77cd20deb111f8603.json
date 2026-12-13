@@ -1,0 +1,26 @@
+{
+ "data": {
+  "description": "Truly universal encoding detector in pure Python.",
+  "forksCount": 87,
+  "homepage": "https://charset-normalizer.readthedocs.io/en/latest/",
+  "license": "MIT",
+  "openIssuesCount": 12,
+  "ossFuzz": {
+   "configUrl": "https://github.com/google/oss-fuzz/tree/master/projects/charset_normalizer",
+   "date": "2026-12-08T00:00:00Z",
+   "lineCount": 1862,
+   "lineCoverCount": 1446
+  },
+  "projectKey": {
+   "id": "github.com/jawah/charset_normalizer"
+  },
+  "starsCount": 813
+ },
+ "fetched_at": "2026-12-13T10:35:40+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fjawah%2Fcharset_normalizer"
+ },
+ "status": 200
+}

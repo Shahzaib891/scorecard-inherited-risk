@@ -1,0 +1,91 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-3644-q5cj-c5c7"
+   },
+   {
+    "id": "GHSA-f4xh-w4cj-qxq8"
+   },
+   {
+    "id": "GHSA-rr7j-v2q5-chgv"
+   },
+   {
+    "id": "PYSEC-2026-2582"
+   },
+   {
+    "id": "PYSEC-2026-2583"
+   }
+  ],
+  "attestations": [
+   {
+    "commit": "402be4e1f347c2e499c883e78addd2c0181324d9",
+    "sourceRepository": "https://github.com/langchain-ai/langsmith-sdk",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/langsmith/0.7.16/langsmith-0.7.16-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://smith.langchain.com/"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://docs.smith.langchain.com/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/langchain-ai/langsmith-sdk"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/langsmith/0.7.16/langsmith-0.7.16-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-03-09T21:11:15Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/langchain-ai/langsmith-sdk"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/langchain-ai/langsmith-sdk"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "langsmith",
+   "system": "PYPI",
+   "version": "0.7.16"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:53+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/langsmith/versions/0.7.16"
+ },
+ "status": 200
+}

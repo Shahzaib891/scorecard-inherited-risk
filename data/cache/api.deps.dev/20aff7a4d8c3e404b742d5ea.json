@@ -1,0 +1,63 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MPL-2.0"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/cpburnz/python-pathspec"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://python-path-specification.readthedocs.io/en/latest/index.html"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/cpburnz/python-pathspec/issues"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2023-12-10T22:30:43Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/cpburnz/python-pathspec"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/cpburnz/python-pathspec"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "pathspec",
+   "system": "PYPI",
+   "version": "0.12.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:39+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pathspec/versions/0.12.1"
+ },
+ "status": 200
+}

@@ -1,0 +1,206 @@
+{
+ "data": {
+  "description": "Python package wrapping the IANA time zone database",
+  "forksCount": 28,
+  "homepage": "https://tzdata.python.org/",
+  "license": "non-standard",
+  "openIssuesCount": 7,
+  "projectKey": {
+   "id": "github.com/python/tzdata"
+  },
+  "scorecard": {
+   "checks": [
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project is \"actively maintained\".",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#maintained"
+     },
+     "name": "Maintained",
+     "reason": "8 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 6",
+     "score": 6
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#code-review"
+     },
+     "name": "Code-Review",
+     "reason": "Found 17/20 approved changesets -- score normalized to 8",
+     "score": 8
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#dangerous-workflow"
+     },
+     "name": "Dangerous-Workflow",
+     "reason": "no dangerous workflow patterns detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/auto-tag.yml:14",
+      "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/check-for-updates.yml:14",
+      "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/check-for-updates.yml:40",
+      "Warn: no topLevel permission defined: .github/workflows/auto-tag.yml:1",
+      "Info: found token with 'none' permissions: .github/workflows/check-for-updates.yml:1",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/publish.yml:20",
+      "Info: found token with 'none' permissions: .github/workflows/tests.yml:1"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project's workflows follow the principle of least privilege.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#token-permissions"
+     },
+     "name": "Token-Permissions",
+     "reason": "detected GitHub workflow tokens with excessive permissions",
+     "score": 9
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#cii-best-practices"
+     },
+     "name": "CII-Best-Practices",
+     "reason": "no effort to earn an OpenSSF best practices badge detected",
+     "score": 0
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#binary-artifacts"
+     },
+     "name": "Binary-Artifacts",
+     "reason": "no binaries found in the repo",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: pipCommand not pinned by hash: .github/workflows/check-for-updates.yml:56",
+      "Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:44",
+      "Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:45",
+      "Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:68",
+      "Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:69",
+      "Info:  10 out of  10 GitHub-owned GitHubAction dependencies pinned",
+      "Info:   3 out of   3 third-party GitHubAction dependencies pinned",
+      "Info:   0 out of   5 pipCommand dependencies pinned"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has declared and pinned the dependencies of its build process.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#pinned-dependencies"
+     },
+     "name": "Pinned-Dependencies",
+     "reason": "dependency not pinned by hash detected -- score normalized to 4",
+     "score": 4
+    },
+    {
+     "details": [
+      "Warn: no fuzzer integrations found"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses fuzzing.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#fuzzing"
+     },
+     "name": "Fuzzing",
+     "reason": "project is not fuzzed",
+     "score": 0
+    },
+    {
+     "details": [
+      "Info: project has a license file: LICENSE:0",
+      "Warn: project license file does not contain an FSF or OSI license."
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has defined a license.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#license"
+     },
+     "name": "License",
+     "reason": "license file detected",
+     "score": 9
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#branch-protection"
+     },
+     "name": "Branch-Protection",
+     "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+     "score": -1
+    },
+    {
+     "details": [
+      "Info: security policy file detected: github.com/python/.github/SECURITY.md:1",
+      "Info: Found linked content: github.com/python/.github/SECURITY.md:1",
+      "Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/python/.github/SECURITY.md:1",
+      "Info: Found text in security policy: github.com/python/.github/SECURITY.md:1"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has published a security policy.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#security-policy"
+     },
+     "name": "Security-Policy",
+     "reason": "security policy file detected",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project cryptographically signs release artifacts.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#signed-releases"
+     },
+     "name": "Signed-Releases",
+     "reason": "no releases found",
+     "score": -1
+    },
+    {
+     "details": [
+      "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/publish.yml:49"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#packaging"
+     },
+     "name": "Packaging",
+     "reason": "packaging workflow detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: 0 commits out of 30 are checked with a SAST tool"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses static code analysis.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#sast"
+     },
+     "name": "SAST",
+     "reason": "SAST tool is not run on all commits -- score normalized to 0",
+     "score": 0
+    }
+   ],
+   "date": "2026-08-24T00:00:00Z",
+   "metadata": [],
+   "overallScore": 7,
+   "repository": {
+    "commit": "6c7fa78dc6b8fc9bf5301a0a1052d336f7efa192",
+    "name": "github.com/python/tzdata"
+   },
+   "scorecard": {
+    "commit": "d1fab88f54636ff366076edfc5c239f97b3c8e66",
+    "version": "v5.5.1-0.20260815060127-d1fab88f5463"
+   }
+  },
+  "starsCount": 129
+ },
+ "fetched_at": "2026-12-13T10:35:44+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fpython%2Ftzdata"
+ },
+ "status": 200
+}

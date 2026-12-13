@@ -1,0 +1,25 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14"
+   ],
+   "name": "fsspec",
+   "version": "2026.9.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:22+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/fsspec/2026.9.0/json"
+ },
+ "status": 200
+}

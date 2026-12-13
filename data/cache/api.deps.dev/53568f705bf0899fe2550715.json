@@ -1,0 +1,424 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "python-docx",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-01-05T17:49:34Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.3.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-01-06T09:31:07Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.3.0a2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-01-06T15:47:41Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.3.0a3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-01-07T16:16:01Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.3.0a4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-01-10T23:35:07Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.3.0a5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-03-01T09:45:58Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-03-02T18:32:29Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-04-03T04:01:55Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-07T06:48:16Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-10T21:58:41Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-06-22T22:12:37Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-06-27T09:05:36Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-07-12T04:32:19Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-07-13T08:44:46Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-07-14T21:10:09Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-07-18T07:56:28Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.7.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-29T05:21:00Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.7.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-12-14T08:21:21Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.7.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-09T02:44:06Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-11T07:56:52Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-09T07:16:21Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-15T22:18:24Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-16T22:53:10Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-20T05:46:21Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-21T04:02:44Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-22T01:19:33Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-06-22T23:03:01Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-19T00:00:23Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-08T19:18:40Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-08T23:50:59Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "0.8.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-10T23:42:56Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-02T03:23:07Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "1.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-12T23:23:17Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-04T00:21:17Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-30T02:58:06Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-01T19:41:47Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "1.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-16T20:46:22Z",
+    "versionKey": {
+     "name": "python-docx",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:57+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/python-docx"
+ },
+ "status": 200
+}

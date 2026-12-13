@@ -1,0 +1,224 @@
+{
+ "data": {
+  "checks": [
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+    },
+    "name": "Code-Review",
+    "reason": "Found 3/15 approved changesets -- score normalized to 2",
+    "score": 2
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project is \"actively maintained\".",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+    },
+    "name": "Maintained",
+    "reason": "30 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 10",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+    },
+    "name": "Binary-Artifacts",
+    "reason": "no binaries found in the repo",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+    },
+    "name": "Dangerous-Workflow",
+    "reason": "no dangerous workflow patterns detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/publish.yml:41",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/test.yaml:16",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/test.yaml:37",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/test.yaml:58",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/test.yaml:79",
+     "Warn: no topLevel permission defined: .github/workflows/publish.yml:1",
+     "Warn: no topLevel permission defined: .github/workflows/test.yaml:1",
+     "Info: no jobLevel write permissions found"
+    ],
+    "documentation": {
+     "short": "Determines if the project's workflows follow the principle of least privilege.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+    },
+    "name": "Token-Permissions",
+    "reason": "detected GitHub workflow tokens with excessive permissions",
+    "score": 0
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+    },
+    "name": "CII-Best-Practices",
+    "reason": "no effort to earn an OpenSSF best practices badge detected",
+    "score": 0
+   },
+   {
+    "details": [
+     "Warn: no security policy file detected",
+     "Warn: no security file to analyze",
+     "Warn: no security file to analyze",
+     "Warn: no security file to analyze"
+    ],
+    "documentation": {
+     "short": "Determines if the project has published a security policy.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+    },
+    "name": "Security-Policy",
+    "reason": "security policy file not detected",
+    "score": 0
+   },
+   {
+    "details": [
+     "Warn: no fuzzer integrations found"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses fuzzing.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+    },
+    "name": "Fuzzing",
+    "reason": "project is not fuzzed",
+    "score": 0
+   },
+   {
+    "details": [
+     "Info: project has a license file: LICENSE.txt:0",
+     "Warn: project license file does not contain an FSF or OSI license."
+    ],
+    "documentation": {
+     "short": "Determines if the project has defined a license.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+    },
+    "name": "License",
+    "reason": "license file detected",
+    "score": 9
+   },
+   {
+    "details": [
+     "Info: 'allow deletion' disabled on branch 'master'",
+     "Info: 'force pushes' disabled on branch 'master'",
+     "Info: 'branch protection settings apply to administrators' is required to merge on branch 'master'",
+     "Warn: could not determine whether codeowners review is allowed",
+     "Warn: no status checks found to merge onto branch 'master'",
+     "Warn: PRs are not required to make changes on branch 'master'; or we don't have data to detect it.If you think it might be the latter, make sure to run Scorecard with a PAT or use Repo Rules (that are always public) instead of Branch Protection settings"
+    ],
+    "documentation": {
+     "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+    },
+    "name": "Branch-Protection",
+    "reason": "branch protection is not maximal on development and all release branches",
+    "score": 3
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project cryptographically signs release artifacts.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+    },
+    "name": "Signed-Releases",
+    "reason": "no releases found",
+    "score": -1
+   },
+   {
+    "details": [
+     "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/publish.yml:66"
+    ],
+    "documentation": {
+     "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+    },
+    "name": "Packaging",
+    "reason": "packaging workflow detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:43: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/publish.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/publish.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:61: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/publish.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:77: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/publish.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish.yml:96: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/publish.yml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yaml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/test.yaml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yaml:21: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/test.yaml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yaml:39: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/test.yaml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yaml:42: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/test.yaml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yaml:60: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/test.yaml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yaml:63: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/test.yaml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yaml:81: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/test.yaml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yaml:84: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/test.yaml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yaml:114: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/test.yaml/master?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yaml:116: update your workflow using https://app.stepsecurity.io/secureworkflow/stefankoegl/python-json-pointer/test.yaml/master?enable=pin",
+     "Warn: pipCommand not pinned by hash: .github/workflows/publish.yml:52",
+     "Warn: pipCommand not pinned by hash: .github/workflows/publish.yml:53",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yaml:68",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yaml:69",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yaml:89",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yaml:90",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yaml:122",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yaml:123",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yaml:26",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yaml:27",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yaml:47",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yaml:48",
+     "Info:   0 out of  15 GitHub-owned GitHubAction dependencies pinned",
+     "Info:   4 out of   4 third-party GitHubAction dependencies pinned",
+     "Info:   0 out of  12 pipCommand dependencies pinned"
+    ],
+    "documentation": {
+     "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+    },
+    "name": "Pinned-Dependencies",
+    "reason": "dependency not pinned by hash detected -- score normalized to 1",
+    "score": 1
+   },
+   {
+    "details": [
+     "Warn: 0 commits out of 29 are checked with a SAST tool"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses static code analysis.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+    },
+    "name": "SAST",
+    "reason": "SAST tool is not run on all commits -- score normalized to 0",
+    "score": 0
+   }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+   "commit": "72e81d892dcd9dda9596e4b3703cb6286fa53e7f",
+   "name": "github.com/stefankoegl/python-json-pointer"
+  },
+  "score": 4.7,
+  "scorecard": {
+   "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+   "version": "v5.7.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:36+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.securityscorecards.dev/projects/github.com/stefankoegl/python-json-pointer"
+ },
+ "status": 200
+}

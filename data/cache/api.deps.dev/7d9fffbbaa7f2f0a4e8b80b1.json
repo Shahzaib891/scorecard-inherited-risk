@@ -1,0 +1,211 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": ">=0.0.2",
+    "toNode": 1
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=4.1.0",
+    "toNode": 3
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=1.44.0",
+    "toNode": 5
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=2.9.0",
+    "toNode": 6
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=1.6.0",
+    "toNode": 8
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=4.13.0",
+    "toNode": 9
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=0.4.2",
+    "toNode": 10
+   },
+   {
+    "fromNode": 3,
+    "requirement": ">=2.8",
+    "toNode": 4
+   },
+   {
+    "fromNode": 3,
+    "requirement": ">=4.16.0",
+    "toNode": 9
+   },
+   {
+    "fromNode": 5,
+    "requirement": ">=4.5.0",
+    "toNode": 9
+   },
+   {
+    "fromNode": 6,
+    "requirement": ">=0.6.0",
+    "toNode": 2
+   },
+   {
+    "fromNode": 6,
+    "requirement": "==2.50.5",
+    "toNode": 7
+   },
+   {
+    "fromNode": 6,
+    "requirement": ">=4.16.0",
+    "toNode": 9
+   },
+   {
+    "fromNode": 6,
+    "requirement": ">=0.4.4",
+    "toNode": 10
+   },
+   {
+    "fromNode": 7,
+    "requirement": ">=4.16.0",
+    "toNode": 9
+   },
+   {
+    "fromNode": 8,
+    "requirement": "<5,>=4.0.0",
+    "toNode": 3
+   },
+   {
+    "fromNode": 10,
+    "requirement": ">=4.15.0",
+    "toNode": 9
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "fastapi",
+     "system": "PYPI",
+     "version": "0.168.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "annotated-doc",
+     "system": "PYPI",
+     "version": "0.0.7"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "annotated-types",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "anyio",
+     "system": "PYPI",
+     "version": "4.16.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "idna",
+     "system": "PYPI",
+     "version": "3.22.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "opentelemetry-api",
+     "system": "PYPI",
+     "version": "1.46.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "pydantic",
+     "system": "PYPI",
+     "version": "2.14.4"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "pydantic-core",
+     "system": "PYPI",
+     "version": "2.50.5"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "starlette",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "typing-extensions",
+     "system": "PYPI",
+     "version": "4.16.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "typing-inspection",
+     "system": "PYPI",
+     "version": "0.4.5"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:26+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/fastapi/versions/0.168.0:dependencies"
+ },
+ "status": 200
+}

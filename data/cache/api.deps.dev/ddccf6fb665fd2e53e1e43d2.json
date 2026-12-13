@@ -1,0 +1,75 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "d504583a458edfa399ee800074244fceec288862",
+    "sourceRepository": "https://github.com/executablebooks/markdown-it-py",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/markdown-it-py/4.3.0/markdown_it_py-4.3.0-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://markdown-it-py.readthedocs.io"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/executablebooks/markdown-it-py"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/executablebooks/markdown-it-py"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/markdown-it-py/4.3.0/markdown_it_py-4.3.0-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-10T16:18:28Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/executablebooks/markdown-it-py"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/executablebooks/markdown-it-py"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "markdown-it-py",
+   "system": "PYPI",
+   "version": "4.3.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:16+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/markdown-it-py/versions/4.3.0"
+ },
+ "status": 200
+}

@@ -1,0 +1,25 @@
+{
+ "data": {
+  "edges": [],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "regex",
+     "system": "PYPI",
+     "version": "2026.12.10"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:34+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/regex/versions/2026.12.10:dependencies"
+ },
+ "status": 200
+}

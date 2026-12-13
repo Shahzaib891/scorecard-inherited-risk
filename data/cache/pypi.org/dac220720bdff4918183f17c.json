@@ -1,0 +1,22 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Typing :: Typed"
+   ],
+   "name": "trove-classifiers",
+   "version": "2026.9.21.13"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:27+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/trove-classifiers/2026.9.21.13/json"
+ },
+ "status": 200
+}

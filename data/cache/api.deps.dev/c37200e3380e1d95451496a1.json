@@ -1,0 +1,1171 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "urllib3",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-10-09T23:46:31Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-10-11T03:58:44Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-11-04T19:22:58Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-01-07T23:43:51Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-12-14T21:26:13Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-11T02:49:01Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-25T23:19:48Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-21T20:06:25Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.10.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-05-03T14:14:24Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.10.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-07-21T13:43:35Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-09-06T18:41:26Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-12-14T21:11:21Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-12-18T22:48:34Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-12-29T20:28:31Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-06T19:17:18Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-11T17:26:25Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-06-11T20:34:52Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-06T14:41:20Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-26T08:50:34Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-27T11:25:19Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-03T15:19:26Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-16T10:13:26Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-01-30T00:57:13Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-02-05T21:13:40Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-02-06T17:01:47Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-19T09:53:40Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-25T11:12:26Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-02T10:58:32Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-20T09:05:46Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-05T03:25:49Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-16T17:54:20Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-02T19:11:17Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-17T17:49:45Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.24.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-02T15:37:44Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.24.3"
+    }
+   },
+   {
+    "deprecatedReason": "Broken release",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2019-04-22T14:06:44Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "Broken release",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2019-04-24T17:05:21Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-22T15:47:32Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-19T14:17:20Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-29T13:11:29Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-23T19:01:44Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-19T14:49:01Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-20T01:35:54Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-24T14:35:10Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-11T15:10:09Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-21T20:41:23Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-16T15:44:06Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.25.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-10T20:08:59Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-11T20:29:26Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-07T15:12:47Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-25T13:02:21Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-22T13:27:19Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-23T22:34:29Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-11T13:04:57Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-11T00:01:39Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-23T12:18:41Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-02T17:22:28Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-17T17:47:01Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-17T14:53:31Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-12T22:16:52Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-29T15:43:08Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-26T18:58:16Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-15T15:04:35Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-26T17:02:33Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-25T13:24:15Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-22T18:01:15Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-07T15:56:31Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-16T13:28:16Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.26.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-03-25T20:22:58Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-06-16T22:51:41Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-08-02T19:16:31Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-04-25T18:49:52Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-08-14T21:45:48Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-09-25T16:06:42Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-03-06T00:25:58Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-04-18T06:40:18Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-06-24T18:22:57Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.8.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-07-07T20:57:43Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-09-13T18:24:32Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "Truncated response bodies when streaming a large compressed body. Upgrade to at least 2.0.2 (See: https://github.com/urllib3/urllib3/issues/3009)",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2023-04-26T17:21:22Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-15T15:43:16Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-23T22:50:07Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.0a2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-11T13:04:31Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.0a3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-25T18:57:08Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.0a4"
+    }
+   },
+   {
+    "deprecatedReason": "Truncated response bodies when streaming a large compressed body. Upgrade to at least 2.0.2 (See: https://github.com/urllib3/urllib3/issues/3009)",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2023-04-30T09:00:04Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-03T22:37:13Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-07T10:59:09Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-19T15:51:22Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-20T07:30:33Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-02T17:22:34Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-17T17:46:48Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-13T12:29:42Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-30T15:18:04Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-18T03:55:54Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-17T13:40:07Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-12T10:52:16Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-22T07:47:28Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-10T15:23:37Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-18T14:07:40Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-05T15:08:45Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-08T15:25:25Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-11T15:56:38Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-07T16:24:42Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.6.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-07T16:13:17Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-15T19:29:34Z",
+    "versionKey": {
+     "name": "urllib3",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:15+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/urllib3"
+ },
+ "status": 200
+}

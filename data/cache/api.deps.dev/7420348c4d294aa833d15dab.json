@@ -1,0 +1,86 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": "",
+    "toNode": 1
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=1.21.6",
+    "toNode": 2
+   },
+   {
+    "fromNode": 0,
+    "requirement": "",
+    "toNode": 3
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=4.25.8",
+    "toNode": 4
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "onnxruntime",
+     "system": "PYPI",
+     "version": "1.32.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "flatbuffers",
+     "system": "PYPI",
+     "version": "25.12.19"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "numpy",
+     "system": "PYPI",
+     "version": "2.5.5"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "packaging",
+     "system": "PYPI",
+     "version": "26.4.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "protobuf",
+     "system": "PYPI",
+     "version": "7.37.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:59+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/onnxruntime/versions/1.32.0:dependencies"
+ },
+ "status": 200
+}

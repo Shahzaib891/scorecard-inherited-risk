@@ -1,0 +1,270 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "shellingham",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-14T20:16:37Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.0.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-15T08:45:31Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.0.0.dev1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-19T10:25:49Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-19T14:27:04Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-04T09:29:15Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-04T13:44:56Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-09T04:00:33Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-10T05:14:19Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-27T08:02:44Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-14T08:57:10Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-14T09:03:27Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-15T09:57:11Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-15T18:35:31Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.2.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-06T04:37:53Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-10T07:28:39Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-12T09:25:33Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-01T09:27:47Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "Incorrect package metadata",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2022-08-04T02:42:43Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-03T07:35:59Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.5.0.post1"
+    }
+   },
+   {
+    "deprecatedReason": "Serious bug on stat format",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2023-02-13T06:45:17Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-16T08:13:38Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-17T07:51:38Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-24T04:13:38Z",
+    "versionKey": {
+     "name": "shellingham",
+     "system": "PYPI",
+     "version": "1.5.4"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:32+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/shellingham"
+ },
+ "status": 200
+}

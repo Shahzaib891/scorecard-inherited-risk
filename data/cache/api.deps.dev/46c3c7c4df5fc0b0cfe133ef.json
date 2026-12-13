@@ -1,0 +1,2354 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "pyparsing",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2008-02-11T23:38:27Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.4.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2007-06-30T14:42:51Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.4.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2007-07-25T23:46:36Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.4.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2007-10-07T07:15:57Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.4.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2008-06-01T17:07:10Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2008-10-18T03:38:37Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.1.win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2009-04-20T00:58:34Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.2.win32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-06-25T06:20:48Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.3.win32-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.3.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.3.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.3.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.3.win32-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.3.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.3.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-08-11T22:46:36Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.4.win32-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.4.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.4.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.4.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.4.win32-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.4.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.4.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-08-12T11:19:51Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.5.win32-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.5.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.5.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.5.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.5.win32-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.5.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.5.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-06-29T06:37:58Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.6.win32-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.6.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.6.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.6.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.6.win32-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.6.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.6.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-02-27T06:51:57Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.7.win32-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.7.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "1.5.7.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-02-27T06:34:17Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.0.win32-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.0.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.0.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.0.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-07-17T07:38:27Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.1.win32-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.1.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.1.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.1.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-04-13T17:24:41Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.2.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.2.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.2.win32-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.2.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.2.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.2.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.2.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-19T13:48:55Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.3.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.3.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.3.win32-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.3.win32-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.3.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.3.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.3.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-29T06:34:54Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.4.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.4.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.4.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.4.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.4.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-29T13:14:36Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.5.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.5.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.5.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.5.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.5.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-11-14T03:29:54Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.6.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.6.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.6.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.6.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.6.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-12-31T01:18:55Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.7.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.7.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.7.win32-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.7.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.7.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.0.7.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-07T20:19:08Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.0.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.0.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.0.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-03-22T20:24:17Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.1.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.1.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.1.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-07T01:35:21Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.10.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.10.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.10.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.10.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.10.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-11T01:23:13Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.2.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.2.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.2.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.2.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.2.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-11T15:31:48Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.3.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.3.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.3.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.3.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.3.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-13T19:03:31Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.4.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.4.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.4.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.4.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.4.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-06-13T20:30:37Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.5.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.5.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.5.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.5.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.5.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-08T15:44:38Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.6.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.6.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.6.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.6.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.6.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-11T16:45:00Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.7.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.7.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.7.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.7.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.7.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-15T04:10:45Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.8.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.8.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.8.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.8.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.8.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-10T15:33:21Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.9.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.9.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.9.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.9.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.1.9.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-06T02:35:15Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.2.0.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.2.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.2.0.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.2.0.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.2.0.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-18T04:49:02Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-30T17:15:06Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-31T06:13:09Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-13T22:37:52Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-08T04:11:12Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-25T01:29:31Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.4.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-30T01:35:39Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-24T11:09:51Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.4.2a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-05T06:30:07Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-05T21:02:05Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.4.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-10T16:51:43Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.4.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-25T05:56:59Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.4.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-05T22:21:22Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "2.4.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-23T17:08:38Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-05T23:52:45Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-28T00:43:02Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.0a2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-03T02:44:11Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-30T22:19:54Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-08T13:51:31Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-09T02:04:43Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-02T05:31:08Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-24T18:15:59Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-27T12:10:04Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-27T18:25:26Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-30T08:30:14Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-07T17:35:31Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-12T16:35:56Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-21T05:41:33Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-10T03:19:08Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-10T23:26:03Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.0.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-18T22:24:34Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-08T03:38:29Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.1.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-08T19:02:15Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.1.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-20T02:43:30Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.1.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-30T15:06:59Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-06T07:25:50Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-25T05:38:36Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-25T15:00:45Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-13T10:01:13Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-12T05:42:04Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.2.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-24T23:16:53Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.2.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-29T05:26:02Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.2.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-05T10:52:04Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.2.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-31T20:59:42Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-24T04:09:33Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-25T05:01:24Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-13T05:47:17Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-21T04:11:04Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-22T14:49:02Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-29T06:53:03Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.3.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-26T02:53:55Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.3.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-23T03:14:02Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-21T03:57:55Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-20T20:59:04Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-04T01:23:42Z",
+    "versionKey": {
+     "name": "pyparsing",
+     "system": "PYPI",
+     "version": "3.3.4rc1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:29+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pyparsing"
+ },
+ "status": 200
+}

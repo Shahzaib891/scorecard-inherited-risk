@@ -1,0 +1,24 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14"
+   ],
+   "name": "protobuf",
+   "version": "7.37.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/protobuf/7.37.0/json"
+ },
+ "status": 200
+}

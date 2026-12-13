@@ -1,0 +1,67 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-2-Clause"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pygments/pygments"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://pygments.org"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://pygments.org/docs"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/pygments/pygments/issues"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-08-17T08:02:44Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pygments/pygments"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pygments/pygments"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "pygments",
+   "system": "PYPI",
+   "version": "2.21.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pygments/versions/2.21.0"
+ },
+ "status": 200
+}

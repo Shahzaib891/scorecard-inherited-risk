@@ -1,0 +1,25 @@
+{
+ "data": {
+  "edges": [],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "annotated-doc",
+     "system": "PYPI",
+     "version": "0.0.7"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:26+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/annotated-doc/versions/0.0.7:dependencies"
+ },
+ "status": 200
+}

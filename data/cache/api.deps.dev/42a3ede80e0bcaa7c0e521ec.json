@@ -1,0 +1,52 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://typer.tiangolo.com/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/tiangolo/typer"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2022-03-30T19:18:48Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/tiangolo/typer"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "typer",
+   "system": "PYPI",
+   "version": "0.4.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:45+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/typer/versions/0.4.1"
+ },
+ "status": 200
+}

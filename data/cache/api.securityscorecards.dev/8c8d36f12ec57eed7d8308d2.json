@@ -1,0 +1,214 @@
+{
+ "data": {
+  "checks": [
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project is \"actively maintained\".",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+    },
+    "name": "Maintained",
+    "reason": "3 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 3",
+    "score": 3
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+    },
+    "name": "Dangerous-Workflow",
+    "reason": "no dangerous workflow patterns detected",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+    },
+    "name": "Code-Review",
+    "reason": "all changesets reviewed",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: security policy file detected: .github/SECURITY.md:1",
+     "Info: Found linked content: .github/SECURITY.md:1",
+     "Info: Found disclosure, vulnerability, and/or timelines in security policy: .github/SECURITY.md:1",
+     "Info: Found text in security policy: .github/SECURITY.md:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project has published a security policy.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+    },
+    "name": "Security-Policy",
+    "reason": "security policy file detected",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+    },
+    "name": "Binary-Artifacts",
+    "reason": "no binaries found in the repo",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: jobLevel 'actions' permission set to 'read': .github/workflows/codeql-analysis.yml:23",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/codeql-analysis.yml:24",
+     "Info: found token with 'none' permissions: .github/workflows/close-issues.yml:1",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/codeql-analysis.yml:18",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/lint.yml:6",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/publish.yml:15",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/run-tests.yml:6",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/typecheck.yml:6",
+     "Info: found token with 'none' permissions: .github/workflows/zizmor.yml:1",
+     "Info: no jobLevel write permissions found"
+    ],
+    "documentation": {
+     "short": "Determines if the project's workflows follow the principle of least privilege.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+    },
+    "name": "Token-Permissions",
+    "reason": "GitHub workflow tokens follow principle of least privilege",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: pipCommand not pinned by hash: .github/workflows/lint.yml:23",
+     "Warn: pipCommand not pinned by hash: .github/workflows/publish.yml:37",
+     "Warn: pipCommand not pinned by hash: .github/workflows/run-tests.yml:80",
+     "Warn: pipCommand not pinned by hash: .github/workflows/typecheck.yml:28",
+     "Warn: pipCommand not pinned by hash: .github/workflows/typecheck.yml:29",
+     "Info:  20 out of  20 GitHub-owned GitHubAction dependencies pinned",
+     "Info:   4 out of   4 third-party GitHubAction dependencies pinned",
+     "Info:   0 out of   5 pipCommand dependencies pinned"
+    ],
+    "documentation": {
+     "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+    },
+    "name": "Pinned-Dependencies",
+    "reason": "dependency not pinned by hash detected -- score normalized to 5",
+    "score": 5
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+    },
+    "name": "CII-Best-Practices",
+    "reason": "no effort to earn an OpenSSF best practices badge detected",
+    "score": 0
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+    },
+    "name": "Branch-Protection",
+    "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+    "score": -1
+   },
+   {
+    "details": [
+     "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/publish.yml:52"
+    ],
+    "documentation": {
+     "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+    },
+    "name": "Packaging",
+    "reason": "packaging workflow detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: project has a license file: LICENSE:0",
+     "Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0"
+    ],
+    "documentation": {
+     "short": "Determines if the project has defined a license.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+    },
+    "name": "License",
+    "reason": "license file detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: OSSFuzz integration found"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses fuzzing.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+    },
+    "name": "Fuzzing",
+    "reason": "project is fuzzed",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: release artifact v2.34.2 not signed: https://api.github.com/repos/psf/requests/releases/322757947",
+     "Warn: release artifact v2.34.1 not signed: https://api.github.com/repos/psf/requests/releases/322083378",
+     "Warn: release artifact v2.34.0 not signed: https://api.github.com/repos/psf/requests/releases/320744938",
+     "Warn: release artifact v2.33.1 not signed: https://api.github.com/repos/psf/requests/releases/303273336",
+     "Warn: release artifact v2.33.0 not signed: https://api.github.com/repos/psf/requests/releases/301316725",
+     "Warn: release artifact v2.34.2 is not immutable: https://api.github.com/repos/psf/requests/releases/322757947",
+     "Warn: release artifact v2.34.1 is not immutable: https://api.github.com/repos/psf/requests/releases/322083378",
+     "Warn: release artifact v2.34.0 is not immutable: https://api.github.com/repos/psf/requests/releases/320744938",
+     "Warn: release artifact v2.33.1 is not immutable: https://api.github.com/repos/psf/requests/releases/303273336",
+     "Warn: release artifact v2.33.0 is not immutable: https://api.github.com/repos/psf/requests/releases/301316725",
+     "Warn: release artifact v2.34.2 does not have provenance: https://api.github.com/repos/psf/requests/releases/322757947",
+     "Warn: release artifact v2.34.1 does not have provenance: https://api.github.com/repos/psf/requests/releases/322083378",
+     "Warn: release artifact v2.34.0 does not have provenance: https://api.github.com/repos/psf/requests/releases/320744938",
+     "Warn: release artifact v2.33.1 does not have provenance: https://api.github.com/repos/psf/requests/releases/303273336",
+     "Warn: release artifact v2.33.0 does not have provenance: https://api.github.com/repos/psf/requests/releases/301316725"
+    ],
+    "documentation": {
+     "short": "Determines if the project cryptographically signs release artifacts.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+    },
+    "name": "Signed-Releases",
+    "reason": "Project has not signed or included provenance with any releases.",
+    "score": 0
+   },
+   {
+    "details": [
+     "Info: SAST configuration detected: CodeQL",
+     "Info: all commits (30) are checked with a SAST tool"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses static code analysis.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+    },
+    "name": "SAST",
+    "reason": "SAST tool is run on all commits",
+    "score": 10
+   }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+   "commit": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+   "name": "github.com/psf/requests"
+  },
+  "score": 7.7,
+  "scorecard": {
+   "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+   "version": "v5.7.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:30+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.securityscorecards.dev/projects/github.com/psf/requests"
+ },
+ "status": 200
+}

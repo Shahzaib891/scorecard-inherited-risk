@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "316fbfaf2752d89326e1e75b45cd070f5b5ace9a",
+    "sourceRepository": "https://github.com/pytest-dev/iniconfig",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/iniconfig/2.3.1/iniconfig-2.3.1-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/pytest-dev/iniconfig"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pytest-dev/iniconfig"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/iniconfig/2.3.1/iniconfig-2.3.1-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-10-06T22:48:36Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pytest-dev/iniconfig"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pytest-dev/iniconfig"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "iniconfig",
+   "system": "PYPI",
+   "version": "2.3.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:15+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/iniconfig/versions/2.3.1"
+ },
+ "status": 200
+}

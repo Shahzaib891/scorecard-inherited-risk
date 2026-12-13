@@ -1,0 +1,26 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Framework :: IPython",
+    "Framework :: Jupyter",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: BSD License",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Typing :: Typed"
+   ],
+   "name": "traitlets",
+   "version": "5.16.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:58+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/traitlets/5.16.1/json"
+ },
+ "status": 200
+}

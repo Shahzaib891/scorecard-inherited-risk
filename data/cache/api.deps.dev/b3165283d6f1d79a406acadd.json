@@ -1,0 +1,344 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "tabulate",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-04T18:55:31Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-03-08T18:06:40Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-03-11T17:11:46Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-03-29T22:12:00Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-05-23T15:24:16Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.4.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-08-08T15:19:46Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-08-08T16:59:52Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-08-09T19:46:05Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-11-19T14:43:49Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-12-11T23:45:46Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-02-03T13:14:42Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-09-15T15:01:02Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-16T20:36:49Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.7.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-31T22:56:47Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.7.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.7.6b0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.7.6rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-07T16:03:54Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.7.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-01T11:57:12Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-02T17:07:53Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-21T16:26:37Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.10-py3.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-26T12:18:19Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-24T23:25:37Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-24T23:27:38Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-25T15:39:28Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-17T18:17:51Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-22T17:02:41Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-18T00:35:53Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-22T07:34:12Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.8.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-06T17:21:44Z",
+    "versionKey": {
+     "name": "tabulate",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:40+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/tabulate"
+ },
+ "status": 200
+}

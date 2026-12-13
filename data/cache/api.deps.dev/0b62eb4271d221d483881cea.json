@@ -1,0 +1,52 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "Apache-2.0"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://stuvel.eu/rsa"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/sybrenstuvel/python-rsa"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "archived"
+  },
+  "publishedAt": "2025-04-16T09:51:17Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/sybrenstuvel/python-rsa"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "rsa",
+   "system": "PYPI",
+   "version": "4.9.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:19+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/rsa/versions/4.9.1"
+ },
+ "status": 200
+}

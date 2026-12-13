@@ -1,0 +1,251 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": "<9.0.0,>=8.4.2",
+    "toNode": 2
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=3.10.0",
+    "toNode": 3
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=2023.5.0",
+    "toNode": 4
+   },
+   {
+    "fromNode": 0,
+    "requirement": "<2.0.0,>=1.8.0",
+    "toNode": 6
+   },
+   {
+    "fromNode": 0,
+    "requirement": "<3,>=2.0.0",
+    "toNode": 8
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=20.9",
+    "toNode": 10
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=5.1",
+    "toNode": 11
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=4.42.1",
+    "toNode": 12
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=4.1.0",
+    "toNode": 14
+   },
+   {
+    "fromNode": 1,
+    "requirement": ">=2.8",
+    "toNode": 9
+   },
+   {
+    "fromNode": 1,
+    "requirement": ">=4.16.0",
+    "toNode": 14
+   },
+   {
+    "fromNode": 7,
+    "requirement": ">=0.16",
+    "toNode": 5
+   },
+   {
+    "fromNode": 7,
+    "requirement": ">=0.10",
+    "toNode": 13
+   },
+   {
+    "fromNode": 8,
+    "requirement": ">=4.10",
+    "toNode": 1
+   },
+   {
+    "fromNode": 8,
+    "requirement": "==2.18.1",
+    "toNode": 7
+   },
+   {
+    "fromNode": 8,
+    "requirement": ">=3.18",
+    "toNode": 9
+   },
+   {
+    "fromNode": 8,
+    "requirement": ">=0.10",
+    "toNode": 13
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "huggingface-hub",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "anyio",
+     "system": "PYPI",
+     "version": "4.16.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "click",
+     "system": "PYPI",
+     "version": "8.5.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "filelock",
+     "system": "PYPI",
+     "version": "4.5.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "fsspec",
+     "system": "PYPI",
+     "version": "2026.9.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "h11",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.8.2"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "httpcore2",
+     "system": "PYPI",
+     "version": "2.18.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "httpx2",
+     "system": "PYPI",
+     "version": "2.18.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "idna",
+     "system": "PYPI",
+     "version": "3.22.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "packaging",
+     "system": "PYPI",
+     "version": "26.4.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "pyyaml",
+     "system": "PYPI",
+     "version": "6.0.4"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "tqdm",
+     "system": "PYPI",
+     "version": "4.70.1"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "truststore",
+     "system": "PYPI",
+     "version": "0.10.5"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "typing-extensions",
+     "system": "PYPI",
+     "version": "4.16.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:35+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/huggingface-hub/versions/2.7.0:dependencies"
+ },
+ "status": 200
+}

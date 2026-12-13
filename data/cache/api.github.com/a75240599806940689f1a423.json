@@ -1,0 +1,12 @@
+{
+ "data": {
+  "full_name": "fastapi/typer"
+ },
+ "fetched_at": "2026-12-13T10:40:46+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.github.com/repos/tiangolo/typer"
+ },
+ "status": 200
+}

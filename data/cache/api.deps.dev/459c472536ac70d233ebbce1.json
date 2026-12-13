@@ -1,0 +1,67 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/fastapi/typer"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://typer.tiangolo.com"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/fastapi/typer/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/fastapi/typer"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-04-26T08:46:15Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/typer"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/typer"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "typer",
+   "system": "PYPI",
+   "version": "0.25.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:46+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/typer/versions/0.25.0"
+ },
+ "status": 200
+}

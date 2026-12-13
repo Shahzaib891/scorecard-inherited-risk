@@ -1,0 +1,10 @@
+{
+ "data": null,
+ "fetched_at": "2026-12-13T10:40:42+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.github.com/repos/tiangolo/annotated-doc"
+ },
+ "status": 404
+}

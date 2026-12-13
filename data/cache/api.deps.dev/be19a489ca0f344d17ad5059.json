@@ -1,0 +1,310 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "requests-oauthlib",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-11-23T11:00:33Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-01-29T04:32:30Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-05-04T06:41:24Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-05-21T21:46:54Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-08-10T14:44:09Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-09-29T11:45:30Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-06-06T13:25:50Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-10-16T17:24:42Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-05-04T09:54:25Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-12-14T12:25:24Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-19T16:04:59Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-07-12T16:45:12Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-22T12:00:16Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-14T15:17:16Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-04T09:13:28Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.0.0-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-09T15:14:57Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.1.0-py3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-14T18:51:12Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.2.0-py3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-06T14:41:48Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.3.0-py3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-29T18:52:22Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "Incorrect package metadata",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2024-03-10T21:47:00Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "Incorrect package metadata",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2024-02-27T22:22:25Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.4.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "Incorrect package metadata",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2024-03-25T19:31:17Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "1.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-22T20:32:28Z",
+    "versionKey": {
+     "name": "requests-oauthlib",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:37+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/requests-oauthlib"
+ },
+ "status": 200
+}

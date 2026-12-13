@@ -1,0 +1,20 @@
+{
+ "data": {
+  "description": "Langsmith Python SDK",
+  "forksCount": 42,
+  "homepage": "",
+  "license": "MIT",
+  "openIssuesCount": 67,
+  "projectKey": {
+   "id": "github.com/langchain-ai/langsmith-python"
+  },
+  "starsCount": 35
+ },
+ "fetched_at": "2026-12-13T10:35:41+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Flangchain-ai%2Flangsmith-python"
+ },
+ "status": 200
+}

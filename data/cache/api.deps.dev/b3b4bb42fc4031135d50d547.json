@@ -1,0 +1,67 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/fastapi/annotated-doc"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://github.com/fastapi/annotated-doc"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/fastapi/annotated-doc/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/fastapi/annotated-doc"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-18T11:06:54Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/annotated-doc"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/annotated-doc"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "annotated-doc",
+   "system": "PYPI",
+   "version": "0.0.7"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:13+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/annotated-doc/versions/0.0.7"
+ },
+ "status": 200
+}

@@ -1,0 +1,1007 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "websocket-client",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-03-22T05:22:30Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-05-23T06:03:52Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-09-13T00:34:22Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-04-20T22:18:57Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-15T00:08:53Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-19T22:58:12Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-27T23:43:29Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-07-16T01:12:25Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-07-17T05:58:10Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.16.0a0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-08-22T05:49:55Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-09-03T22:24:57Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-10-09T23:01:51Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-10-10T02:36:16Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-10-16T23:14:32Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-12-02T23:18:33Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-12-11T00:55:09Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-22T23:51:37Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-23T04:36:50Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-10T06:37:22Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-31T22:48:21Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-01T01:12:50Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-01T03:20:01Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-01-04T04:59:48Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-28T00:13:49Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-05-22T02:02:24Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-03T00:45:30Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-27T07:20:28Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-28T00:17:47Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-04T08:05:22Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-12T00:02:55Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-14T00:27:43Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-02T00:58:08Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.39.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-01-06T11:46:48Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-02-28T09:51:27Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-09T02:11:12Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.40.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-18T07:38:56Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.42.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-18T09:06:32Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.42.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-21T11:47:59Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.43.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-23T11:59:58Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.44.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-24T06:43:18Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.45.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-30T11:28:38Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.46.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-02-21T23:55:06Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.47.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-27T05:09:26Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.48.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-14T06:54:25Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.49.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-01-18T01:47:06Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-01-19T00:35:54Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.5.0a0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-02-10T00:30:25Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-18T05:52:27Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.50.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-19T11:03:04Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.51.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-03T10:14:43Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.52.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-09T13:21:24Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.53.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-01T04:35:20Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.54.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-23T05:23:24Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.55.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-21T01:25:38Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.56.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-25T12:46:58Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.57.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-03T02:32:28Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.58.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-05T01:43:04Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.59.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-03-02T07:07:35Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-04-03T04:16:28Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-09-14T01:48:50Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-02-18T02:56:34Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-18T02:06:30Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-22T01:19:24Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-10T02:24:48Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-06T01:31:09Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-11T01:44:27Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-13T04:00:53Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-07T03:01:32Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-07T16:32:49Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-25T17:35:10Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-25T20:57:46Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-29T10:26:37Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-20T08:41:19Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-24T18:57:38Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-04T20:01:48Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-04T04:03:54Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-26T09:29:50Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-04T17:59:50Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-21T19:30:38Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-09T09:39:32Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-17T08:18:48Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-23T11:11:56Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-22T15:21:34Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-11T04:02:39Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.6.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-08T09:42:58Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.6.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-03T15:58:45Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-23T22:16:14Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-07T21:16:34Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-29T13:45:39Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-31T14:08:39Z",
+    "versionKey": {
+     "name": "websocket-client",
+     "system": "PYPI",
+     "version": "1.9.2"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:50+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/websocket-client"
+ },
+ "status": 200
+}

@@ -1,0 +1,105 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "httpx-sse",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-05T00:07:59Z",
+    "versionKey": {
+     "name": "httpx-sse",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-27T12:10:22Z",
+    "versionKey": {
+     "name": "httpx-sse",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-27T20:24:29Z",
+    "versionKey": {
+     "name": "httpx-sse",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-01T20:25:34Z",
+    "versionKey": {
+     "name": "httpx-sse",
+     "system": "PYPI",
+     "version": "0.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-22T08:01:19Z",
+    "versionKey": {
+     "name": "httpx-sse",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-24T13:21:04Z",
+    "versionKey": {
+     "name": "httpx-sse",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-07T08:10:04Z",
+    "versionKey": {
+     "name": "httpx-sse",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-10T21:48:21Z",
+    "versionKey": {
+     "name": "httpx-sse",
+     "system": "PYPI",
+     "version": "0.4.3"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:44+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/httpx-sse"
+ },
+ "status": 200
+}

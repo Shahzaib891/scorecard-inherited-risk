@@ -1,0 +1,240 @@
+{
+ "data": {
+  "description": "The Database Toolkit for Python",
+  "forksCount": 1946,
+  "homepage": "https://www.sqlalchemy.org",
+  "license": "MIT",
+  "openIssuesCount": 215,
+  "ossFuzz": {
+   "configUrl": "https://github.com/google/oss-fuzz/tree/master/projects/sqlalchemy",
+   "date": "2026-12-08T00:00:00Z",
+   "lineCount": 17808,
+   "lineCoverCount": 8080
+  },
+  "projectKey": {
+   "id": "github.com/sqlalchemy/sqlalchemy"
+  },
+  "scorecard": {
+   "checks": [
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#code-review"
+     },
+     "name": "Code-Review",
+     "reason": "Found 1/30 approved changesets -- score normalized to 0",
+     "score": 0
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project is \"actively maintained\".",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#maintained"
+     },
+     "name": "Maintained",
+     "reason": "30 commit(s) and 13 issue activity found in the last 90 days -- score normalized to 10",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: no GitHub/GitLab publishing workflow detected."
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#packaging"
+     },
+     "name": "Packaging",
+     "reason": "packaging workflow not detected",
+     "score": -1
+    },
+    {
+     "details": [
+      "Info: security policy file detected: .github/SECURITY.md:1",
+      "Info: Found linked content: .github/SECURITY.md:1",
+      "Info: Found disclosure, vulnerability, and/or timelines in security policy: .github/SECURITY.md:1",
+      "Info: Found text in security policy: .github/SECURITY.md:1"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has published a security policy.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#security-policy"
+     },
+     "name": "Security-Policy",
+     "reason": "security policy file detected",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#dangerous-workflow"
+     },
+     "name": "Dangerous-Workflow",
+     "reason": "no dangerous workflow patterns detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: topLevel 'contents' permission set to 'write': .github/workflows/create-wheels.yaml:13",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/run-on-pr.yaml:16",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/run-test.yaml:19",
+      "Info: no jobLevel write permissions found"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project's workflows follow the principle of least privilege.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#token-permissions"
+     },
+     "name": "Token-Permissions",
+     "reason": "detected GitHub workflow tokens with excessive permissions",
+     "score": 0
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#cii-best-practices"
+     },
+     "name": "CII-Best-Practices",
+     "reason": "no effort to earn an OpenSSF best practices badge detected",
+     "score": 0
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#binary-artifacts"
+     },
+     "name": "Binary-Artifacts",
+     "reason": "no binaries found in the repo",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/create-wheels.yaml:74: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/create-wheels.yaml/main?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/create-wheels.yaml:79: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/create-wheels.yaml/main?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/create-wheels.yaml:97: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/create-wheels.yaml/main?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/create-wheels.yaml:106: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/create-wheels.yaml/main?enable=pin",
+      "Warn: third-party GitHubAction not pinned by hash: .github/workflows/create-wheels.yaml:126: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/create-wheels.yaml/main?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/run-on-pr.yaml:42: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/run-on-pr.yaml/main?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/run-on-pr.yaml:45: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/run-on-pr.yaml/main?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/run-on-pr.yaml:79: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/run-on-pr.yaml/main?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/run-on-pr.yaml:82: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/run-on-pr.yaml/main?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/run-test.yaml:102: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/run-test.yaml/main?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/run-test.yaml:105: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/run-test.yaml/main?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/run-test.yaml:142: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/run-test.yaml/main?enable=pin",
+      "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/run-test.yaml:145: update your workflow using https://app.stepsecurity.io/secureworkflow/sqlalchemy/sqlalchemy/run-test.yaml/main?enable=pin",
+      "Warn: pipCommand not pinned by hash: .github/workflows/create-wheels.yaml:113",
+      "Warn: pipCommand not pinned by hash: .github/workflows/create-wheels.yaml:115",
+      "Warn: pipCommand not pinned by hash: .github/workflows/create-wheels.yaml:138",
+      "Warn: pipCommand not pinned by hash: .github/workflows/create-wheels.yaml:144",
+      "Warn: pipCommand not pinned by hash: .github/workflows/run-on-pr.yaml:54",
+      "Warn: pipCommand not pinned by hash: .github/workflows/run-on-pr.yaml:55",
+      "Warn: pipCommand not pinned by hash: .github/workflows/run-on-pr.yaml:89",
+      "Warn: pipCommand not pinned by hash: .github/workflows/run-on-pr.yaml:90",
+      "Warn: pipCommand not pinned by hash: .github/workflows/run-test.yaml:152",
+      "Warn: pipCommand not pinned by hash: .github/workflows/run-test.yaml:153",
+      "Warn: pipCommand not pinned by hash: .github/workflows/run-test.yaml:114",
+      "Warn: pipCommand not pinned by hash: .github/workflows/run-test.yaml:115",
+      "Info:   0 out of  10 GitHub-owned GitHubAction dependencies pinned",
+      "Info:   0 out of   3 third-party GitHubAction dependencies pinned",
+      "Info:   0 out of  12 pipCommand dependencies pinned"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has declared and pinned the dependencies of its build process.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#pinned-dependencies"
+     },
+     "name": "Pinned-Dependencies",
+     "reason": "dependency not pinned by hash detected -- score normalized to 0",
+     "score": 0
+    },
+    {
+     "details": [
+      "Info: project has a license file: LICENSE:0",
+      "Info: FSF or OSI recognized license: MIT License: LICENSE:0"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has defined a license.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#license"
+     },
+     "name": "License",
+     "reason": "license file detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Info: OSSFuzz integration found"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses fuzzing.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#fuzzing"
+     },
+     "name": "Fuzzing",
+     "reason": "project is fuzzed",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#branch-protection"
+     },
+     "name": "Branch-Protection",
+     "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+     "score": -1
+    },
+    {
+     "details": [
+      "Warn: 0 commits out of 1 are checked with a SAST tool"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses static code analysis.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#sast"
+     },
+     "name": "SAST",
+     "reason": "SAST tool is not run on all commits -- score normalized to 0",
+     "score": 0
+    },
+    {
+     "details": [
+      "Warn: release artifact rel_2_0_52 not signed: https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/368794439",
+      "Warn: release artifact rel_2_1_0b3 not signed: https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/345764842",
+      "Warn: release artifact rel_2_0_51 not signed: https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/339651241",
+      "Warn: release artifact rel_2_0_50 not signed: https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/328563290",
+      "Warn: release artifact rel_2_1_0b2 not signed: https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/310049229",
+      "Warn: release artifact rel_2_0_52 does not have provenance: https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/368794439",
+      "Warn: release artifact rel_2_1_0b3 does not have provenance: https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/345764842",
+      "Warn: release artifact rel_2_0_51 does not have provenance: https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/339651241",
+      "Warn: release artifact rel_2_0_50 does not have provenance: https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/328563290",
+      "Warn: release artifact rel_2_1_0b2 does not have provenance: https://api.github.com/repos/sqlalchemy/sqlalchemy/releases/310049229"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project cryptographically signs release artifacts.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#signed-releases"
+     },
+     "name": "Signed-Releases",
+     "reason": "Project has not signed or included provenance with any releases.",
+     "score": 0
+    }
+   ],
+   "date": "2026-08-24T00:00:00Z",
+   "metadata": [],
+   "overallScore": 5.2,
+   "repository": {
+    "commit": "38f2d0c3882e932d9eb46701c2c9f704c7f057e2",
+    "name": "github.com/sqlalchemy/sqlalchemy"
+   },
+   "scorecard": {
+    "commit": "d1fab88f54636ff366076edfc5c239f97b3c8e66",
+    "version": "v5.5.1-0.20260815060127-d1fab88f5463"
+   }
+  },
+  "starsCount": 12341
+ },
+ "fetched_at": "2026-12-13T10:35:44+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fsqlalchemy%2Fsqlalchemy"
+ },
+ "status": 200
+}

@@ -1,0 +1,1575 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "pymupdf",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-27T19:00:32Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.11.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-03-30T09:27:17Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.12.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-11T16:13:09Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.13.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.14.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.14.19.post2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-11T08:09:01Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.14.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-16T08:35:33Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.14.21"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-26T06:33:58Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-04T05:01:13Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-21T16:28:30Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-23T12:53:45Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-12T13:16:11Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-15T22:50:48Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-25T18:55:21Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-27T10:47:23Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-29T16:03:31Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-09T10:30:13Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-23T10:06:22Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-12T23:59:56Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-01T14:34:22Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-10T14:58:16Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-14T11:39:57Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-05T20:37:17Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-08T17:25:35Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-18T23:34:48Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-05T23:53:57Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.16.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-19T12:48:20Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-18T17:28:06Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-24T16:11:50Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.17.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-07T14:04:30Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.17.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-23T23:04:06Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.17.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-06T13:59:47Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.17.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-26T20:55:12Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.17.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-14T12:07:42Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.17.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-08T07:55:12Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-18T17:01:12Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-22T11:59:25Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.10"
+    }
+   },
+   {
+    "deprecatedReason": "superseded by v1.18.12 which only differs in metadata",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-04-10T12:22:34Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-10T16:07:10Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-05T12:33:53Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-02T12:51:46Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-10T21:25:15Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-08T06:23:23Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-28T07:41:22Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-16T16:37:26Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-16T21:19:58Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-27T12:15:31Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-09T12:37:42Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-20T16:57:32Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-17T10:49:13Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-07T13:12:41Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-02T22:59:30Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-04T22:16:20Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-26T23:44:20Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.18.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-17T11:13:26Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-24T11:01:52Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-20T07:48:19Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-12T11:53:45Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.19.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-01T18:25:19Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.19.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-03T22:33:58Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.19.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-05T09:43:58Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.19.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-17T09:28:07Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-27T16:12:45Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-13T08:24:55Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.20.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-08T14:47:04Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-13T13:55:51Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-14T17:40:17Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-18T16:41:27Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-26T11:12:30Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.22.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-11T06:11:59Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.22.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-21T21:46:59Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.22.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-23T15:22:04Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-10T11:26:41Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-21T09:26:06Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-24T16:17:39Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-12T11:06:02Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-12T14:29:43Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-12T20:51:19Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-15T11:54:50Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-15T18:09:23Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-16T17:28:31Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-18T17:18:28Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-22T21:52:32Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-23T19:35:51Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-25T18:20:43Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-28T15:22:27Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-29T16:34:38Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-01T19:48:56Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.21"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-13T08:00:24Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.22"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-18T21:54:18Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.23"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-19T22:10:25Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.24"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-20T21:05:02Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.25"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-29T18:18:31Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.26"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-27T21:32:57Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.2rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-01T14:49:10Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-27T08:15:44Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-13T09:15:08Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-06T19:04:54Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-30T11:33:39Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-19T12:31:40Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-11T11:45:15Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-02T15:45:43Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.9rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-08T17:21:32Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.23.9rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-21T21:27:37Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-02T17:02:06Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-02T16:27:50Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-03T20:58:58Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-21T14:32:51Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-29T15:42:35Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-19T11:19:12Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-17T20:16:00Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-09T17:20:49Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-16T09:17:45Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-30T19:45:31Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-25T12:01:25Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-26T13:43:49Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-22T22:20:15Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-24T21:25:14Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.24.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-05T20:28:43Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-11T22:47:04Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-17T16:01:55Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.25.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-06T13:04:39Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.25.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-14T18:59:40Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.25.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-31T23:19:03Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.25.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-22T16:08:46Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-11T22:14:53Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-02T21:28:26Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.26.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-25T14:17:56Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.26.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-10T13:59:48Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.26.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-05T14:33:54Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.26.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-11T21:47:51Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.26.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-11T15:04:06Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.27.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-10T12:38:00Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.27.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-20T09:44:51Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.27.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-24T14:10:07Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.27.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-29T09:04:19Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-06T21:38:17Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "1.28.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-19T09:46:30Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-02T17:15:45Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-25T23:19:51Z",
+    "versionKey": {
+     "name": "pymupdf",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:47+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pymupdf"
+ },
+ "status": 200
+}

@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "9cf5a12b1f955468a17f0ba3c59092b23e4258ac",
+    "sourceRepository": "https://github.com/tqdm/tqdm",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/tqdm/4.70.1/tqdm-4.70.1-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT AND MPL-2.0"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://tqdm.github.io"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/tqdm/tqdm"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/tqdm/4.70.1/tqdm-4.70.1-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-09-11T07:25:14Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/tqdm/tqdm"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/tqdm/tqdm"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "tqdm",
+   "system": "PYPI",
+   "version": "4.70.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:20+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/tqdm/versions/4.70.1"
+ },
+ "status": 200
+}

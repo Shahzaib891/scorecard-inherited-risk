@@ -1,0 +1,325 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "httptools",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-29T20:30:47Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-15T21:36:53Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-03-29T16:09:27Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-25T19:49:39Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-25T19:56:07Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-30T19:27:16Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-30T21:28:04Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-25T16:12:09Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-27T21:12:46Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-07T00:49:23Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-07T01:51:20Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-07T02:12:41Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-08T17:32:13Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.0.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-05T22:30:57Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-08T00:33:32Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-26T15:54:28Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-23T20:33:17Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-10T18:49:26Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-22T18:55:57Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-13T05:11:36Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-06T21:39:45Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-16T17:42:08Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-14T17:21:04Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-16T19:28:25Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.6.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-16T19:44:42Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.6.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-10T03:54:56Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-25T22:17:26Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-09T19:55:17Z",
+    "versionKey": {
+     "name": "httptools",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:37+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/httptools"
+ },
+ "status": 200
+}

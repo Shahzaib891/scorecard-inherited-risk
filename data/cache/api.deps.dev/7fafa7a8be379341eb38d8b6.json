@@ -1,0 +1,63 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "non-standard"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://github.com/aminalaee/uuid-utils"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/aminalaee/uuid-utils/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/aminalaee/uuid-utils"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2023-11-03T12:10:31Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/aminalaee/uuid-utils"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/aminalaee/uuid-utils"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "uuid-utils",
+   "system": "PYPI",
+   "version": "0.6.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:32+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/uuid-utils/versions/0.6.0"
+ },
+ "status": 200
+}

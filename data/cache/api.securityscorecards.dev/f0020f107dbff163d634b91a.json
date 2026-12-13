@@ -1,0 +1,283 @@
+{
+ "data": {
+  "checks": [
+   {
+    "details": [
+     "Info: security policy file detected: .github/SECURITY.md:1",
+     "Info: Found linked content: .github/SECURITY.md:1",
+     "Info: Found disclosure, vulnerability, and/or timelines in security policy: .github/SECURITY.md:1",
+     "Info: Found text in security policy: .github/SECURITY.md:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project has published a security policy.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+    },
+    "name": "Security-Policy",
+    "reason": "security policy file detected",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+    },
+    "name": "Binary-Artifacts",
+    "reason": "no binaries found in the repo",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+    },
+    "name": "Code-Review",
+    "reason": "Found 10/30 approved changesets -- score normalized to 3",
+    "score": 3
+   },
+   {
+    "details": [
+     "Info: detected update tool: Dependabot: .github/dependabot.yaml:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses a dependency update tool.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dependency-update-tool"
+    },
+    "name": "Dependency-Update-Tool",
+    "reason": "update tool detected",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project is \"actively maintained\".",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+    },
+    "name": "Maintained",
+    "reason": "30 commit(s) and 24 issue activity found in the last 90 days -- score normalized to 10",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+    },
+    "name": "Dangerous-Workflow",
+    "reason": "no dangerous workflow patterns detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/check.yaml:169",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/check.yaml:378",
+     "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/check.yaml:379",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/check.yaml:386",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/codeql.yaml:18",
+     "Warn: jobLevel 'security-events' permission set to 'write': .github/workflows/codeql.yaml:19",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/prepare-release.yaml:23",
+     "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/prepare-release.yaml:24",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yaml:20",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yaml:46",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yaml:52",
+     "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/release.yaml:82",
+     "Info: jobLevel 'issues' permission set to 'read': .github/workflows/scorecard.yaml:22",
+     "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/scorecard.yaml:23",
+     "Warn: jobLevel 'security-events' permission set to 'write': .github/workflows/scorecard.yaml:24",
+     "Info: jobLevel 'statuses' permission set to 'read': .github/workflows/scorecard.yaml:25",
+     "Info: jobLevel 'actions' permission set to 'read': .github/workflows/scorecard.yaml:18",
+     "Info: jobLevel 'checks' permission set to 'read': .github/workflows/scorecard.yaml:19",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/scorecard.yaml:20",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/upgrade-release-tools.yaml:15",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/check.yaml:16",
+     "Info: found token with 'none' permissions: .github/workflows/codeql.yaml:1",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/news.yaml:6",
+     "Info: topLevel 'pull-requests' permission set to 'read': .github/workflows/news.yaml:7",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/perf.yaml:8",
+     "Info: found token with 'none' permissions: .github/workflows/prepare-release.yaml:1",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/release.yaml:11",
+     "Info: found token with 'none' permissions: .github/workflows/scorecard.yaml:1",
+     "Info: found token with 'none' permissions: .github/workflows/upgrade-release-tools.yaml:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project's workflows follow the principle of least privilege.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+    },
+    "name": "Token-Permissions",
+    "reason": "GitHub workflow tokens follow principle of least privilege",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+    },
+    "name": "CII-Best-Practices",
+    "reason": "badge detected: Passing",
+    "score": 5
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has open, known unfixed vulnerabilities.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#vulnerabilities"
+    },
+    "name": "Vulnerabilities",
+    "reason": "0 existing vulnerabilities detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release.yaml:57"
+    ],
+    "documentation": {
+     "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+    },
+    "name": "Packaging",
+    "reason": "packaging workflow detected",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project cryptographically signs release artifacts.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+    },
+    "name": "Signed-Releases",
+    "reason": "no releases found",
+    "score": -1
+   },
+   {
+    "details": [
+     "Info: all commits (24) are checked with a SAST tool"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses static code analysis.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+    },
+    "name": "SAST",
+    "reason": "SAST tool is run on all commits",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: OSSFuzz integration found"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses fuzzing.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+    },
+    "name": "Fuzzing",
+    "reason": "project is fuzzed",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: project has a license file: LICENSE:0",
+     "Info: FSF or OSI recognized license: MIT License: LICENSE:0"
+    ],
+    "documentation": {
+     "short": "Determines if the project has defined a license.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+    },
+    "name": "License",
+    "reason": "license file detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:99: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:187: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:368: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:41: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:82: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:128: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:135: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:161: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:325: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:245: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/check.yaml:298: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/check.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/news.yaml:14: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/news.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/perf.yaml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/perf.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yaml:68: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/release.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yaml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/release.yaml/main?enable=pin",
+     "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yaml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/tox-dev/filelock/release.yaml/main?enable=pin",
+     "Info:   0 out of  16 GitHub-owned GitHubAction dependencies pinned",
+     "Info:  24 out of  24 third-party GitHubAction dependencies pinned",
+     "Info:   2 out of   2 containerImage dependencies pinned",
+     "Info:   4 out of   4 pipCommand dependencies pinned"
+    ],
+    "documentation": {
+     "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+    },
+    "name": "Pinned-Dependencies",
+    "reason": "dependency not pinned by hash detected -- score normalized to 8",
+    "score": 8
+   },
+   {
+    "details": [
+     "Info: 'allow deletion' disabled on branch 'main'",
+     "Info: 'force pushes' disabled on branch 'main'",
+     "Warn: 'branch protection settings apply to administrators' is disabled on branch 'main'",
+     "Warn: 'stale review dismissal' is disabled on branch 'main'",
+     "Warn: branch 'main' does not require approvers",
+     "Warn: codeowners review is not required on branch 'main'",
+     "Warn: 'last push approval' is disabled on branch 'main'",
+     "Warn: 'up-to-date branches' is disabled on branch 'main'",
+     "Info: status check found to merge onto on branch 'main'",
+     "Info: PRs are required in order to make changes on branch 'main'"
+    ],
+    "documentation": {
+     "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+    },
+    "name": "Branch-Protection",
+    "reason": "branch protection is not maximal on development and all release branches",
+    "score": 3
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project runs tests before pull requests are merged.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#ci-tests"
+    },
+    "name": "CI-Tests",
+    "reason": "24 out of 24 merged PRs checked by a CI test -- score normalized to 10",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: found contributions from: blinky-robot, bloomberg lp, colcon, cubedb, digiscrypt technologies, intrinsic-ai, openrobotics, osrf, ros, ros-infrastructure, ros-staging, ros-visualization, ros2, sdsmt-robotics-odroids, smd-ros-devel, smd-ros-rpm-release, tox-dev, triplea-game"
+    ],
+    "documentation": {
+     "short": "Determines if the project has a set of contributors from multiple organizations (e.g., companies).",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#contributors"
+    },
+    "name": "Contributors",
+    "reason": "project has 18 contributing companies or organizations",
+    "score": 10
+   }
+  ],
+  "date": "2026-12-13T04:21:07Z",
+  "repo": {
+   "commit": "e0146e84f56c0002a273f22d4b7224da89e065ef",
+   "name": "github.com/tox-dev/filelock"
+  },
+  "score": 8.7,
+  "scorecard": {
+   "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+   "version": "v5.7.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:37+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.securityscorecards.dev/projects/github.com/tox-dev/filelock"
+ },
+ "status": 200
+}

@@ -1,0 +1,159 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "propcache",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-02T16:58:10Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.0.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-03T16:37:22Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-07T12:56:35Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-01T18:29:14Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-20T19:03:27Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-26T03:06:10Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-09T22:56:04Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-04T21:56:42Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-08T19:48:00Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-08T21:01:31Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-15T19:32:55Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-16T00:15:24Z",
+    "versionKey": {
+     "name": "propcache",
+     "system": "PYPI",
+     "version": "0.5.4"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:23+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/propcache"
+ },
+ "status": 200
+}

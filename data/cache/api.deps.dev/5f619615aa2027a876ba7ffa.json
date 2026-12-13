@@ -1,0 +1,589 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "jaraco-functools",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-01T07:07:00Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-02-22T20:13:34Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-03T02:12:18Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-03T02:33:26Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-12T15:46:25Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-06T20:36:50Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-15T00:25:15Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-15T02:05:22Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-15T02:15:32Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-09T20:52:05Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.15.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-21T14:06:40Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-13T15:42:26Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-10T23:31:56Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-18T16:51:15Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-01T13:58:04Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-04T14:32:11Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-26T14:11:46Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-07-01T15:55:29Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-07-01T16:06:15Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-12-18T16:37:09Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-08-13T20:14:41Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-12-12T12:33:31Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-12-12T13:02:17Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-12-12T13:10:34Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-03-10T17:32:14Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.8.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-03-23T15:24:37Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-01T14:21:40Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-20T04:48:36Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-25T21:42:57Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-28T17:30:06Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-10T23:38:36Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-21T18:46:55Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-27T01:43:28Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-31T16:40:50Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-20T01:52:05Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-14T05:18:17Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-27T00:21:29Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-20T00:17:37Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-29T08:12:25Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-26T01:20:54Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-06T00:02:50Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-25T15:07:22Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "3.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-04T18:25:55Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "4.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-18T18:12:50Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "4.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-01T19:12:18Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "4.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-27T19:47:07Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "4.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-21T19:06:29Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "4.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-21T19:22:02Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "4.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-18T20:05:08Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "4.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-21T09:29:42Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "4.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-15T21:34:08Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "4.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-14T01:28:01Z",
+    "versionKey": {
+     "name": "jaraco-functools",
+     "system": "PYPI",
+     "version": "4.6.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:53+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/jaraco-functools"
+ },
+ "status": 200
+}

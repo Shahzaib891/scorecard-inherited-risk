@@ -1,0 +1,86 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "3ff166d55c89838e4600715e9c304f4d0f42cacf",
+    "sourceRepository": "https://github.com/huggingface/xet-core",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/hf-xet/1.8.2/hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "Apache-2.0"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/huggingface/xet-core"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/huggingface/xet-core/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/huggingface/xet-core"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://huggingface.co/docs/hub/xet/index"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/hf-xet/1.8.2/hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-08T15:25:48Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/huggingface/xet-core"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/huggingface/xet-core"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/huggingface/xet-core"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "hf-xet",
+   "system": "PYPI",
+   "version": "1.8.2"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:15+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/hf-xet/versions/1.8.2"
+ },
+ "status": 200
+}

@@ -1,0 +1,23 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy",
+    "Topic :: File Formats"
+   ],
+   "name": "msgpack",
+   "version": "1.2.4"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:40+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/msgpack/1.2.4/json"
+ },
+ "status": 200
+}

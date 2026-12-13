@@ -1,0 +1,1447 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "pypdf",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-17T22:40:49Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-17T22:40:51Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-17T22:40:53Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-17T22:40:56Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-17T22:40:57Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-17T22:41:00Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-17T22:41:02Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-17T22:41:05Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-17T22:41:07Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-05-17T22:41:09Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-23T17:26:58Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-18T07:30:41Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-23T06:23:17Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-27T20:38:37Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-02T21:28:55Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-09T14:25:02Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-16T21:01:29Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.12.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-23T20:25:18Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-29T10:24:08Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-06T07:36:07Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-13T11:40:42Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-20T19:29:16Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.15.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-26T07:24:08Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.15.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-27T08:40:31Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.15.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-03T21:21:57Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.15.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-10T13:28:36Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-17T13:42:57Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-24T19:30:58Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.16.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-08T10:12:05Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.16.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-10T18:50:02Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.16.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-29T04:51:30Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-14T08:21:53Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-10T11:52:11Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.17.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-17T21:06:07Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.17.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-24T10:41:06Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.17.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-31T10:27:00Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-08T17:44:56Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-22T16:14:09Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-05T20:45:38Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-12T21:04:04Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-26T18:07:29Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-05T15:05:58Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-12T09:45:33Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-18T15:56:12Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-26T14:11:20Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-09T20:24:58Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-16T19:18:31Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-23T13:16:28Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-21T14:57:01Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-04T18:57:13Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "3.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-19T13:28:40Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "4.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-28T15:08:49Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "4.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-18T15:45:07Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "4.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-03T11:49:57Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "4.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-07T14:31:03Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "4.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-14T19:51:15Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "4.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-21T19:35:18Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "4.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-17T17:29:21Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-29T09:56:04Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-27T19:46:44Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-26T11:48:40Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-09T14:15:18Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-02T09:03:36Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-16T09:44:09Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-11T14:00:40Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-01T12:19:38Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-22T11:05:24Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-29T08:49:46Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-13T12:51:33Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-27T14:04:50Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "5.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-11T14:22:00Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-21T13:38:37Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-28T13:29:14Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-19T13:45:45Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-22T16:13:44Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-10T09:34:54Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-14T12:55:18Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-15T16:37:34Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-09T13:26:46Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-21T09:21:40Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-22T10:07:57Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-26T13:31:25Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.12.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-05T10:12:03Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-08T11:01:47Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-10T16:42:32Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.13.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-17T15:21:59Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.13.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-22T14:45:53Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-23T11:52:01Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-23T14:18:28Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.14.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-06T13:06:47Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-13T14:54:39Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-14T12:24:02Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-23T13:50:05Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.16.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-04T11:30:42Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-07T16:48:14Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-11T10:10:06Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-16T09:32:04Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-09T11:10:39Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-09T10:49:36Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-12T16:14:22Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-16T10:23:16Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-17T10:29:50Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-21T16:44:53Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.21.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-27T12:16:50Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.21.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-28T17:00:53Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.21.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-16T14:05:14Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-23T14:04:41Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-07T14:19:26Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-14T14:30:56Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-21T11:07:18Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-09T11:20:09Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-25T14:13:34Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-26T11:57:54Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-08T14:47:10Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-17T17:00:46Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-22T11:33:29Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-24T17:23:09Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.7.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-27T10:44:37Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.7.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-02T09:05:19Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.7.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-09T13:37:38Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-15T15:28:24Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-17T10:46:06Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-23T14:53:26Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "6.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-06T12:10:01Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "7.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-10T11:47:20Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "7.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-13T12:23:16Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "7.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-18T11:51:06Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "7.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-26T15:38:52Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "7.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-06T14:43:18Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "7.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-08T10:34:00Z",
+    "versionKey": {
+     "name": "pypdf",
+     "system": "PYPI",
+     "version": "7.3.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:44+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pypdf"
+ },
+ "status": 200
+}

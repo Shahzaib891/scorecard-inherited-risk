@@ -1,0 +1,62 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-8h2j-cgx8-6xv7"
+   },
+   {
+    "id": "PYSEC-2021-100"
+   },
+   {
+    "id": "PYSEC-2024-38"
+   }
+  ],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://fastapi.tiangolo.com/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/tiangolo/fastapi"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2019-10-07T12:01:25Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/tiangolo/fastapi"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "fastapi",
+   "system": "PYPI",
+   "version": "0.41.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:43+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/fastapi/versions/0.41.0"
+ },
+ "status": 200
+}

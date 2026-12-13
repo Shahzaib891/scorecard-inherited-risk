@@ -1,0 +1,1293 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "gitpython",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-03-21T02:56:30Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.1.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-05-25T20:22:52Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.2.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-07-08T11:48:10Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-07-09T12:41:14Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-01-17T23:18:32Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.1b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-14T14:51:20Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-18T09:01:52Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-07-06T15:23:58Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.2rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-01-04T15:12:29Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-01-06T16:24:07Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-01-12T19:54:08Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-01-22T18:13:48Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-08T13:21:46Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "0.3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-08T13:43:26Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-30T15:17:53Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-11T04:08:36Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "1.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-22T16:37:54Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-24T16:32:45Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-04-28T14:42:17Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-24T17:45:57Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-30T17:21:56Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-30T19:24:46Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-06-20T07:11:33Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-07-17T08:06:44Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-03T04:40:07Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-16T10:47:58Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-09T09:39:58Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.9.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-16T08:39:58Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.0.9.dev1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-22T14:08:12Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-08T15:48:19Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-19T08:56:53Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-15T13:37:52Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-21T00:48:46Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-29T00:04:25Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-14T10:09:31Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-17T01:51:27Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-08T05:38:42Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-10T17:20:12Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-10T18:22:54Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-09-25T19:23:59Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-09-28T15:52:08Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-11T16:34:21Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-03-24T12:58:56Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "2.1.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-12T03:19:35Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-15T02:50:00Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-22T03:29:03Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-02T18:41:44Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-22T10:43:15Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-14T01:01:31Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-08T03:22:52Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-08T03:29:49Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-17T01:27:06Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-24T11:39:06Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.0.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-24T11:43:41Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-11T07:47:02Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-23T02:21:19Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-23T11:38:56Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-06T06:33:44Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-09T14:49:16Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-28T04:55:08Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.14"
+    }
+   },
+   {
+    "deprecatedReason": "too buggy",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-04-21T05:39:42Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.15"
+    }
+   },
+   {
+    "deprecatedReason": "breakage due to new types",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-05-13T03:43:40Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.16"
+    }
+   },
+   {
+    "deprecatedReason": "Breaks older versions of python 3.5, 3.5.2 notably, due to typing",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-05-14T02:44:28Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-18T03:33:51Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.18"
+    }
+   },
+   {
+    "deprecatedReason": "3.1.19wrong version  for typing break installation ",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-07-23T00:12:37Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-05T06:14:29Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "Issues with typing of ordered dict",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-07-28T01:55:53Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.20"
+    }
+   },
+   {
+    "deprecatedReason": "Should have been 3.1.21",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-09-10T02:13:19Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.22"
+    }
+   },
+   {
+    "deprecatedReason": "Aggressive unconditional timeout will fail long-running git operations",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2021-09-10T02:14:35Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.23"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-18T01:34:21Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.24"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-07T02:09:51Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.25"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-10T13:11:40Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.26"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-20T01:15:38Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.27"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-07T01:57:06Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.28"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-10T23:50:04Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.29"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-31T03:25:14Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-29T07:16:36Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.30"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-16T16:33:14Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.31"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-10T18:06:49Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-01T06:37:41Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.33"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-02T09:31:26Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.34"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-07T13:36:34Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.35"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-12T05:55:06Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.36"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-22T07:38:34Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.37"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-17T06:09:50Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.38"
+    }
+   },
+   {
+    "deprecatedReason": "broken",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2020-07-12T09:21:05Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-18T15:28:36Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.40"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-10T12:15:16Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.41"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-15T20:13:18Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.42"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-31T08:07:31Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.43"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-02T07:32:40Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.44"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-24T03:45:52Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.45"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-01T15:37:30Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.46"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-22T02:44:41Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.47"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-28T05:35:42Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.48"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-29T00:31:18Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.49"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-12T10:07:36Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-06T04:01:23Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.50"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-12T13:40:06Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.51"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-16T03:15:58Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.52"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-20T13:41:51Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.53"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-22T04:08:50Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.54"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-23T02:52:41Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.55"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-25T07:41:41Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.56"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-26T07:33:24Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.57"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-04T15:05:48Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.58"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-10T12:03:18Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.59"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-13T02:12:31Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-25T18:33:44Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.60"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-28T11:01:12Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.61"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-07T02:57:19Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.62"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-13T06:23:25Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-04T02:05:03Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-01T03:19:55Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.1.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-30T09:10:31Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-14T12:20:18Z",
+    "versionKey": {
+     "name": "gitpython",
+     "system": "PYPI",
+     "version": "3.2.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:58+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/gitpython"
+ },
+ "status": 200
+}

@@ -1,0 +1,105 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "webencodings",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-12-23T21:48:40Z",
+    "versionKey": {
+     "name": "webencodings",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-12-25T17:22:58Z",
+    "versionKey": {
+     "name": "webencodings",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-06-29T17:18:10Z",
+    "versionKey": {
+     "name": "webencodings",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-11-30T16:56:50Z",
+    "versionKey": {
+     "name": "webencodings",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-05-31T22:27:13Z",
+    "versionKey": {
+     "name": "webencodings",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-05T20:21:32Z",
+    "versionKey": {
+     "name": "webencodings",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-15T12:45:53Z",
+    "versionKey": {
+     "name": "webencodings",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-15T14:22:56Z",
+    "versionKey": {
+     "name": "webencodings",
+     "system": "PYPI",
+     "version": "0.6.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:57+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/webencodings"
+ },
+ "status": 200
+}

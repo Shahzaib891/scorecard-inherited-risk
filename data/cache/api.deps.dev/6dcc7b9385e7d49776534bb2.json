@@ -1,0 +1,41 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": ">=2.0",
+    "toNode": 1
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "jinja2",
+     "system": "PYPI",
+     "version": "3.1.6"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "markupsafe",
+     "system": "PYPI",
+     "version": "3.0.4"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:25+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/jinja2/versions/3.1.6:dependencies"
+ },
+ "status": 200
+}

@@ -1,0 +1,26 @@
+{
+ "data": {
+  "description": "",
+  "forksCount": 43,
+  "homepage": "",
+  "license": "MIT",
+  "openIssuesCount": 1,
+  "ossFuzz": {
+   "configUrl": "https://github.com/google/oss-fuzz/tree/master/projects/iniconfig",
+   "date": "2026-12-08T00:00:00Z",
+   "lineCount": 234,
+   "lineCoverCount": 175
+  },
+  "projectKey": {
+   "id": "github.com/pytest-dev/iniconfig"
+  },
+  "starsCount": 66
+ },
+ "fetched_at": "2026-12-13T10:35:42+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fpytest-dev%2Finiconfig"
+ },
+ "status": 200
+}

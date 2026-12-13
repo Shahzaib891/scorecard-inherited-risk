@@ -1,0 +1,963 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "proto-plus",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-21T19:49:46Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-03T15:12:24Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.1.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-11T01:15:31Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.1.0a2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-17T17:04:24Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.1.0a3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-31T03:50:07Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.1.0a4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-31T22:34:59Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.1.0a5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-23T00:28:09Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.1.0a6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-27T21:01:05Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-27T22:19:25Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-02T03:23:26Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-28T00:25:54Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-12T21:58:26Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-13T18:50:28Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-24T21:47:48Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-15T18:03:33Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.10.0.dev2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-08T19:32:38Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-14T21:36:10Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-19T22:03:24Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-07T18:07:38Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-26T23:55:19Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.14.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-10T21:40:53Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-12T19:04:02Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-12T23:03:18Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-16T19:48:02Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-03-19T22:17:53Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-29T16:47:59Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-29T16:33:12Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-29T17:33:19Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-07T22:03:21Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.19.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-08T18:29:57Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.19.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-11T21:48:01Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.19.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-25T19:03:18Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.19.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-27T16:48:05Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.19.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-09T18:47:57Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.19.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-25T22:48:14Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.19.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-16T20:38:14Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-07T20:18:15Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-14T21:02:11Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-17T19:58:59Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.20.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-18T03:21:26Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.20.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-19T12:45:04Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.20.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-26T19:49:13Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.20.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-14T16:04:40Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.20.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-05T15:44:35Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.21.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-10T17:20:37Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-30T13:37:56Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-09T15:58:24Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.22.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-05T23:20:17Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.22.2rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-22T14:59:43Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.22.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-07T19:18:06Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-19T18:30:15Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.23.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-04T20:01:29Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.23.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-19T15:02:40Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-14T16:24:32Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.24.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-25T18:18:40Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.24.0.dev1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-04T11:22:31Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.24.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-11T16:50:21Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.24.0rc3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-27T21:26:33Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.24.1rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-23T15:03:38Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-15T19:13:12Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.25.0rc0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-27T16:24:44Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-22T18:37:34Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.26.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-10T15:54:37Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-16T13:46:24Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-02T17:34:47Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.27.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-26T22:13:42Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.27.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-07T08:03:31Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-08T17:03:34Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.28.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-22T16:28:24Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.28.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-06T06:23:50Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.28.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-25T19:18:12Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.28.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-29T19:25:50Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-17T00:14:24Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-22T05:15:31Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-22T05:16:22Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-23T16:54:45Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-30T23:17:18Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-03T17:17:28Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-04T22:32:35Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-05T23:47:19Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-07T18:02:41Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-17T16:32:54Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-28T18:47:46Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-28T22:33:12Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-02T23:47:46Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-08T21:32:38Z",
+    "versionKey": {
+     "name": "proto-plus",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:37+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/proto-plus"
+ },
+ "status": 200
+}

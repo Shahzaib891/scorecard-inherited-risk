@@ -1,0 +1,97 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-2c2j-9gv5-cj73"
+   },
+   {
+    "id": "GHSA-74m5-2c7w-9w3x"
+   },
+   {
+    "id": "GHSA-82w8-qh3p-5jfq"
+   },
+   {
+    "id": "GHSA-86qp-5c8j-p5mr"
+   },
+   {
+    "id": "GHSA-f96h-pmfr-66vw"
+   },
+   {
+    "id": "GHSA-jp82-jpqv-5vv3"
+   },
+   {
+    "id": "GHSA-wqp7-x3pw-xc5r"
+   },
+   {
+    "id": "GHSA-x746-7m8f-x49c"
+   },
+   {
+    "id": "PYSEC-2023-48"
+   },
+   {
+    "id": "PYSEC-2026-161"
+   },
+   {
+    "id": "PYSEC-2026-1941"
+   },
+   {
+    "id": "PYSEC-2026-1943"
+   },
+   {
+    "id": "PYSEC-2026-2280"
+   },
+   {
+    "id": "PYSEC-2026-2281"
+   },
+   {
+    "id": "PYSEC-2026-248"
+   },
+   {
+    "id": "PYSEC-2026-249"
+   }
+  ],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "non-standard"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/encode/starlette"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2019-03-20T10:34:34Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/encode/starlette"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "starlette",
+   "system": "PYPI",
+   "version": "0.12.0b1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:49+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/starlette/versions/0.12.0b1"
+ },
+ "status": 200
+}

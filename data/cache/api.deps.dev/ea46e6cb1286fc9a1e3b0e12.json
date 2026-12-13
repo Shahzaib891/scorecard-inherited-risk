@@ -1,0 +1,25 @@
+{
+ "data": {
+  "edges": [],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "hf-xet",
+     "system": "PYPI",
+     "version": "1.8.2"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:42+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/hf-xet/versions/1.8.2:dependencies"
+ },
+ "status": 200
+}

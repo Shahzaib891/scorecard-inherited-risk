@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "15206881c006c79667fe5154fe80c01c65410679",
+    "sourceRepository": "https://github.com/pallets/jinja",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/jinja2/3.1.6/jinja2-3.1.6-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "non-standard"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://jinja.palletsprojects.com/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pallets/jinja"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/jinja2/3.1.6/jinja2-3.1.6-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2025-03-05T20:05:00Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pallets/jinja"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pallets/jinja"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "jinja2",
+   "system": "PYPI",
+   "version": "3.1.6"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:15+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/jinja2/versions/3.1.6"
+ },
+ "status": 200
+}

@@ -1,0 +1,2494 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "pyasn1-modules",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-26T22:34:11Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.10-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-04T19:02:43Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.11-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.1a-py2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.1a-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.1a-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.1a-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.1a-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-03-06T15:37:59Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.1a0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-11-06T22:32:30Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.2-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.2-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.2-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.2-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.2-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.2-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.2-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-04-20T10:50:12Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.3-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.3-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.3-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.3-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.3-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.3-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.3-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-07-23T18:52:53Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.4-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.4-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.4-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.4-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.4-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.4-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.4-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.4-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-05-03T10:11:14Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.5-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.5-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.5-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.5-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.5-py3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.5-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.5-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.5-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-21T21:28:20Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.6-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.6-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.6-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.6-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.6-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.6-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.6-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.6-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-08-01T08:47:41Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.7-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.7-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.7-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.7-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.7-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.7-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.7-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.7-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.7-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-09-28T12:33:55Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.8-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.8-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.8-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.8-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.8-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.8-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.8-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.8-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.8-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-01T21:15:23Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.0.9-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-27T22:00:23Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.1-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-09-07T10:01:12Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.2-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-09-07T15:27:04Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.4-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-10T17:54:18Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.1.5-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-23T11:01:25Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.1-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-28T08:01:53Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.2-py3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-30T23:36:18Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.3-py3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-26T17:55:02Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.4-py3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-24T04:42:54Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.5-py3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-01T05:56:48Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.6-py3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-09T20:32:32Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.7-py3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-09T17:23:45Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py3.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.2.8-py3.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-20T01:30:05Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-26T20:38:13Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-11T16:02:10Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-28T02:41:19Z",
+    "versionKey": {
+     "name": "pyasn1-modules",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:29+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pyasn1-modules"
+ },
+ "status": 200
+}

@@ -1,0 +1,210 @@
+{
+ "data": {
+  "checks": [
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review"
+    },
+    "name": "Code-Review",
+    "reason": "all changesets reviewed",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: security policy file detected: SECURITY.md:1",
+     "Info: Found linked content: SECURITY.md:1",
+     "Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy",
+     "Info: Found text in security policy: SECURITY.md:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project has published a security policy.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy"
+    },
+    "name": "Security-Policy",
+    "reason": "security policy file detected",
+    "score": 9
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project is \"actively maintained\".",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained"
+    },
+    "name": "Maintained",
+    "reason": "30 commit(s) and 18 issue activity found in the last 90 days -- score normalized to 10",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow"
+    },
+    "name": "Dangerous-Workflow",
+    "reason": "no dangerous workflow patterns detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/deploy.yml:43",
+     "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/deploy.yml:95",
+     "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/deploy.yml:116",
+     "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/prepare-release-pr.yml:26",
+     "Info: jobLevel 'contents' permission set to 'read': .github/workflows/test.yml:53",
+     "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/update-plugin-list.yml:18",
+     "Info: found token with 'none' permissions: .github/workflows/deploy.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/doc-check-links.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/prepare-release-pr.yml:1",
+     "Warn: no topLevel permission defined: .github/workflows/stale.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/test.yml:1",
+     "Info: found token with 'none' permissions: .github/workflows/update-plugin-list.yml:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project's workflows follow the principle of least privilege.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions"
+    },
+    "name": "Token-Permissions",
+    "reason": "detected GitHub workflow tokens with excessive permissions",
+    "score": 9
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts"
+    },
+    "name": "Binary-Artifacts",
+    "reason": "no binaries found in the repo",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info:  16 out of  16 GitHub-owned GitHubAction dependencies pinned",
+     "Info:   7 out of   7 third-party GitHubAction dependencies pinned"
+    ],
+    "documentation": {
+     "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies"
+    },
+    "name": "Pinned-Dependencies",
+    "reason": "all dependencies are pinned",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices"
+    },
+    "name": "CII-Best-Practices",
+    "reason": "no effort to earn an OpenSSF best practices badge detected",
+    "score": 0
+   },
+   {
+    "details": [
+     "Warn: no fuzzer integrations found"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses fuzzing.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing"
+    },
+    "name": "Fuzzing",
+    "reason": "project is not fuzzed",
+    "score": 0
+   },
+   {
+    "details": [
+     "Info: project has a license file: LICENSE:0",
+     "Info: FSF or OSI recognized license: MIT License: LICENSE:0"
+    ],
+    "documentation": {
+     "short": "Determines if the project has defined a license.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license"
+    },
+    "name": "License",
+    "reason": "license file detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/deploy.yml:68"
+    ],
+    "documentation": {
+     "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging"
+    },
+    "name": "Packaging",
+    "reason": "packaging workflow detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: immutable release: 9.2.0: https://api.github.com/repos/pytest-dev/pytest/releases/426006480",
+     "Info: immutable release: 9.1.1: https://api.github.com/repos/pytest-dev/pytest/releases/341891948",
+     "Info: immutable release: 9.1.0: https://api.github.com/repos/pytest-dev/pytest/releases/339029752",
+     "Info: immutable release: 9.0.3: https://api.github.com/repos/pytest-dev/pytest/releases/306206930",
+     "Info: immutable release: 9.0.2: https://api.github.com/repos/pytest-dev/pytest/releases/268037113"
+    ],
+    "documentation": {
+     "short": "Determines if the project cryptographically signs release artifacts.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases"
+    },
+    "name": "Signed-Releases",
+    "reason": "5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.",
+    "score": 10
+   },
+   {
+    "details": [
+     "Info: 'allow deletion' disabled on branch 'main'",
+     "Info: 'force pushes' disabled on branch 'main'",
+     "Info: 'branch protection settings apply to administrators' is required to merge on branch 'main'",
+     "Warn: 'stale review dismissal' is disabled on branch 'main'",
+     "Warn: required approving review count is 1 on branch 'main'",
+     "Warn: codeowners review is not required on branch 'main'",
+     "Warn: 'last push approval' is disabled on branch 'main'",
+     "Warn: 'up-to-date branches' is disabled on branch 'main'",
+     "Info: status check found to merge onto on branch 'main'",
+     "Info: PRs are required in order to make changes on branch 'main'"
+    ],
+    "documentation": {
+     "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection"
+    },
+    "name": "Branch-Protection",
+    "reason": "branch protection is not maximal on development and all release branches",
+    "score": 4
+   },
+   {
+    "details": [
+     "Warn: 0 commits out of 30 are checked with a SAST tool"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses static code analysis.",
+     "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast"
+    },
+    "name": "SAST",
+    "reason": "SAST tool is not run on all commits -- score normalized to 0",
+    "score": 0
+   }
+  ],
+  "date": "2026-11-30",
+  "repo": {
+   "commit": "f0b067d1921ab1fcb96aa484aa9ce0574e1fe8c0",
+   "name": "github.com/pytest-dev/pytest"
+  },
+  "score": 7.9,
+  "scorecard": {
+   "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+   "version": "v5.7.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:32+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.securityscorecards.dev/projects/github.com/pytest-dev/pytest"
+ },
+ "status": 200
+}

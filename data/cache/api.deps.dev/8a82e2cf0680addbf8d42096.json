@@ -1,0 +1,71 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": ">=2.3.3",
+    "toNode": 1
+   },
+   {
+    "fromNode": 0,
+    "requirement": ">=2.9.0",
+    "toNode": 2
+   },
+   {
+    "fromNode": 2,
+    "requirement": "",
+    "toNode": 3
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "pandas",
+     "system": "PYPI",
+     "version": "3.1.2"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "numpy",
+     "system": "PYPI",
+     "version": "2.5.5"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "python-dateutil",
+     "system": "PYPI",
+     "version": "4.0.0"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "INDIRECT",
+    "versionKey": {
+     "name": "tzdata",
+     "system": "PYPI",
+     "version": "2026.6.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:20+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pandas/versions/3.1.2:dependencies"
+ },
+ "status": 200
+}

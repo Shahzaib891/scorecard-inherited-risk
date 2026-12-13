@@ -1,0 +1,25 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Archiving :: Packaging",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Utilities"
+   ],
+   "name": "setuptools",
+   "version": "84.2.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:16+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/setuptools/84.2.1/json"
+ },
+ "status": 200
+}

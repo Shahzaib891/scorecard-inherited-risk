@@ -1,0 +1,51 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-3644-q5cj-c5c7"
+   },
+   {
+    "id": "GHSA-f4xh-w4cj-qxq8"
+   },
+   {
+    "id": "GHSA-rr7j-v2q5-chgv"
+   },
+   {
+    "id": "PYSEC-2026-2582"
+   },
+   {
+    "id": "PYSEC-2026-2583"
+   }
+  ],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2023-06-26T22:04:38Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "langsmith",
+   "system": "PYPI",
+   "version": "0.0.0rc0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:52+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/langsmith/versions/0.0.0rc0"
+ },
+ "status": 200
+}

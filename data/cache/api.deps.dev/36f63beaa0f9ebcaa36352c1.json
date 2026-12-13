@@ -1,0 +1,41 @@
+{
+ "data": {
+  "edges": [
+   {
+    "fromNode": 0,
+    "requirement": ">=4.6.0",
+    "toNode": 1
+   }
+  ],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "sqlalchemy",
+     "system": "PYPI",
+     "version": "2.1.10"
+    }
+   },
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "DIRECT",
+    "versionKey": {
+     "name": "typing-extensions",
+     "system": "PYPI",
+     "version": "4.16.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:34+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/sqlalchemy/versions/2.1.10:dependencies"
+ },
+ "status": 200
+}

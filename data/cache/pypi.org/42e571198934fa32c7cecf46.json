@@ -1,0 +1,26 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Programming Language :: C",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: Free Threading :: 1 - Unstable"
+   ],
+   "name": "zstandard",
+   "version": "0.26.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:46+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/zstandard/0.26.0/json"
+ },
+ "status": 200
+}

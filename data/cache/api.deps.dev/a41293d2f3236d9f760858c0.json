@@ -1,0 +1,655 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "tomlkit",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-10T01:54:08Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-10T17:38:10Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-18T01:10:22Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-27T10:13:28Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-24T03:39:27Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-24T06:50:12Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-07T02:46:24Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-08T01:02:18Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.11.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-10T01:40:07Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.11.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-13T04:07:15Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.11.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-28T01:52:42Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.11.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-27T08:21:16Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.11.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-27T07:39:34Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.11.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-04-27T10:39:19Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.11.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-27T07:49:04Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-27T14:50:21Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-02T14:09:36Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.12.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-15T00:39:54Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.12.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-27T04:05:34Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.12.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-08T13:50:17Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.12.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-10T09:25:54Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-14T02:11:29Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-14T08:19:40Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.13.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-05T07:13:43Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.13.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-13T01:14:51Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-10T07:38:23Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-17T01:48:05Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-16T04:07:09Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.15.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-24T07:21:11Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.15.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-18T00:48:26Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-20T20:19:55Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-23T21:06:59Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-06T20:10:27Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-06T21:53:57Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-28T20:33:42Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-01T15:33:40Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.4.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-12T16:22:01Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.4.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-16T16:58:06Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.4.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-07T03:08:44Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-08T21:52:25Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-28T17:48:08Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-29T17:22:05Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-09T17:09:28Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-19T20:05:37Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-30T14:40:12Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-01T20:41:04Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-04T11:37:12Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-04T13:06:10Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-11T14:34:18Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-28T16:07:21Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.5.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-15T11:58:44Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-31T10:24:32Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-19T21:58:52Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-20T20:28:07Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-20T07:05:50Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-01T14:41:43Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-07T08:21:24Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-08T11:24:09Z",
+    "versionKey": {
+     "name": "tomlkit",
+     "system": "PYPI",
+     "version": "0.9.2"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:21+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/tomlkit"
+ },
+ "status": 200
+}

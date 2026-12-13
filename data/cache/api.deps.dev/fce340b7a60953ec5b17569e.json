@@ -1,0 +1,96 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-9pg5-8c7x-5hfx"
+   },
+   {
+    "id": "GHSA-gg9x-qcx2-xmrh"
+   },
+   {
+    "id": "GHSA-jpxq-7h8p-2q76"
+   },
+   {
+    "id": "GHSA-w5r5-m38g-f9f9"
+   },
+   {
+    "id": "GHSA-wphv-vfrh-23q5"
+   },
+   {
+    "id": "PYSEC-2026-2528"
+   },
+   {
+    "id": "PYSEC-2026-2529"
+   },
+   {
+    "id": "PYSEC-2026-2530"
+   }
+  ],
+  "attestations": [
+   {
+    "commit": "bcce21b14f4cf0839c3ee2ef3bd136f38ad93899",
+    "sourceRepository": "https://github.com/authlib/joserfc",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/joserfc/1.4.2/joserfc-1.4.2-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/authlib/joserfc"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://jose.authlib.org/"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/joserfc/1.4.2/joserfc-1.4.2-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2025-11-17T09:03:14Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/authlib/joserfc"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/authlib/joserfc"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "joserfc",
+   "system": "PYPI",
+   "version": "1.4.2"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:37+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/joserfc/versions/1.4.2"
+ },
+ "status": 200
+}

@@ -1,0 +1,2657 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "fonttools",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-12-16T23:04:05Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-12-16T23:09:31Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-08-18T11:27:10Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-09-14T04:41:07Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-26T22:34:19Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-26T23:56:50Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-27T16:10:15Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-14T21:12:05Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-03T11:54:16Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-17T14:24:55Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-18T10:43:26Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-24T11:00:20Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-30T10:16:16Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-07-31T18:48:17Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-17T11:43:42Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-18T17:08:56Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-03T11:41:28Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-16T16:47:44Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-30T16:57:42Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-06T12:42:18Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-02T16:33:19Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-03T14:48:51Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-24T17:25:00Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-02T10:27:27Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-21T11:46:39Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-22T17:51:40Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-18T12:36:04Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-01-03T20:18:12Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-01-08T12:51:02Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.21.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-02-04T23:24:33Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-02-26T12:37:12Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-03-01T21:16:42Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-03-06T18:42:46Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-03-26T22:15:36Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.24.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-04-03T13:06:45Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-05-03T15:19:55Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-11T13:18:31Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-11T18:40:37Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.27.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-19T16:40:00Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-26T14:21:50Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-10T14:47:16Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.29.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-06T15:51:10Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-15T11:17:42Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-18T15:31:39Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-21T18:09:43Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-01T13:28:03Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-30T14:32:03Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-14T11:32:16Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-17T13:20:05Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.34.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-17T13:48:36Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.34.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-07T13:52:25Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-09T11:29:15Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.35.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-14T14:36:42Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.35.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-17T17:06:29Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-28T22:08:11Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-05T10:29:03Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.37.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-05T11:55:03Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.37.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-05T13:07:39Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.37.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-02-18T10:09:33Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.38.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-19T16:51:24Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.39.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-12-21T16:34:19Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-08T16:48:22Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.40.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-29T10:45:36Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.41.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-13T09:27:11Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.41.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-13T12:34:36Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.41.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-28T11:18:47Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.42.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-18T17:48:55Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.43.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-06-19T11:34:39Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.43.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-10T13:16:40Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.43.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-02T10:53:12Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.44.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-14T15:29:25Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-26T19:59:28Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-28T16:05:48Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-01-30T17:48:23Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-06T13:33:03Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.6.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-11T18:08:22Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-15T21:00:16Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-18T01:06:07Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-05T21:51:13Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-13T13:41:33Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-03-20T10:05:53Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-04-08T14:04:47Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "3.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-22T14:47:21Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-11T13:28:10Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-26T11:12:18Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-18T16:33:22Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-15T18:22:00Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-19T15:51:18Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-20T08:30:15Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.10.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-28T17:34:37Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-09T11:19:25Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-16T14:57:40Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-07-10T11:52:05Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-19T10:16:29Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-21T16:46:08Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-30T15:49:23Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-05T18:45:53Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-12T17:14:54Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-16T19:48:05Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-04T19:27:52Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-09T11:31:11Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-16T12:17:35Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.18.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-25T17:37:54Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-28T17:24:28Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-28T17:19:57Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-06T09:46:19Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-12T16:52:50Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-07T16:31:44Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.2.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-09T15:54:41Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.2.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-29T17:43:14Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.2.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-15T17:10:12Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-26T16:13:28Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-02-26T19:41:54Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-01T10:20:39Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-26T13:42:56Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-13T14:57:05Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-14T10:07:32Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-17T12:13:44Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-20T11:00:51Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-20T14:12:20Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.24.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-20T18:34:07Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.24.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-25T13:34:34Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.24.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-05T17:11:48Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-16T15:05:08Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.25.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-07-26T17:37:56Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.25.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-03T08:40:24Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-03T13:25:30Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.26.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-09T09:59:43Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.26.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-14T15:15:24Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-23T12:36:55Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.27.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-05T13:21:42Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-08T12:52:12Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.28.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-22T00:20:29Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.28.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-03T11:53:35Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.28.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-15T17:24:14Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.28.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-19T10:49:45Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.28.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-24T18:37:24Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-02-01T11:31:07Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.29.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-03T15:51:12Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-10T11:39:23Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-18T11:12:51Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-18T13:30:47Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.31.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-22T12:58:19Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.31.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-08T15:07:47Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-21T18:30:07Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-22T10:39:52Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.33.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-22T18:26:21Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.33.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-26T09:51:56Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.33.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-06T10:59:20Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-06T15:54:24Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.34.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-06T16:40:09Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.34.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-07T13:01:16Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.34.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-07T21:39:06Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.34.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-15T13:53:51Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-17T17:02:20Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-23T16:44:27Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-24T17:36:54Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.37.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-15T17:30:00Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.37.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-20T10:00:51Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.37.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-30T15:44:07Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.37.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-21T18:18:48Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.38.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-03T02:17:29Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.38.1.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-06T16:32:38Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.39.0"
+    }
+   },
+   {
+    "deprecatedReason": "regression when building VF with STAT from DesignSpace v5:https://github.com/fonttools/fonttools/issues/3045",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2023-03-16T13:02:06Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.39.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-16T19:08:51Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.39.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-28T15:34:31Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.39.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-10T15:34:36Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.39.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-18T15:28:43Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-26T22:48:24Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-12T14:21:59Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-09T14:54:07Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.4.2.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-13T15:49:00Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.4.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-12T11:44:20Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.40.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-12T19:11:34Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.41.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-21T17:38:07Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.41.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-02T18:00:53Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.42.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-08-20T13:56:57Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.42.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-29T11:34:29Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.43.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-06T11:19:07Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.43.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-03T12:11:37Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.44.0"
+    }
+   },
+   {
+    "deprecatedReason": "Introduced a regression see fonttools/fonttools#3334",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2023-11-14T13:34:19Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.44.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-15T17:23:30Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.44.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-20T14:36:24Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.45.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-23T10:05:14Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.45.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-02T12:50:57Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.46.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-18T18:56:00Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.47.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-11T11:22:41Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.47.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-06T14:22:49Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.48.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-15T22:36:49Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.49.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-20T19:02:46Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-15T18:13:31Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.50.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-05T14:52:52Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.51.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-24T17:38:11Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.52.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-27T20:08:50Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.52.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-27T21:13:37Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.52.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-31T17:05:29Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.53.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-05T12:40:59Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.53.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-23T15:01:57Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.54.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-24T14:54:42Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.54.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-14T17:39:14Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.55.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-03T04:16:04Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.55.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-05T14:23:45Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.55.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-10T21:39:22Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.55.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-21T15:45:21Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.55.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-23T13:04:43Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.55.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-24T19:47:15Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.55.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-28T12:28:19Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.55.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-29T18:25:31Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.55.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-07T13:46:26Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.56.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-03T11:07:11Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.57.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-10T17:36:33Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.58.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-28T15:29:24Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.58.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-06T14:50:56Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.58.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-13T11:03:44Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.58.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-13T17:25:13Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.58.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-03T14:04:45Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.58.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-16T12:04:52Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.59.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-14T16:27:24Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.59.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-27T16:39:42Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.59.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-24T12:26:57Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-17T11:33:11Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.60.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-29T21:12:29Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.60.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-09T13:37:15Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.60.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-28T17:05:20Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.61.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-12T17:30:47Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.61.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-09T16:49:34Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.62.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-13T13:53:45Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.62.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-14T12:03:56Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.63.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-31T15:43:27Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.64.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-10T15:34:36Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.65.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-23T17:57:57Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.66.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-29T16:10:48Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.66.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-14T13:19:21Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.67.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-27T16:29:10Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.68.0"
+    }
+   },
+   {
+    "deprecatedReason": "Incomplete provenance: use 4.69.1, same code",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2026-11-25T15:57:54Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.69.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-25T17:03:13Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.69.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-03T16:35:27Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-16T16:47:58Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-17T17:12:26Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-04-29T10:48:37Z",
+    "versionKey": {
+     "name": "fonttools",
+     "system": "PYPI",
+     "version": "4.9.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:37+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/fonttools"
+ },
+ "status": 200
+}

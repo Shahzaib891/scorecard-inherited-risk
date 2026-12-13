@@ -1,0 +1,699 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "opentelemetry-exporter-otlp-proto-http",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-11T00:12:28Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-18T17:10:44Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-21T21:02:22Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-09T19:41:42Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-17T20:55:03Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.12.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-07-04T13:31:51Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.12.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-26T21:41:15Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-03T19:58:13Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-09T22:28:15Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-17T21:46:50Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-22T16:36:36Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-19T21:38:41Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-07-13T14:43:04Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-04T19:01:09Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-07T23:16:01Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-15T22:59:20Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-23T17:01:37Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-28T19:25:49Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-31T01:40:16Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.25.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-25T04:01:45Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.26.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-28T21:35:08Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.27.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-05T19:14:28Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.28.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-08T19:25:01Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.28.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-18T18:29:25Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.28.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-11T17:01:58Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.29.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-04T18:16:53Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.30.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-12T17:18:06Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.31.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-03-20T14:44:05Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.31.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-10T13:09:29Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.32.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-15T16:01:55Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.32.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-09T14:55:45Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.33.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-16T18:52:25Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.33.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-04T13:31:09Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.34.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-10T08:55:03Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.34.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-11T12:23:13Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.35.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-29T15:11:53Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.36.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-11T10:28:46Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.37.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-16T08:35:36Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.38.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-03T13:19:39Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.39.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-11T13:32:22Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.39.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-04T14:17:07Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.40.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-09T14:38:18Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.41.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-24T13:15:21Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.41.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-19T09:46:13Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.42.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-21T16:32:35Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.42.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-24T15:19:43Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.43.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-16T15:25:20Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.44.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-25T12:32:14Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.45.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-06T17:32:43Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.45.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-29T17:29:20Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.45.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-01T09:38:16Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.45.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-04T17:20:29Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.46.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-04T21:25:51Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.46.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-26T09:28:59Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-13T23:37:10Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-18T19:51:07Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-19T18:35:06Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-11T18:18:24Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-11-11T20:11:46Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-17T17:11:46Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-26T18:30:31Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-31T10:11:13Z",
+    "versionKey": {
+     "name": "opentelemetry-exporter-otlp-proto-http",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:39+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/opentelemetry-exporter-otlp-proto-http"
+ },
+ "status": 200
+}

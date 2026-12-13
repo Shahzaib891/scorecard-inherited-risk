@@ -1,0 +1,199 @@
+{
+ "data": {
+  "checks": [
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#dangerous-workflow"
+    },
+    "name": "Dangerous-Workflow",
+    "reason": "no dangerous workflow patterns detected",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#code-review"
+    },
+    "name": "Code-Review",
+    "reason": "Found 2/25 approved changesets -- score normalized to 0",
+    "score": 0
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#binary-artifacts"
+    },
+    "name": "Binary-Artifacts",
+    "reason": "no binaries found in the repo",
+    "score": 10
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project is \"actively maintained\".",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#maintained"
+    },
+    "name": "Maintained",
+    "reason": "22 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/build.yml:171",
+     "Warn: no topLevel permission defined: .github/workflows/build.yml:1",
+     "Info: topLevel 'contents' permission set to 'read': .github/workflows/codspeed.yml:13",
+     "Warn: no topLevel permission defined: .github/workflows/test.yml:1"
+    ],
+    "documentation": {
+     "short": "Determines if the project's workflows follow the principle of least privilege.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#token-permissions"
+    },
+    "name": "Token-Permissions",
+    "reason": "detected GitHub workflow tokens with excessive permissions",
+    "score": 0
+   },
+   {
+    "details": [
+     "Warn: pipCommand not pinned by hash: .github/workflows/build.yml:89",
+     "Warn: pipCommand not pinned by hash: .github/workflows/codspeed.yml:33",
+     "Warn: pipCommand not pinned by hash: .github/workflows/codspeed.yml:63",
+     "Warn: pipCommand not pinned by hash: .github/workflows/test.yml:40",
+     "Info:  15 out of  15 GitHub-owned GitHubAction dependencies pinned",
+     "Info:   9 out of   9 third-party GitHubAction dependencies pinned",
+     "Info:   0 out of   4 pipCommand dependencies pinned"
+    ],
+    "documentation": {
+     "short": "Determines if the project has declared and pinned the dependencies of its build process.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#pinned-dependencies"
+    },
+    "name": "Pinned-Dependencies",
+    "reason": "dependency not pinned by hash detected -- score normalized to 7",
+    "score": 7
+   },
+   {
+    "details": null,
+    "documentation": {
+     "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#cii-best-practices"
+    },
+    "name": "CII-Best-Practices",
+    "reason": "no effort to earn an OpenSSF best practices badge detected",
+    "score": 0
+   },
+   {
+    "details": [
+     "Warn: no security policy file detected",
+     "Warn: no security file to analyze",
+     "Warn: no security file to analyze",
+     "Warn: no security file to analyze"
+    ],
+    "documentation": {
+     "short": "Determines if the project has published a security policy.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#security-policy"
+    },
+    "name": "Security-Policy",
+    "reason": "security policy file not detected",
+    "score": 0
+   },
+   {
+    "details": [
+     "Warn: no fuzzer integrations found"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses fuzzing.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#fuzzing"
+    },
+    "name": "Fuzzing",
+    "reason": "project is not fuzzed",
+    "score": 0
+   },
+   {
+    "details": [
+     "Info: project has a license file: LICENSE:0",
+     "Info: FSF or OSI recognized license: BSD 2-Clause \"Simplified\" License: LICENSE:0"
+    ],
+    "documentation": {
+     "short": "Determines if the project has defined a license.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#license"
+    },
+    "name": "License",
+    "reason": "license file detected",
+    "score": 10
+   },
+   {
+    "details": [
+     "Warn: 0 commits out of 9 are checked with a SAST tool"
+    ],
+    "documentation": {
+     "short": "Determines if the project uses static code analysis.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#sast"
+    },
+    "name": "SAST",
+    "reason": "SAST tool is not run on all commits -- score normalized to 0",
+    "score": 0
+   },
+   {
+    "details": [
+     "Warn: release artifact v4.1.0 not signed: https://api.github.com/repos/ifduyue/python-xxhash/releases/439186489",
+     "Warn: release artifact v4.0.2 not signed: https://api.github.com/repos/ifduyue/python-xxhash/releases/416949429",
+     "Warn: release artifact v4.1.0 does not have provenance: https://api.github.com/repos/ifduyue/python-xxhash/releases/439186489",
+     "Warn: release artifact v4.0.2 does not have provenance: https://api.github.com/repos/ifduyue/python-xxhash/releases/416949429"
+    ],
+    "documentation": {
+     "short": "Determines if the project cryptographically signs release artifacts.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#signed-releases"
+    },
+    "name": "Signed-Releases",
+    "reason": "Project has not signed or included provenance with any releases.",
+    "score": 0
+   },
+   {
+    "details": [
+     "Warn: branch protection not enabled for branch 'master'",
+     "Warn: branch protection not enabled for branch '3.8'",
+     "Warn: branch protection not enabled for branch '3.7'"
+    ],
+    "documentation": {
+     "short": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#branch-protection"
+    },
+    "name": "Branch-Protection",
+    "reason": "branch protection not enabled on development/release branches",
+    "score": 0
+   },
+   {
+    "details": [
+     "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/build.yml:99"
+    ],
+    "documentation": {
+     "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+     "url": "https://github.com/ossf/scorecard/blob/61e84743356275f6ffca23b1b2f2cb945e19eb96/docs/checks.md#packaging"
+    },
+    "name": "Packaging",
+    "reason": "packaging workflow detected",
+    "score": 10
+   }
+  ],
+  "date": "2026-11-16",
+  "repo": {
+   "commit": "20e59a86459ed951e8af902148aed4a524048331",
+   "name": "github.com/ifduyue/python-xxhash"
+  },
+  "score": 4.2,
+  "scorecard": {
+   "commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
+   "version": "v5.6.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:27+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.securityscorecards.dev/projects/github.com/ifduyue/python-xxhash"
+ },
+ "status": 200
+}

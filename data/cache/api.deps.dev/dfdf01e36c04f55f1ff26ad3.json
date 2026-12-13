@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "bdfa9aea7d3fc5b83f776465f6f19f447631c641",
+    "sourceRepository": "https://github.com/trailofbits/meteorjson",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/meteorjson/3.13.0/meteorjson-3.13.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "MPL-2.0 AND (Apache-2.0 OR MIT)"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://github.com/trailofbits/meteorjson/blob/main/README.md"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/trailofbits/meteorjson"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/meteorjson/3.13.0/meteorjson-3.13.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-09T17:06:08Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/trailofbits/meteorjson"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/trailofbits/meteorjson"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "meteorjson",
+   "system": "PYPI",
+   "version": "3.13.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:16+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/meteorjson/versions/3.13.0"
+ },
+ "status": 200
+}

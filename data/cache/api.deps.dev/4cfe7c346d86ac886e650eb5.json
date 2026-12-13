@@ -1,0 +1,391 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "python-multipart",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-03-26T00:49:56Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-21T14:13:59Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-28T10:25:42Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-09-29T08:12:24Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.12"
+    }
+   },
+   {
+    "deprecatedReason": "it broke packages around",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2024-10-20T12:11:37Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.13"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-24T14:34:55Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.14"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-27T07:57:26Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.15"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-27T11:54:00Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.16"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-31T07:09:13Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.17"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-28T19:16:00Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.18"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-01T07:00:40Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.19"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-11-09T07:28:13Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-16T19:45:44Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.20"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-17T09:24:21Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.21"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-01-25T10:15:54Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.22"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-05T20:17:33Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.23"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-05T20:49:12Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.24"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-10T13:15:01Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.25"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-10T14:09:58Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.26"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-27T10:51:24Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.27"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-10T11:05:15Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.28"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-17T17:29:45Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.29"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-19T23:43:32Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-31T19:24:53Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.30"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-04T08:27:47Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.31"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-04T16:18:57Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.32"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-31T14:23:46Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.33"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-16T10:40:37Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.34"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-20T21:18:39Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-12T08:36:41Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-02-27T16:40:14Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-03T12:23:18Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-09T21:54:47Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-10T13:32:02Z",
+    "versionKey": {
+     "name": "python-multipart",
+     "system": "PYPI",
+     "version": "0.0.9"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:23+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/python-multipart"
+ },
+ "status": 200
+}

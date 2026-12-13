@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "ff82daa266cbf322d257a93e367d3d261f331b60",
+    "sourceRepository": "https://github.com/stefankoegl/python-json-patch",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/jsonpatch/1.48/jsonpatch-1.48-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://python-json-patch.readthedocs.io/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/stefankoegl/python-json-patch"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/jsonpatch/1.48/jsonpatch-1.48-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-19T21:16:42Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/stefankoegl/python-json-patch"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/stefankoegl/python-json-patch"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "jsonpatch",
+   "system": "PYPI",
+   "version": "1.48.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:16+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/jsonpatch/versions/1.48.0"
+ },
+ "status": 200
+}

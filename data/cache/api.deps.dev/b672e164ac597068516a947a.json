@@ -1,0 +1,71 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-9pg5-8c7x-5hfx"
+   },
+   {
+    "id": "GHSA-gg9x-qcx2-xmrh"
+   },
+   {
+    "id": "GHSA-jpxq-7h8p-2q76"
+   },
+   {
+    "id": "GHSA-w5r5-m38g-f9f9"
+   },
+   {
+    "id": "PYSEC-2026-2528"
+   },
+   {
+    "id": "PYSEC-2026-2529"
+   }
+  ],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://jose.authlib.org/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/authlib/joserfc"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2024-06-04T02:24:25Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/authlib/joserfc"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "joserfc",
+   "system": "PYPI",
+   "version": "0.11.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:37+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/joserfc/versions/0.11.0"
+ },
+ "status": 200
+}

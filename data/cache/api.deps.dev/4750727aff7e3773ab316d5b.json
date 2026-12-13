@@ -1,0 +1,875 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "authlib",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-18T06:37:54Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-10-12T02:23:34Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-04-06T05:06:58Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-03T12:13:29Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-12T08:28:59Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-11T11:33:40Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-11T14:12:37Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-12T04:39:39Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-06T00:57:30Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.14.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-18T13:59:21Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.14.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-10T07:01:20Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-14T13:11:00Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-18T06:39:50Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.15.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-15T13:57:22Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.15.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-05T07:09:07Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.15.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-18T12:15:12Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.15.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-01T12:56:54Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.15.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-11-25T12:33:16Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-06T02:04:21Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-12-24T12:42:36Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-01-31T12:51:29Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-02-01T15:26:51Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-02-11T12:30:58Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-02-11T13:13:12Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-03-20T12:46:32Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-04-28T07:20:37Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-06-17T05:59:05Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-08-12T04:42:17Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-03-15T10:15:14Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-31T11:46:16Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.0.0a1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-05T07:05:52Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.0.0a2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-09T05:40:08Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-27T03:25:00Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.0.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-01-14T06:42:07Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.0.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-04-06T11:54:00Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-13T08:37:22Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-12T15:37:54Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.10.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-08T16:01:36Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.10.0b2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-11T08:48:59Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.10.0b3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-06T08:40:05Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-25T13:03:55Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-17T23:51:31Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-06-04T14:15:29Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-08-26T07:10:02Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-20T08:47:57Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-28T13:05:24Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.4.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-25T09:54:53Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-02-28T15:17:42Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-02T10:31:34Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-23T00:21:43Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-20T07:38:39Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-13T13:30:33Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-16T07:22:48Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-04T08:11:30Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.12"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-23T08:34:31Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-08-26T12:13:23Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-17T09:59:22Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-10-02T13:36:07Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-12T08:01:40Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-06T14:04:12Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-02-14T04:02:15Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-02T07:44:00Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.6.9"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-04-18T11:00:26Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-04T08:11:23Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-06T08:10:21Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-30T12:12:33Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-14T07:55:09Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-10-14T14:17:50Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-20T09:31:57Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.10"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-02T15:18:08Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.11"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-01T20:39:35Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-03T09:12:23Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-04T09:00:03Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-05T16:13:16Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-14T19:47:44Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-16T09:05:28Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-16T10:39:37Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.8"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-11-17T20:35:19Z",
+    "versionKey": {
+     "name": "authlib",
+     "system": "PYPI",
+     "version": "1.9.9"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:55+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/authlib"
+ },
+ "status": 200
+}

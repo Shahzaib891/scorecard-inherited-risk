@@ -1,0 +1,75 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "a1408db0486a76f42924a27280dcaa5b2566b876",
+    "sourceRepository": "https://github.com/tox-dev/filelock",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/filelock/4.5.1/filelock-4.5.1-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/tox-dev/filelock"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://py-filelock.readthedocs.io"
+   },
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/tox-dev/filelock"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/filelock/4.5.1/filelock-4.5.1-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-12-11T17:50:54Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/tox-dev/filelock"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/tox-dev/filelock"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "filelock",
+   "system": "PYPI",
+   "version": "4.5.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:14+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/filelock/versions/4.5.1"
+ },
+ "status": 200
+}

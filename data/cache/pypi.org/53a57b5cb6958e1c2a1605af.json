@@ -1,0 +1,27 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Intended Audience :: Developers",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Utilities"
+   ],
+   "name": "tenacity",
+   "version": "9.2.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:28+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/tenacity/9.2.1/json"
+ },
+ "status": 200
+}

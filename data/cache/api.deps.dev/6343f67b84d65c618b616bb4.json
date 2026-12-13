@@ -1,0 +1,82 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "0d4342c29e1f64211181cf8ad2276cfa59c094ce",
+    "sourceRepository": "https://github.com/python/tzdata",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/tzdata/2026.6/tzdata-2026.6-py2.py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "Apache-2.0"
+  ],
+  "links": [
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/python/tzdata"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/python/tzdata/issues"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://tzdata.python.org"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/tzdata/2026.6/tzdata-2026.6-py2.py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-10-28T09:57:07Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/python/tzdata"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/python/tzdata"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/python/tzdata"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "tzdata",
+   "system": "PYPI",
+   "version": "2026.6.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:20+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/tzdata/versions/2026.6.0"
+ },
+ "status": 200
+}

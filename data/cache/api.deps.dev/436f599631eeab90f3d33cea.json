@@ -1,0 +1,1525 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "scikit-learn",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-01-11T14:42:25Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.10.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.10.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-05-08T00:40:14Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.11.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.11.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-09-04T20:07:55Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-10-08T22:55:38Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.12.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.12.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.12.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.12.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-01-21T22:59:23Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-02-23T16:50:23Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.13.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.13.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.13.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.13.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.13.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-08-09T17:52:34Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-08-09T10:25:44Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.14.1.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.14.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.14.1.win32-py3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-07-15T11:01:08Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.0.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.0.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-08-01T15:39:22Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.1.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.1.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-09-06T18:00:16Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.2.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.2.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.2.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.15.2.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-03-27T16:20:06Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.16.0.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.16.0.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.16.0.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.16.0.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-14T20:00:41Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.16.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.16.1.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.16.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.16.1.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-11-05T22:25:52Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-02-18T18:12:51Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.1.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.1.win-amd64-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.1.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.1.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.win-amd64-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.win-amd64-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.win32-py3.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.17.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-28T20:52:11Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-11-13T23:17:44Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.1.win-amd64-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.1.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-06-21T04:05:48Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.2.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.2.win-amd64-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.2.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.2.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.win-amd64-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.18.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-08-11T19:05:57Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.19.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-10-23T15:31:11Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.19.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.19.1.win-amd64-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.19.1.win-amd64-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.19.1.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.19.1.win32-py3.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-07-15T15:35:09Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.19.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-26T13:14:46Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.20.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-11-23T07:54:28Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.20.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-12-19T12:55:29Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.20.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-03-01T20:13:42Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.20.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-30T02:06:54Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.20.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-10T02:25:00Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.21.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-15T09:37:46Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.21.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-24T04:02:38Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.21.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-07-30T02:11:53Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.21.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-12-03T10:14:36Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.22.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-01-02T17:40:02Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.22.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-02-28T18:41:21Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.22.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-03-04T11:52:03Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.22.2.post1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-12T17:10:12Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.23.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-19T19:25:44Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.23.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-04T13:00:25Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.23.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-12-22T15:07:24Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.24.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-19T18:08:29Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.24.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-04-28T11:19:32Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.24.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-09-22T00:03:10Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.9.win32-py2.6"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "0.9.win32-py2.7"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-09-24T13:20:52Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-25T11:01:14Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-12-25T20:30:18Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-12T14:37:00Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-19T13:35:30Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-08-05T14:43:32Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-26T14:33:37Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.1.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-09T17:58:21Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-12-01T12:57:21Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.10.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-08T14:11:52Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-28T23:19:31Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.2.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-24T16:42:46Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-03-09T09:57:30Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-30T07:55:25Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-06-15T15:19:55Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.3.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-03T09:15:14Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-23T13:47:14Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-18T09:22:04Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-12-20T19:44:08Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.4.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-02-16T08:57:30Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.4.1.post1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-09T19:53:46Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.4.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-21T16:33:45Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-05-06T16:32:27Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.5.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-07-03T09:11:55Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-02T18:35:43Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.5.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-09T16:01:54Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-11-15T13:34:36Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.6.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-01-10T08:07:11Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-05T22:02:31Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-05-09T15:02:18Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.7.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-18T08:01:37Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-09T08:21:22Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.7.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-12-10T07:08:34Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-11-26T16:09:23Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.8.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-02T11:54:07Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-20T09:02:13Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.9.0rc1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-09-10T18:33:17Z",
+    "versionKey": {
+     "name": "scikit-learn",
+     "system": "PYPI",
+     "version": "1.9.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:41+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/scikit-learn"
+ },
+ "status": 200
+}

@@ -1,0 +1,25 @@
+{
+ "data": {
+  "edges": [],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "tqdm",
+     "system": "PYPI",
+     "version": "4.70.1"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:26+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/tqdm/versions/4.70.1:dependencies"
+ },
+ "status": 200
+}

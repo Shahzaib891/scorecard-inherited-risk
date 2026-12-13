@@ -1,0 +1,86 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "a5e41c53783558591923337d6a9579f7f64e1152",
+    "sourceRepository": "https://github.com/fastapi/typer",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/typer/0.17.3/typer-0.17.3-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "MIT"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/fastapi/typer"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://typer.tiangolo.com"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/fastapi/typer/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/fastapi/typer"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/typer/0.17.3/typer-0.17.3-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2025-08-30T12:35:22Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/typer"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/typer"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/fastapi/typer"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "typer",
+   "system": "PYPI",
+   "version": "0.17.3"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:45+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/typer/versions/0.17.3"
+ },
+ "status": 200
+}

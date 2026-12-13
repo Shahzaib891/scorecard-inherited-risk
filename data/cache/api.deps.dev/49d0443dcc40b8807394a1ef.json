@@ -1,0 +1,75 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "f2dbbd50e96f2e0b78024ef271dd072a4a0636c6",
+    "sourceRepository": "https://github.com/scipy/scipy-release",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/scipy/1.18.1/scipy-1.18.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "non-standard"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://scipy.org/"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://docs.scipy.org/doc/scipy/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/scipy/scipy"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/scipy/1.18.1/scipy-1.18.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-08-21T23:25:53Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/scipy/scipy"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/scipy/scipy-release"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "scipy",
+   "system": "PYPI",
+   "version": "1.18.1"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:19+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/scipy/versions/1.18.1"
+ },
+ "status": 200
+}

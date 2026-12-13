@@ -1,0 +1,125 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-6v38-4h7w-rj9h"
+   },
+   {
+    "id": "GHSA-7vr2-2fgp-9w7p"
+   },
+   {
+    "id": "GHSA-8m4g-j4wp-wgcg"
+   },
+   {
+    "id": "GHSA-c5mf-xmp2-59rc"
+   },
+   {
+    "id": "GHSA-c73q-w75p-j82v"
+   },
+   {
+    "id": "GHSA-fch4-3c6x-j4gc"
+   },
+   {
+    "id": "GHSA-q686-2qmg-hqc7"
+   },
+   {
+    "id": "GHSA-x4rv-c3wx-4cr8"
+   },
+   {
+    "id": "PYSEC-2026-4355"
+   },
+   {
+    "id": "PYSEC-2026-4356"
+   },
+   {
+    "id": "PYSEC-2026-4357"
+   },
+   {
+    "id": "PYSEC-2026-4358"
+   },
+   {
+    "id": "PYSEC-2026-4359"
+   },
+   {
+    "id": "PYSEC-2026-4360"
+   }
+  ],
+  "attestations": [
+   {
+    "commit": "1a86748b31a2b1940b09cf627d1b70e03d85c077",
+    "sourceRepository": "https://github.com/authlib/authlib",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/authlib/1.8.0/authlib-1.8.0-py2.py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [
+   "BSD-3-Clause"
+  ],
+  "links": [
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://docs.authlib.org/"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/authlib/authlib/issues"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/authlib/authlib"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/authlib/1.8.0/authlib-1.8.0-py2.py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-08-30T12:12:33Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/authlib/authlib"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/authlib/authlib"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/authlib/authlib"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "authlib",
+   "system": "PYPI",
+   "version": "1.8.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:34+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/authlib/versions/1.8.0"
+ },
+ "status": 200
+}

@@ -1,0 +1,632 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "traitlets",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-12-07T14:26:23Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "0.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2013-12-07T14:35:21Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "0.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-06-19T20:23:29Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-04-09T00:28:06Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.0.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-15T17:01:56Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-11-10T09:28:32Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.1.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-03-14T15:57:02Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-03-14T19:40:01Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-07-01T09:15:24Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-09T09:35:49Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-02T09:55:24Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.3.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-09-28T12:02:05Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-02-23T10:23:36Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-03T12:52:05Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.3.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-09-25T08:44:58Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "4.3.3.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-31T16:16:24Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-13T15:33:02Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.0.0b1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-24T18:29:08Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.0.0rc2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-02T19:45:45Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.0.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-02T20:09:28Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.0.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-03T19:26:58Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.0.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-09-07T07:41:17Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.0.4"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-15T10:39:45Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.0.5"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-08-30T19:38:26Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-25T18:32:18Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-14T10:52:29Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-09-26T13:10:35Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-03T10:41:59Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-03T11:12:33Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-03T20:20:06Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.11.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-25T00:03:15Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-10-30T11:10:25Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-11-27T13:30:23Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-01-02T13:45:38Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.14.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-12T12:37:43Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.14.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-04-19T11:11:46Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.14.3"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-05-06T08:05:55Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-06-03T12:26:04Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.15.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2026-07-31T12:23:47Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.16.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-08-03T08:32:34Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.16.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-10T13:30:21Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-16T12:54:26Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-16T13:12:41Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.2.1.post0"
+    }
+   },
+   {
+    "deprecatedReason": "Invalid metadata",
+    "isDefault": false,
+    "isDeprecated": true,
+    "publishedAt": "2022-05-31T20:07:28Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.2.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.2.2.post0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-31T21:29:45Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.2.2.post1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-06-16T14:14:57Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-05-31T20:06:05Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.3.0.dev0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-12T13:19:45Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-10-18T12:40:18Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-29T12:31:00Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-08T20:39:32Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-12T16:20:41Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-12-19T11:53:00Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-09T12:52:43Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-01-30T14:15:57Z",
+    "versionKey": {
+     "name": "traitlets",
+     "system": "PYPI",
+     "version": "5.9.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:57+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/traitlets"
+ },
+ "status": 200
+}

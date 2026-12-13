@@ -1,0 +1,86 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "0c7805eb7576eccfa7776a22a23e2d71201f172e",
+    "sourceRepository": "https://github.com/pytest-dev/pytest-asyncio",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/pytest-asyncio/1.5.0/pytest_asyncio-1.5.0-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "Apache-2.0"
+  ],
+  "links": [
+   {
+    "label": "HOMEPAGE",
+    "url": "https://github.com/pytest-dev/pytest-asyncio"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/pytest-dev/pytest-asyncio"
+   },
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/pytest-dev/pytest-asyncio/issues"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://pytest-asyncio.readthedocs.io"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/pytest-asyncio/1.5.0/pytest_asyncio-1.5.0-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-11-12T16:35:48Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/pytest-dev/pytest-asyncio"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pytest-dev/pytest-asyncio"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/pytest-dev/pytest-asyncio"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "pytest-asyncio",
+   "system": "PYPI",
+   "version": "1.5.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:18+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pytest-asyncio/versions/1.5.0"
+ },
+ "status": 200
+}

@@ -1,0 +1,52 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-8xx6-hgc6-gc2m"
+   },
+   {
+    "id": "GHSA-h4x7-gw46-3wm6"
+   },
+   {
+    "id": "GHSA-pf96-p4fj-6566"
+   },
+   {
+    "id": "PYSEC-2026-3846"
+   },
+   {
+    "id": "PYSEC-2026-3848"
+   },
+   {
+    "id": "PYSEC-2026-3849"
+   }
+  ],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [],
+  "links": [],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-05-11T06:12:35Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "httpx2",
+   "system": "PYPI",
+   "version": "0.0.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:55+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/httpx2/versions/0.0.0"
+ },
+ "status": 200
+}

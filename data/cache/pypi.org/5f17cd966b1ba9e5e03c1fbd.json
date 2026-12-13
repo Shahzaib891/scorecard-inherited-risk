@@ -1,0 +1,36 @@
+{
+ "data": {
+  "info": {
+   "classifiers": [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: English",
+    "Operating System :: POSIX",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: 3.9",
+    "Topic :: Software Development :: Internationalization",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Localization",
+    "Topic :: Terminals",
+    "Typing :: Typed"
+   ],
+   "name": "wcwidth",
+   "version": "0.9.6"
+  }
+ },
+ "fetched_at": "2026-12-13T10:34:33+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://pypi.org/pypi/wcwidth/0.9.6/json"
+ },
+ "status": 200
+}

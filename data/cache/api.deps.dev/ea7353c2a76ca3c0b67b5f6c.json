@@ -1,0 +1,25 @@
+{
+ "data": {
+  "edges": [],
+  "error": "",
+  "nodes": [
+   {
+    "bundled": false,
+    "errors": [],
+    "relation": "SELF",
+    "versionKey": {
+     "name": "numpy",
+     "system": "PYPI",
+     "version": "2.5.5"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:19+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/numpy/versions/2.5.5:dependencies"
+ },
+ "status": 200
+}

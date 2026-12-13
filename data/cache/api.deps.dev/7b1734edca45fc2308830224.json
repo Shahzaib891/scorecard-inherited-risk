@@ -1,0 +1,32 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [],
+  "links": [],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "uuid-utils",
+   "system": "PYPI",
+   "version": "0.15.0a2"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:31+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/uuid-utils/versions/0.15.0a2"
+ },
+ "status": 200
+}

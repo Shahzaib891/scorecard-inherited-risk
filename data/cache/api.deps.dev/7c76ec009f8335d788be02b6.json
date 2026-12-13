@@ -1,0 +1,40 @@
+{
+ "data": {
+  "advisoryKeys": [
+   {
+    "id": "GHSA-7mj9-2mp8-4m2p"
+   },
+   {
+    "id": "PYSEC-2026-3844"
+   }
+  ],
+  "attestations": [],
+  "deprecatedReason": "",
+  "isDefault": false,
+  "isDeprecated": false,
+  "licenses": [],
+  "links": [],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-05-11T09:18:47Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "httpcore2",
+   "system": "PYPI",
+   "version": "0.0.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:40:54+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/httpcore2/versions/0.0.0"
+ },
+ "status": 200
+}

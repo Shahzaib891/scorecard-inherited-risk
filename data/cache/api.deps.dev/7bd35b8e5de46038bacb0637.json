@@ -1,0 +1,127 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "aiosignal",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-11-11T15:48:52Z",
+    "versionKey": {
+     "name": "aiosignal",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-08-29T17:48:45Z",
+    "versionKey": {
+     "name": "aiosignal",
+     "system": "PYPI",
+     "version": "1.0.0a0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-10-13T15:51:50Z",
+    "versionKey": {
+     "name": "aiosignal",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-27T08:20:35Z",
+    "versionKey": {
+     "name": "aiosignal",
+     "system": "PYPI",
+     "version": "1.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-11-27T08:41:56Z",
+    "versionKey": {
+     "name": "aiosignal",
+     "system": "PYPI",
+     "version": "1.1.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-16T15:59:22Z",
+    "versionKey": {
+     "name": "aiosignal",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-16T15:24:09Z",
+    "versionKey": {
+     "name": "aiosignal",
+     "system": "PYPI",
+     "version": "1.2.0a0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-11-08T16:03:57Z",
+    "versionKey": {
+     "name": "aiosignal",
+     "system": "PYPI",
+     "version": "1.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-12-13T17:10:38Z",
+    "versionKey": {
+     "name": "aiosignal",
+     "system": "PYPI",
+     "version": "1.3.2"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2025-07-03T22:54:42Z",
+    "versionKey": {
+     "name": "aiosignal",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:23+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/aiosignal"
+ },
+ "status": 200
+}

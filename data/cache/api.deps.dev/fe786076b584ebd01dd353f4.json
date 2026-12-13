@@ -1,0 +1,245 @@
+{
+ "data": {
+  "description": "The official CLI and Python client for the Hugging Face Hub.",
+  "forksCount": 1391,
+  "homepage": "https://huggingface.co/docs/huggingface_hub",
+  "license": "Apache-2.0",
+  "openIssuesCount": 145,
+  "projectKey": {
+   "id": "github.com/huggingface/huggingface_hub"
+  },
+  "scorecard": {
+   "checks": [
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project requires human code review before pull requests (aka merge requests) are merged.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#code-review"
+     },
+     "name": "Code-Review",
+     "reason": "Found 14/20 approved changesets -- score normalized to 7",
+     "score": 7
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project is \"actively maintained\".",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#maintained"
+     },
+     "name": "Maintained",
+     "reason": "30 commit(s) and 17 issue activity found in the last 90 days -- score normalized to 10",
+     "score": 10
+    },
+    {
+     "details": [
+      "Info: security policy file detected: SECURITY.md:1",
+      "Info: Found linked content: SECURITY.md:1",
+      "Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1",
+      "Info: Found text in security policy: SECURITY.md:1"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has published a security policy.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#security-policy"
+     },
+     "name": "Security-Policy",
+     "reason": "security policy file detected",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#cii-best-practices"
+     },
+     "name": "CII-Best-Practices",
+     "reason": "no effort to earn an OpenSSF best practices badge detected",
+     "score": 0
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project has generated executable (binary) artifacts in the source repository.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#binary-artifacts"
+     },
+     "name": "Binary-Artifacts",
+     "reason": "no binaries found in the repo",
+     "score": 10
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project's GitHub Action workflows avoid dangerous patterns.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#dangerous-workflow"
+     },
+     "name": "Dangerous-Workflow",
+     "reason": "no dangerous workflow patterns detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yml:957",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yml:350",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yml:826",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yml:1041",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yml:1136",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yml:66",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/release.yml:295",
+      "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/release.yml:410",
+      "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/release.yml:591",
+      "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/release.yml:726",
+      "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/style-bot-action.yml:67",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/style-bot-action.yml:68",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/style-bot-action.yml:248",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/sync-hf-cli-skill.yml:14",
+      "Info: jobLevel 'contents' permission set to 'read': .github/workflows/update-hardware-flavors.yaml:19",
+      "Warn: no topLevel permission defined: .github/workflows/build_documentation.yaml:1",
+      "Warn: no topLevel permission defined: .github/workflows/build_pr_documentation.yaml:1",
+      "Warn: no topLevel permission defined: .github/workflows/build_repocard_examples.yaml:1",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/check-installers.yml:17",
+      "Warn: no topLevel permission defined: .github/workflows/model_card_consistency_reminder.yml:1",
+      "Warn: no topLevel permission defined: .github/workflows/python-quality.yml:1",
+      "Warn: no topLevel permission defined: .github/workflows/python-tests.yml:1",
+      "Info: found token with 'none' permissions: .github/workflows/release.yml:1",
+      "Warn: no topLevel permission defined: .github/workflows/style-bot-action.yml:1",
+      "Warn: topLevel 'contents' permission set to 'write': .github/workflows/style-bot.yml:8",
+      "Warn: no topLevel permission defined: .github/workflows/sync-hf-cli-skill.yml:1",
+      "Warn: no topLevel permission defined: .github/workflows/trufflehog.yml:1",
+      "Info: topLevel 'contents' permission set to 'read': .github/workflows/update-hardware-flavors.yaml:9",
+      "Warn: no topLevel permission defined: .github/workflows/update-inference-types.yaml:1",
+      "Warn: no topLevel permission defined: .github/workflows/upload_pr_documentation.yaml:1"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project's workflows follow the principle of least privilege.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#token-permissions"
+     },
+     "name": "Token-Permissions",
+     "reason": "detected GitHub workflow tokens with excessive permissions",
+     "score": 0
+    },
+    {
+     "details": [
+      "Warn: pipCommand not pinned by hash: .github/workflows/build_repocard_examples.yaml:25",
+      "Warn: pipCommand not pinned by hash: .github/workflows/build_repocard_examples.yaml:26",
+      "Warn: pipCommand not pinned by hash: .github/workflows/build_repocard_examples.yaml:27",
+      "Warn: pipCommand not pinned by hash: .github/workflows/python-quality.yml:33",
+      "Warn: pipCommand not pinned by hash: .github/workflows/python-tests.yml:27",
+      "Warn: pipCommand not pinned by hash: .github/workflows/release.yml:608",
+      "Warn: downloadThenRun not pinned by hash: .github/workflows/release.yml:611",
+      "Warn: pipCommand not pinned by hash: .github/workflows/release.yml:743",
+      "Warn: pipCommand not pinned by hash: .github/workflows/release.yml:1058",
+      "Warn: pipCommand not pinned by hash: .github/workflows/release.yml:367",
+      "Warn: pipCommand not pinned by hash: .github/workflows/release.yml:841",
+      "Warn: pipCommand not pinned by hash: .github/workflows/release.yml:312",
+      "Warn: pipCommand not pinned by hash: .github/workflows/release.yml:456",
+      "Warn: downloadThenRun not pinned by hash: .github/workflows/release.yml:460",
+      "Warn: pipCommand not pinned by hash: .github/workflows/release.yml:529",
+      "Warn: pipCommand not pinned by hash: .github/workflows/style-bot-action.yml:192",
+      "Warn: pipCommand not pinned by hash: .github/workflows/style-bot-action.yml:193",
+      "Warn: pipCommand not pinned by hash: .github/workflows/sync-hf-cli-skill.yml:26",
+      "Warn: pipCommand not pinned by hash: .github/workflows/update-hardware-flavors.yaml:30",
+      "Warn: pipCommand not pinned by hash: .github/workflows/update-inference-types.yaml:27",
+      "Info:  59 out of  59 GitHub-owned GitHubAction dependencies pinned",
+      "Info:  15 out of  15 third-party GitHubAction dependencies pinned",
+      "Info:   0 out of  18 pipCommand dependencies pinned",
+      "Info:   0 out of   2 downloadThenRun dependencies pinned"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has declared and pinned the dependencies of its build process.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#pinned-dependencies"
+     },
+     "name": "Pinned-Dependencies",
+     "reason": "dependency not pinned by hash detected -- score normalized to 5",
+     "score": 5
+    },
+    {
+     "details": [
+      "Info: project has a license file: LICENSE:0",
+      "Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project has defined a license.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#license"
+     },
+     "name": "License",
+     "reason": "license file detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: no fuzzer integrations found"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses fuzzing.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#fuzzing"
+     },
+     "name": "Fuzzing",
+     "reason": "project is not fuzzed",
+     "score": 0
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the default and release branches are protected with GitHub's branch protection settings.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#branch-protection"
+     },
+     "name": "Branch-Protection",
+     "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+     "score": -1
+    },
+    {
+     "details": [],
+     "documentation": {
+      "shortDescription": "Determines if the project cryptographically signs release artifacts.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#signed-releases"
+     },
+     "name": "Signed-Releases",
+     "reason": "no releases found",
+     "score": -1
+    },
+    {
+     "details": [
+      "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release.yml:293"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#packaging"
+     },
+     "name": "Packaging",
+     "reason": "packaging workflow detected",
+     "score": 10
+    },
+    {
+     "details": [
+      "Warn: 20 commits out of 29 are checked with a SAST tool"
+     ],
+     "documentation": {
+      "shortDescription": "Determines if the project uses static code analysis.",
+      "url": "https://github.com/ossf/scorecard/blob/d1fab88f54636ff366076edfc5c239f97b3c8e66/docs/checks.md#sast"
+     },
+     "name": "SAST",
+     "reason": "SAST tool is not run on all commits -- score normalized to 6",
+     "score": 6
+    }
+   ],
+   "date": "2026-08-24T00:00:00Z",
+   "metadata": [],
+   "overallScore": 6.9,
+   "repository": {
+    "commit": "7732b2fbe2540b788bde6413f99dcf842e004dea",
+    "name": "github.com/huggingface/huggingface_hub"
+   },
+   "scorecard": {
+    "commit": "d1fab88f54636ff366076edfc5c239f97b3c8e66",
+    "version": "v5.5.1-0.20260815060127-d1fab88f5463"
+   }
+  },
+  "starsCount": 4116
+ },
+ "fetched_at": "2026-12-13T10:35:40+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/projects/github.com%2Fhuggingface%2Fhuggingface_hub"
+ },
+ "status": 200
+}

@@ -1,0 +1,611 @@
+{
+ "data": {
+  "packageKey": {
+   "name": "pytest-cov",
+   "system": "PYPI"
+  },
+  "versions": [
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-05-03T15:20:14Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "0.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-05-06T12:11:49Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "0.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-05-13T13:07:36Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "0.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-05-25T11:23:52Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "0.13.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-05-25T11:58:39Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "0.14.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-07-05T14:28:26Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "0.15.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-04-25T03:43:13Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "0.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-04-27T15:31:46Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "0.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-04-29T10:28:05Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "0.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-04-29T11:24:06Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "0.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-08-02T15:15:20Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "1.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-08-03T13:09:46Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "1.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-08-08T09:50:47Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "1.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2010-09-23T14:08:17Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "1.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-03-27T12:35:11Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "1.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2011-07-25T12:26:32Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "1.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2012-05-12T02:03:21Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "1.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-06-12T18:24:08Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "1.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-08-22T20:32:46Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "1.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2014-11-06T21:41:21Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "1.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-07-28T16:53:21Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-08-23T14:49:34Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-06-12T13:47:02Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.10.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-08-14T17:21:19Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.10.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-18T07:32:36Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.11.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-01-20T10:46:34Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.11.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-05-14T11:32:50Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.12.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-06-01T17:24:42Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.12.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2015-10-04T13:36:01Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-01-30T09:04:41Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-07-05T19:55:15Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-08-07T20:10:49Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.3.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2016-10-10T19:32:03Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.4.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-09T20:19:17Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.5.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2017-05-11T22:07:23Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.5.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2018-09-03T23:20:57Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.6.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-01-07T00:56:05Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.6.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-03T08:23:35Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.7.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-05-03T08:27:07Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.7.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-04T15:02:01Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.8.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2019-10-05T15:02:28Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.8.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2020-05-22T17:13:31Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "2.9.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2021-10-04T01:48:57Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "3.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2022-09-28T18:39:21Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "4.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2023-05-24T18:44:54Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "4.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-03-24T20:16:32Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "5.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2024-10-29T20:13:33Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "6.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-01T10:58:03Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "6.1.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-04-05T14:07:49Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "6.1.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-11T21:55:00Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "6.2.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-06-12T10:47:45Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "6.2.1"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-06T15:40:12Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "6.3.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": false,
+    "isDeprecated": false,
+    "publishedAt": "2025-09-09T10:57:00Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "7.0.0"
+    }
+   },
+   {
+    "deprecatedReason": "",
+    "isDefault": true,
+    "isDeprecated": false,
+    "publishedAt": "2026-03-21T20:11:14Z",
+    "versionKey": {
+     "name": "pytest-cov",
+     "system": "PYPI",
+     "version": "7.1.0"
+    }
+   }
+  ]
+ },
+ "fetched_at": "2026-12-13T10:34:38+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/pytest-cov"
+ },
+ "status": 200
+}

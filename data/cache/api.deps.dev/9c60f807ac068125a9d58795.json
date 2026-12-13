@@ -1,0 +1,82 @@
+{
+ "data": {
+  "advisoryKeys": [],
+  "attestations": [
+   {
+    "commit": "f29cd28d8ed7642cafb1d18daf5aa41be6a5c0aa",
+    "sourceRepository": "https://github.com/python/typing_extensions",
+    "type": "https://docs.pypi.org/attestations/publish/v1",
+    "url": "https://pypi.org/integrity/typing-extensions/4.16.0/typing_extensions-4.16.0-py3-none-any.whl/provenance",
+    "verified": true
+   }
+  ],
+  "deprecatedReason": "",
+  "isDefault": true,
+  "isDeprecated": false,
+  "licenses": [
+   "PSF-2.0"
+  ],
+  "links": [
+   {
+    "label": "ISSUE_TRACKER",
+    "url": "https://github.com/python/typing_extensions/issues"
+   },
+   {
+    "label": "DOCUMENTATION",
+    "url": "https://typing-extensions.readthedocs.io/"
+   },
+   {
+    "label": "SOURCE_REPO",
+    "url": "https://github.com/python/typing_extensions"
+   },
+   {
+    "label": "ATTESTATION",
+    "url": "https://pypi.org/integrity/typing-extensions/4.16.0/typing_extensions-4.16.0-py3-none-any.whl/provenance"
+   }
+  ],
+  "projectStatus": {
+   "reason": "",
+   "status": "active"
+  },
+  "publishedAt": "2026-07-02T08:40:04Z",
+  "registries": [
+   "https://pypi.org/simple"
+  ],
+  "relatedProjects": [
+   {
+    "projectKey": {
+     "id": "github.com/python/typing_extensions"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "ISSUE_TRACKER"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/python/typing_extensions"
+    },
+    "relationProvenance": "UNVERIFIED_METADATA",
+    "relationType": "SOURCE_REPO"
+   },
+   {
+    "projectKey": {
+     "id": "github.com/python/typing_extensions"
+    },
+    "relationProvenance": "PYPI_PUBLISH_ATTESTATION",
+    "relationType": "SOURCE_REPO"
+   }
+  ],
+  "slsaProvenances": [],
+  "versionKey": {
+   "name": "typing-extensions",
+   "system": "PYPI",
+   "version": "4.16.0"
+  }
+ },
+ "fetched_at": "2026-12-13T10:35:20+00:00",
+ "request": {
+  "body": null,
+  "method": "GET",
+  "url": "https://api.deps.dev/v3/systems/pypi/packages/typing-extensions/versions/4.16.0"
+ },
+ "status": 200
+}

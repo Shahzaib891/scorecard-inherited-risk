@@ -21,7 +21,7 @@ class _FakeSession:
         self.calls = 0
         self._responses = list(responses)
 
-    def request(self, method, url, json=None, timeout=None):
+    def request(self, method, url, json=None, headers=None, timeout=None):
         self.calls += 1
         return self._responses.pop(0)
 

@@ -12,10 +12,12 @@ from packaging.specifiers import InvalidSpecifier, SpecifierSet
 from packaging.version import InvalidVersion, Version
 
 from . import config
+from .activity import collect_activity
 from .collect import fetch_repo_mapping, package_url
 from .http_client import CachedClient, parallel_map
 from .models import (
     SEVERITY_ORDER,
+    ActivitySignals,
     Dataset,
     PackageGraph,
     RepoMapping,
@@ -371,9 +373,21 @@ def enrich(
     coverage["recovered_via_former_name"] = len(recovered)
     coverage["scored_total"] = sum(1 for r in repo_ids if scorecards[r])
 
+    activity = fetch_activity(client, graphs, repos, scorecards)
+    latest_versions = {(a.dependency, a.latest_version) for a in activity.values()
+                       if a.latest_version}
+
     floors = compute_floors(client, graphs)
     floor_versions = {(dep, floor) for (_, dep), floor in floors.items()}
-    vulnerabilities = fetch_vulnerabilities(client, sorted(set(repos) | floor_versions))
+    vulnerabilities = fetch_vulnerabilities(
+        client, sorted(set(repos) | floor_versions | latest_versions)
+    )
+    activity = {
+        name: replace(signals, latest_release_advisories=len(
+            vulnerabilities.get((name, signals.latest_version), [])
+        )) if signals.latest_version else signals
+        for name, signals in activity.items()
+    }
     return Dataset(
         graphs=graphs,
         repos=repos,
@@ -381,4 +395,26 @@ def enrich(
         vulnerabilities=vulnerabilities,
         scorecard_coverage=coverage,
         floors=floors,
+        activity=activity,
     )
+
+
+def fetch_activity(
+    client: CachedClient,
+    graphs: list[PackageGraph],
+    repos: dict[tuple[str, str], RepoMapping],
+    scorecards: dict[str, ScorecardResult | None],
+) -> dict[str, ActivitySignals]:
+    """Collect maintenance signals for every dependency whose repository has Maintained = 0."""
+    targets: dict[str, str] = {}
+    for graph in graphs:
+        for dep in graph.dependencies:
+            repo_id = repos.get((dep.name, dep.version), RepoMapping(None)).repo_id
+            card = scorecards.get(repo_id) if repo_id else None
+            if card and card.checks.get("Maintained") == 0:
+                targets[dep.name] = repo_id
+    log.info("Collecting maintenance signals for %d dependencies with Maintained = 0",
+             len(targets))
+    names = sorted(targets)
+    results = [collect_activity(client, name, targets[name]) for name in names]
+    return dict(zip(names, results))

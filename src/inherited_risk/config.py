@@ -18,6 +18,7 @@ RESULTS_DIR = PROJECT_ROOT / "results"
 DEPSDEV_API = "https://api.deps.dev/v3"
 SCORECARD_API = "https://api.securityscorecards.dev"
 OSV_API = "https://api.osv.dev/v1"
+PYPISTATS_API = "https://pypistats.org/api"
 PYPI_API = "https://pypi.org/pypi"
 GITHUB_API = "https://api.github.com"
 TOP_PYPI_URL = "https://hugovk.dev/top-pypi-packages/top-pypi-packages.min.json"
@@ -30,7 +31,13 @@ RATE_LIMIT_SECONDS = {
     "pypi.org": 0.1,
     "hugovk.dev": 0.5,
     "api.github.com": 1.0,
+    # Unauthenticated GitHub search allows 10 requests per minute.
+    "api.github.com/search": 6.5,
+    "pypistats.org": 1.0,
 }
+# Optional: a GitHub token raises GitHub's rate limits. It is sent only to
+# api.github.com and never written to the cache.
+GITHUB_TOKEN_ENV = "GITHUB_TOKEN"
 # Older releases checked per package when looking for a former repository name.
 RENAME_PROBE_VERSIONS = 6
 MAX_RETRIES = 5
@@ -89,6 +96,31 @@ class Thresholds:
     sensitivity_low: tuple[float, ...] = (3.0, 4.0, 5.0)
 
 
+@dataclass(frozen=True)
+class MaintenanceRule:
+    """Rule that separates "finished" from "abandoned" when Maintained scores 0.
+
+    Scorecard's Maintained check only looks at the last 90 days, so a small,
+    complete library and an abandoned one look identical to it. The rule below
+    uses longer-term public signals instead. It is deliberately conservative:
+    a dependency is called "likely stable/finished" only when every condition
+    holds and no warning sign is present; missing data leads to "unclear".
+    """
+
+    # Warning signs, any one of which makes the dependency "likely abandoned":
+    # the repository is archived, the package declares "Development Status ::
+    # 7 - Inactive", its newest release has public advisories, or there has been
+    # no commit for this long while most issues stay open.
+    abandoned_after_days_without_commit: int = 730
+    abandoned_open_issue_share: float = 0.5
+    # Conditions that must all hold for "likely stable/finished".
+    stable_min_history_years: float = 3.0
+    stable_min_releases: int = 10
+    stable_max_days_since_activity: int = 730
+    stable_max_open_issue_share: float = 0.5
+    stable_max_download_decline: float = 0.25
+
+
 # Rough effort a maintainer needs to move a failing check, used to report
 # "where help is needed" rather than who is at fault. These are the author's
 # estimates from the Scorecard check documentation, not official values.
@@ -121,4 +153,5 @@ class Settings:
 
     sampling: SamplingRule = field(default_factory=SamplingRule)
     thresholds: Thresholds = field(default_factory=Thresholds)
+    maintenance: MaintenanceRule = field(default_factory=MaintenanceRule)
     offline: bool = False

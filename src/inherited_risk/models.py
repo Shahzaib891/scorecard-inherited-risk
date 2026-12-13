@@ -77,6 +77,33 @@ class Vulnerability:
     published: str
 
 
+@dataclass(frozen=True)
+class ActivitySignals:
+    """Public maintenance signals for a dependency whose repository scores 0 on Maintained.
+
+    Every field is optional because each comes from a different public API;
+    a missing value is kept as None rather than guessed. Ages are measured
+    from ``as_of``, the date the signals were collected, so a cached rerun
+    gives the same answer.
+    """
+
+    dependency: str
+    repo_id: str
+    as_of: str
+    latest_version: str | None = None
+    first_release: str | None = None
+    last_release: str | None = None
+    release_count: int | None = None
+    last_commit: str | None = None
+    archived: bool | None = None
+    open_issues: int | None = None
+    closed_issues: int | None = None
+    inactive_classifier: bool | None = None
+    latest_release_advisories: int | None = None
+    downloads_recent_90d: int | None = None
+    downloads_prior_90d: int | None = None
+
+
 @dataclass
 class PackageGraph:
     """The resolved dependency graph of one sampled package."""
@@ -97,3 +124,5 @@ class Dataset:
     scorecard_coverage: dict[str, object]
     # (sampled package, dependency) -> lowest version the declared ranges allow.
     floors: dict[tuple[str, str], str] = field(default_factory=dict)
+    # Dependency name -> maintenance signals, collected for Maintained = 0 only.
+    activity: dict[str, ActivitySignals] = field(default_factory=dict)

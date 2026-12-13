@@ -10,6 +10,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import os
 import random
 import threading
 import time
@@ -55,12 +56,20 @@ class _HostRateLimiter:
         self._next_slot: dict[str, float] = {}
         self._lock = threading.Lock()
 
-    def wait(self, host: str) -> None:
-        interval = self._intervals.get(host, 0.2)
+    def key_for(self, url: str) -> str:
+        """The most specific configured ``host`` or ``host/path-prefix`` for ``url``."""
+        parsed = urlparse(url)
+        host = parsed.hostname or ""
+        target = host + parsed.path
+        prefixed = [k for k in self._intervals if "/" in k and target.startswith(k)]
+        return max(prefixed, key=len) if prefixed else host
+
+    def wait(self, key: str) -> None:
+        interval = self._intervals.get(key, 0.2)
         with self._lock:
             now = time.monotonic()
-            slot = max(now, self._next_slot.get(host, now))
-            self._next_slot[host] = slot + interval
+            slot = max(now, self._next_slot.get(key, now))
+            self._next_slot[key] = slot + interval
         delay = slot - time.monotonic()
         if delay > 0:
             time.sleep(delay)
@@ -138,13 +147,15 @@ class CachedClient:
     def _fetch_with_retries(
         self, method: str, url: str, body: dict[str, Any] | None
     ) -> tuple[int, Any]:
-        host = urlparse(url).hostname or ""
+        limit_key = self._limiter.key_for(url)
+        headers = self._auth_headers(url)
         for attempt in range(1, config.MAX_RETRIES + 1):
-            self._limiter.wait(host)
+            self._limiter.wait(limit_key)
             try:
                 self.network_calls += 1
                 response = self._session.request(
-                    method, url, json=body, timeout=config.REQUEST_TIMEOUT_SECONDS
+                    method, url, json=body, headers=headers,
+                    timeout=config.REQUEST_TIMEOUT_SECONDS,
                 )
             except (requests.ConnectionError, requests.Timeout) as exc:
                 reason = f"{type(exc).__name__}"
@@ -155,10 +166,13 @@ class CachedClient:
                 if response.status_code == 404:
                     log.debug("404 for %s", url)
                     return 404, None
-                if response.status_code not in RETRYABLE_STATUS:
+                rate_limited = _is_github_rate_limit(response)
+                if response.status_code not in RETRYABLE_STATUS and not rate_limited:
                     response.raise_for_status()
                 reason = f"HTTP {response.status_code}"
                 retry_after = _parse_retry_after(response.headers.get("Retry-After"))
+                if rate_limited and retry_after is None:
+                    retry_after = _seconds_until_reset(response.headers.get("X-RateLimit-Reset"))
 
             if attempt == config.MAX_RETRIES:
                 raise RuntimeError(f"Giving up on {method} {url} after {attempt} attempts ({reason})")
@@ -166,6 +180,27 @@ class CachedClient:
             log.warning("%s for %s; retry %d in %.1fs", reason, url, attempt, delay)
             time.sleep(delay)
         raise AssertionError("unreachable")
+
+    @staticmethod
+    def _auth_headers(url: str) -> dict[str, str]:
+        """Bearer token for api.github.com when GITHUB_TOKEN is set; nothing otherwise."""
+        token = os.environ.get(config.GITHUB_TOKEN_ENV)
+        if token and urlparse(url).hostname == "api.github.com":
+            return {"Authorization": f"Bearer {token}"}
+        return {}
+
+
+def _is_github_rate_limit(response: requests.Response) -> bool:
+    """GitHub signals an exhausted rate limit with 403 and zero remaining requests."""
+    return response.status_code == 403 and response.headers.get("X-RateLimit-Remaining") == "0"
+
+
+def _seconds_until_reset(value: str | None) -> float | None:
+    """Wait until GitHub's X-RateLimit-Reset epoch time, capped at 60 seconds."""
+    try:
+        return min(max(float(value) - time.time(), 0.0) + 1.0, 60.0) if value else None
+    except ValueError:
+        return None
 
 
 def _backoff(attempt: int) -> float:

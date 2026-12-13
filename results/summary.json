@@ -1,7 +1,7 @@
 {
   "run": {
     "tool_version": "0.1.0",
-    "generated_at": "2026-12-13T13:45:27+00:00",
+    "generated_at": "2026-12-13T15:09:14+00:00",
     "data_collected_from": "2026-12-13T10:33:36+00:00",
     "data_collected_to": "2026-12-13T13:06:38+00:00",
     "sample_rule": {
@@ -41,6 +41,7 @@
     },
     "sample_selected_at": "2026-12-13T10:33:18+00:00",
     "sample_size": 20,
+    "resolver_mode": "auto",
     "network_calls": 0,
     "cache_hits": 637
   },
@@ -833,6 +834,12 @@
       4.0,
       5.0
     ]
+  },
+  "graph_resolvers": {
+    "packages": {
+      "deps.dev": 20
+    },
+    "without_graph": []
   },
   "maintained_zero_review": {
     "rule": {

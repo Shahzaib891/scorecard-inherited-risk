@@ -209,6 +209,10 @@ streamlit run dashboard.py              # open the dashboard at http://localhost
 - **Regenerate the SBOMs.** `.\scripts\generate_sboms.ps1` needs Syft
   (`winget install Anchore.Syft`). `python -m inherited_risk compare-sboms` then
   compares them with the deps.dev graphs.
+- **Choose the resolver.** `--resolver auto` is the default: deps.dev, with a
+  Syft-scanned install when deps.dev has no graph. `--resolver syft` resolves
+  every package by installing it. `--resolver deps.dev` never installs anything.
+  The Syft modes need Syft on `PATH`.
 - **Refresh the screenshots.** `python scripts/take_screenshots.py` needs
   `pip install playwright` and `python -m playwright install chromium`.
 - **Optional: `GITHUB_TOKEN`.** Setting it raises GitHub's API rate limit for a
@@ -222,8 +226,8 @@ Outputs in `results/`:
 
 | File | One row per |
 |---|---|
-| `packages.csv` | sampled package: score, tier, counts of flagged and unscored dependencies |
-| `dependencies.csv` | package → dependency link: depth, path, repository, score, failing checks, version range, Maintained review |
+| `packages.csv` | sampled package: score, tier, counts of flagged and unscored dependencies, resolver |
+| `dependencies.csv` | package → dependency link: depth, path, resolver, repository, score, failing checks, version range, Maintained review |
 | `findings.csv` | explained reason a dependency is flagged, in plain English |
 | `summary.json` | answers to Q1-Q3, missing-data shares, sensitivity tables, Maintained review, run metadata |
 | `sbom_comparison.csv` / `.json` | dependency in an SBOM or a deps.dev graph, with its match status |
@@ -234,7 +238,8 @@ Outputs in `results/`:
    their own Trove classifiers. Packages without dependencies are excluded, and
    the first 4 per domain are pinned to the deps.dev default version.
 2. **Collect.** deps.dev gives the resolved dependency graph (depth and shortest
-   path for every node) and the source repository of every package version.
+   path for every node) and the source repository of every package version. When
+   deps.dev has no graph, a Syft scan of a real install replaces it.
 3. **Enrich.**
    - Scorecard results come from both the Scorecard API and deps.dev, with
      coverage measured and the source recorded per row.
@@ -253,6 +258,33 @@ Outputs in `results/`:
 Every choice, with its trade-offs, related work and the questions I would like
 to discuss with mentors, is in **[DESIGN.md](DESIGN.md)**.
 
+## deps.dev graph deprecation
+
+**What changes.** From 2026-12-14, deps.dev stops computing dependency graphs for
+newly published npm, PyPI, Cargo and Maven versions
+([google/deps.dev#427](https://github.com/google/deps.dev/issues/427)). Existing
+graphs stay on the API until 2027-05-20, and in the BigQuery dataset
+indefinitely. Direct requirements, metadata, repository links, Scorecard results
+and advisories continue.
+
+**Why the results here are unaffected.** The sample is pinned to versions chosen
+on 2026-12-13, all with graphs computed before the cut-off. Every response is
+cached in `data/cache/`, and `run --offline` reproduces every published number
+without the API. CI checks this on every push.
+
+**Migration path.**
+
+- **Now:** `--resolver auto` (the default) falls back to a real install when
+  deps.dev has no graph. It installs the package in a throwaway venv (wheels
+  only), scans it with Syft, and saves a small record in `data/resolved/` so
+  offline runs reproduce it. Every row records which resolver produced it.
+- **Tested:** on pytest 9.2.0 the fallback matches deps.dev's versions and
+  requirement strings, and also finds the Windows-only `colorama`.
+- **Mentorship:** Syft SBOMs of real installs become the primary input, fed into
+  GUAC, with deps.dev's BigQuery dataset for historical graphs.
+
+[DESIGN.md](DESIGN.md#depsdev-graph-deprecation) has the details and limits.
+
 ## Limitations
 
 - **Small sample.** 20 packages, 4 per domain, and only 7 well-scored. The
@@ -270,8 +302,10 @@ to discuss with mentors, is in **[DESIGN.md](DESIGN.md)**.
 - **The Maintained review is a heuristic.** I wrote it after seeing the data, and
   its thresholds are my own. Its sensitivity is published, and it says "likely",
   not "certain".
-- **Syft is a cross-check only, and GUAC is not used yet.** Both are the planned
-  next step; DESIGN.md explains why.
+- **Syft is a cross-check and a fallback, and GUAC is not used yet.** All 20
+  graphs in this run come from deps.dev. A Syft graph describes one platform and
+  Python version, so compare rows by their `resolver`. DESIGN.md explains the
+  plan.
 - Only **public** OSV advisories are reported. Fix-effort labels are my own
   estimates.
 
@@ -279,9 +313,15 @@ to discuss with mentors, is in **[DESIGN.md](DESIGN.md)**.
 
 These are aligned with the mentorship plan:
 
-1. **Tooling (weeks 1-4):** set up GUAC and make Syft SBOMs of real environments
-   the main input. Then ingest SBOMs, OSV and Scorecard into GUAC, replacing the
-   hand-written collect and enrich stages.
+1. **Tooling (weeks 1-4):**
+   - Make Syft SBOMs of real installs the primary input and ingest them into
+     GUAC.
+   - Attach OSV and Scorecard through GUAC's certifiers, replacing the
+     hand-written collect and enrich stages.
+   - Use deps.dev's BigQuery dataset for historical graphs (versions published
+     before 2026-12-14) and `GetRequirements` for declared ranges.
+
+   This follows the retirement of deps.dev's pre-computed graphs.
 2. **More ecosystems:** npm and Maven, where dependency graphs are deeper and
    depth limits start to matter.
 3. **Larger, fairer sample:** hundreds of packages, ranked or stratified by OpenSSF

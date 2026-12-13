@@ -439,6 +439,51 @@ before they are published.
 
 ---
 
+## Related work
+
+Two studies by Zahan, Williams and colleagues at NC State are the closest prior
+work. I checked the bibliographic details against arXiv and Crossref; the
+summaries below stay within what the papers' abstracts state.
+
+- N. Zahan, P. Kanakiya, B. Hambleton, S. Shohan and L. Williams,
+  "OpenSSF Scorecard: On the Path Toward Ecosystem-Wide Automated Security
+  Metrics," *IEEE Security & Privacy*, vol. 21, no. 6, pp. 76-88, Nov. 2023.
+  doi:[10.1109/MSEC.2023.3279773](https://doi.org/10.1109/MSEC.2023.3279773).
+  Preprint: [arXiv:2208.03412](https://arxiv.org/abs/2208.03412).
+  It evaluates how applicable the Scorecard tool is, and compares security
+  practices and gaps between the npm and PyPI ecosystems.
+- N. Zahan, S. Shohan, D. Harris and L. Williams, "Do Software Security Practices
+  Yield Fewer Vulnerabilities?," in *Proc. IEEE/ACM 45th Int. Conf. on Software
+  Engineering: Software Engineering in Practice (ICSE-SEIP)*, 2023, pp. 292-303.
+  doi:[10.1109/ICSE-SEIP58684.2023.00032](https://doi.org/10.1109/ICSE-SEIP58684.2023.00032).
+  Preprint: [arXiv:2210.14884](https://arxiv.org/abs/2210.14884).
+  It models the number of externally reported vulnerabilities of npm and PyPI
+  packages from their Scorecard check scores.
+  - Maintained, Code Review, Branch Protection and Security Policy came out as the
+    most important practices.
+  - The models explained little of the variation (R² of 9-12%).
+  - Reported vulnerabilities *rose* with the aggregate score.
+
+**How this PoC differs.** Both studies treat each package on its own: its
+Scorecard results are compared with its own ecosystem or its own vulnerabilities.
+This PoC asks a different question: what a package *inherits* from the
+packages it depends on, including transitive ones it never declares. It does that
+by:
+
+- joining Scorecard and OSV onto resolved dependency graphs, and recording depth
+  and path for every dependency;
+- measuring how often well-scored packages sit on top of weak or unscored ones
+  (Q2), and which weak dependencies are shared by many packages (Q3);
+- reporting unscored dependencies, renamed repositories and permissive version
+  ranges as their own categories, because an inherited view multiplies every
+  gap in coverage.
+
+The ICSE-SEIP result also bears on the `Maintained` discussion above. That study
+found Maintained among the most influential practices, yet the low R² and the
+rising vulnerability counts mean no single check score predicts outcomes well.
+That supports reporting `Maintained = 0` with its context (finished or
+abandoned) instead of as a verdict on its own.
+
 ## Why GUAC and Syft are not used yet
 
 Both are part of the mentorship plan (weeks 1-4 are tool setup). They were left

@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,10 +7,11 @@ name = "inherited-risk"
 version = "0.1.0"
 description = "Measure supply chain risk that PyPI packages inherit from their dependencies, using deps.dev, OpenSSF Scorecard and OSV."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Shahzaib Safdar" }]
 requires-python = ">=3.10"
-dependencies = ["requests>=2.31"]
+dependencies = ["requests>=2.31", "packaging>=23.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

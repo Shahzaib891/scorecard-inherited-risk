@@ -82,6 +82,13 @@ class CachedClient:
         self._limiter = _HostRateLimiter(config.RATE_LIMIT_SECONDS)
         self.network_calls = 0
         self.cache_hits = 0
+        self._fetch_times: list[str] = []
+
+    def collection_window(self) -> tuple[str | None, str | None]:
+        """Earliest and latest fetch time of every response used in this run."""
+        if not self._fetch_times:
+            return None, None
+        return min(self._fetch_times), max(self._fetch_times)
 
     def get(self, url: str, trim: Callable[[Any], Any] | None = None) -> CachedResponse:
         """GET ``url`` as JSON. ``trim`` reduces the payload before it is cached."""
@@ -108,6 +115,7 @@ class CachedClient:
         if path.exists():
             self.cache_hits += 1
             stored = json.loads(path.read_text(encoding="utf-8"))
+            self._fetch_times.append(stored["fetched_at"])
             return CachedResponse(stored["status"], stored["data"], stored["fetched_at"])
         if self.offline:
             raise OfflineCacheMiss(f"No cached response for {method} {url}")
@@ -124,6 +132,7 @@ class CachedClient:
             "data": data,
         }
         path.write_text(json.dumps(record, indent=1, sort_keys=True), encoding="utf-8")
+        self._fetch_times.append(fetched_at)
         return CachedResponse(status, data, fetched_at)
 
     def _fetch_with_retries(

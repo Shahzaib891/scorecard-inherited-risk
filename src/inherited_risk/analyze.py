@@ -14,12 +14,14 @@ from __future__ import annotations
 
 from collections import Counter, defaultdict
 from dataclasses import asdict, dataclass
+from datetime import date
 from statistics import median
 from typing import Any
 
 from . import config
 from .models import (
     SEVERITY_ORDER,
+    ActivitySignals,
     Dataset,
     RepoMapping,
     ResolvedDependency,
@@ -180,6 +182,114 @@ def assess_floor(
     )
 
 
+# --- Maintained = 0: finished or abandoned? ---------------------------------------
+
+MAINTENANCE_STABLE = "likely stable/finished"
+MAINTENANCE_ABANDONED = "likely abandoned"
+MAINTENANCE_UNCLEAR = "unclear"
+
+
+@dataclass(frozen=True)
+class MaintenanceAssessment:
+    """Outcome of the finished-vs-abandoned rule for one dependency."""
+
+    dependency: str
+    label: str
+    warning_signs: tuple[str, ...]
+    # (condition, met) where met is None when the data was not available.
+    stable_conditions: tuple[tuple[str, bool | None], ...]
+    explanation: str
+
+
+def _days_between(earlier: str, later: str) -> int:
+    return (date.fromisoformat(later[:10]) - date.fromisoformat(earlier[:10])).days
+
+
+def open_issue_share(signals: ActivitySignals) -> float | None:
+    if signals.open_issues is None or signals.closed_issues is None:
+        return None
+    total = signals.open_issues + signals.closed_issues
+    return signals.open_issues / total if total else 0.0
+
+
+def download_change(signals: ActivitySignals) -> float | None:
+    """Relative change of the last 90 days of downloads against the 90 before."""
+    if not signals.downloads_recent_90d or not signals.downloads_prior_90d:
+        return None
+    return signals.downloads_recent_90d / signals.downloads_prior_90d - 1
+
+
+def assess_maintenance(
+    signals: ActivitySignals, rule: config.MaintenanceRule
+) -> MaintenanceAssessment:
+    """Classify a Maintained = 0 dependency as likely finished, likely abandoned or unclear.
+
+    Any warning sign gives "likely abandoned". Otherwise every stable condition
+    must be met for "likely stable/finished"; a failed or unknown condition
+    gives "unclear", so missing data never makes a dependency look safer.
+    """
+    as_of = signals.as_of
+    share = open_issue_share(signals)
+    commit_age = _days_between(signals.last_commit, as_of) if signals.last_commit else None
+
+    warnings: list[str] = []
+    if signals.archived:
+        warnings.append("its repository is archived on GitHub")
+    if signals.inactive_classifier:
+        warnings.append("the package declares 'Development Status :: 7 - Inactive'")
+    if signals.latest_release_advisories:
+        warnings.append(f"its newest release {signals.latest_version} has"
+                        f" {signals.latest_release_advisories} public advisories")
+    if (commit_age is not None and commit_age > rule.abandoned_after_days_without_commit
+            and share is not None and share > rule.abandoned_open_issue_share):
+        warnings.append(f"no commit for {commit_age} days while {share:.0%} of issues are open")
+
+    history_years = (_days_between(signals.first_release, as_of) / 365.25
+                     if signals.first_release else None)
+    activity_dates = [d for d in (signals.last_release, signals.last_commit) if d]
+    last_activity = _days_between(max(activity_dates), as_of) if activity_dates else None
+    change = download_change(signals)
+
+    def check(known: bool, met: bool) -> bool | None:
+        return met if known else None
+
+    conditions = (
+        (f"at least {rule.stable_min_history_years:g} years and {rule.stable_min_releases}"
+         " releases of history",
+         check(history_years is not None and signals.release_count is not None,
+               (history_years or 0) >= rule.stable_min_history_years
+               and (signals.release_count or 0) >= rule.stable_min_releases)),
+        (f"a release or commit in the last {rule.stable_max_days_since_activity} days",
+         check(last_activity is not None,
+               (last_activity or 0) <= rule.stable_max_days_since_activity)),
+        (f"no more than {rule.stable_max_open_issue_share:.0%} of issues open",
+         check(share is not None, (share or 0) <= rule.stable_max_open_issue_share)),
+        (f"downloads not down by more than {rule.stable_max_download_decline:.0%}"
+         " (last 90 days vs the 90 before)",
+         check(change is not None, (change or 0) >= -rule.stable_max_download_decline)),
+    )
+
+    if warnings:
+        label = MAINTENANCE_ABANDONED
+        explanation = "Warning sign: " + "; ".join(warnings) + "."
+    elif all(met for _, met in conditions):
+        label = MAINTENANCE_STABLE
+        explanation = ("No warning signs, and every stability condition holds: "
+                       + "; ".join(c for c, _ in conditions) + ".")
+    else:
+        label = MAINTENANCE_UNCLEAR
+        failed = [c for c, met in conditions if met is False]
+        unknown = [c for c, met in conditions if met is None]
+        parts = []
+        if failed:
+            parts.append("not met: " + "; ".join(failed))
+        if unknown:
+            parts.append("no data for: " + "; ".join(unknown))
+        explanation = "No warning signs, but " + ", ".join(parts) + "."
+    return MaintenanceAssessment(signals.dependency, label, tuple(warnings), conditions,
+                                 explanation)
+
+
 # --- Analysis --------------------------------------------------------------------
 
 
@@ -195,11 +305,19 @@ def _share(part: int, whole: int) -> float | None:
     return round(part / whole, 3) if whole else None
 
 
-def analyze(dataset: Dataset, thresholds: config.Thresholds = config.Thresholds()) -> Analysis:
+def analyze(
+    dataset: Dataset,
+    thresholds: config.Thresholds = config.Thresholds(),
+    maintenance_rule: config.MaintenanceRule = config.MaintenanceRule(),
+) -> Analysis:
     """Build the per-package, per-dependency and finding tables plus summary metrics."""
     package_rows: list[dict[str, Any]] = []
     dependency_rows: list[dict[str, Any]] = []
     findings: list[Finding] = []
+    maintenance = {
+        name: assess_maintenance(signals, maintenance_rule)
+        for name, signals in dataset.activity.items()
+    }
 
     def scorecard_for(name: str, version: str) -> tuple[RepoMapping, ScorecardResult | None]:
         mapping = dataset.repos.get((name, version), RepoMapping(None))
@@ -245,6 +363,9 @@ def analyze(dataset: Dataset, thresholds: config.Thresholds = config.Thresholds(
                 "lowest_allowed_advisories": len(floor_vulns) if floor != dep.version else 0,
                 "risky": bool(kinds & set(RISK_KINDS)),
                 "risk_reasons": ";".join(k for k in RISK_KINDS if k in kinds),
+                "maintenance_assessment": (
+                    maintenance[dep.name].label if dep.name in maintenance else ""
+                ),
             })
         findings.extend(package_findings)
 
@@ -286,6 +407,9 @@ def analyze(dataset: Dataset, thresholds: config.Thresholds = config.Thresholds(
         })
 
     summary = _summarize(dataset, package_rows, dependency_rows, findings, thresholds)
+    summary["maintained_zero_review"] = _maintained_review(
+        dataset, package_rows, findings, maintenance, maintenance_rule
+    )
     return Analysis(package_rows, dependency_rows, findings, summary)
 
 
@@ -567,6 +691,82 @@ def _critical_check_sensitivity(
             "share_inherit_any_risk": _share(len(flagged), len(well)),
         })
     return rows
+
+
+def _maintained_review(
+    dataset: Dataset,
+    packages: list[dict[str, Any]],
+    findings: list[Finding],
+    maintenance: dict[str, MaintenanceAssessment],
+    rule: config.MaintenanceRule,
+) -> dict[str, Any]:
+    """Finished-vs-abandoned review of Maintained = 0 dependencies and its effect on Q2.
+
+    The adjusted headline keeps every other flag and drops a Maintained flag
+    only when the dependency is classified "likely stable/finished".
+    """
+    finished = {n for n, a in maintenance.items() if a.label == MAINTENANCE_STABLE}
+
+    def counts(f: Finding) -> bool:
+        if f.kind not in RISK_KINDS:
+            return False
+        return not (f.kind == KIND_CRITICAL_CHECK and f.detail == "Maintained"
+                    and f.dependency in finished)
+
+    still_flagged = {f.package for f in findings if counts(f)}
+
+    def block(rows: list[dict[str, Any]]) -> dict[str, Any]:
+        before = sum(r["inherits_risk"] for r in rows)
+        after = sum(r["package"] in still_flagged for r in rows)
+        return {
+            "packages": len(rows),
+            "inherit_any_risk": before,
+            "inherit_risk_if_finished_not_counted": after,
+            "share_before": _share(before, len(rows)),
+            "share_after": _share(after, len(rows)),
+        }
+
+    other_reasons: dict[str, set[str]] = defaultdict(set)
+    flagged_for: dict[str, set[str]] = defaultdict(set)
+    for f in findings:
+        if f.kind in RISK_KINDS and f.detail != "Maintained":
+            other_reasons[f.dependency].add(f.kind)
+        if f.kind == KIND_CRITICAL_CHECK and f.detail == "Maintained":
+            flagged_for[f.dependency].add(f.package)
+
+    rows = []
+    for name in sorted(maintenance):
+        assessment, signals = maintenance[name], dataset.activity[name]
+        rows.append({
+            "dependency": name,
+            "repo": signals.repo_id,
+            "assessment": assessment.label,
+            "explanation": assessment.explanation,
+            "warning_signs": list(assessment.warning_signs),
+            "stable_conditions": [
+                {"condition": c, "met": met} for c, met in assessment.stable_conditions
+            ],
+            "maintained_is_only_flag": not other_reasons[name],
+            "other_flags": sorted(other_reasons[name]),
+            "packages": sorted(flagged_for[name]),
+            "open_issue_share": _round(open_issue_share(signals)),
+            "download_change_90d": _round(download_change(signals)),
+            "signals": asdict(signals),
+        })
+    return {
+        "rule": asdict(rule),
+        "dependencies_reviewed": len(rows),
+        "assessments": dict(Counter(a.label for a in maintenance.values())),
+        "dependencies": rows,
+        "q2_adjusted": {
+            "well_scored": block([p for p in packages if p["tier"] == TIER_GOOD]),
+            "all_packages": block(packages),
+        },
+    }
+
+
+def _round(value: float | None) -> float | None:
+    return None if value is None else round(value, 3)
 
 
 def _scorecard_dates(dataset: Dataset) -> dict[str, Any]:

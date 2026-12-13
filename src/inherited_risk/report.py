@@ -60,11 +60,16 @@ def headline(analysis: Analysis) -> str:
     missing = analysis.summary["missing_data"]
     shared = analysis.summary["q3_shared_weak_points"][:3]
     gaps = analysis.summary["q1_common_check_gaps"][:3]
+    review = analysis.summary["maintained_zero_review"]
+    adjusted = review["q2_adjusted"]["well_scored"]
     lines = [
         f"Sample tiers: {q2['sample_tiers']}",
         f"Well-scored packages inheriting risk: {well['inherit_any_risk']}/{well['packages']}"
         f" (direct: {well['via_direct_dependency']}, transitive only:"
         f" {well['only_via_transitive']})",
+        f"Maintained = 0 review: {review['assessments']}; well-scored packages still"
+        f" inheriting risk if 'likely finished' is not counted:"
+        f" {adjusted['inherit_risk_if_finished_not_counted']}/{adjusted['packages']}",
         f"Unscored dependencies: {missing['unscored_unique_dependencies']}/"
         f"{missing['unique_dependencies']} ({missing['unscored_share_unique']})",
         "Most shared risky dependencies: "

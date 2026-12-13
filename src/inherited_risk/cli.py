@@ -35,7 +35,7 @@ def _run(client: CachedClient, settings: config.Settings) -> None:
 
     graphs, repos = collect(client, sample)
     dataset = enrich(client, graphs, repos)
-    analysis = analyze(dataset, settings.thresholds)
+    analysis = analyze(dataset, settings.thresholds, settings.maintenance)
 
     window = client.collection_window()
     metadata = {

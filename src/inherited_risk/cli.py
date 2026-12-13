@@ -27,14 +27,14 @@ def _select(client: CachedClient, settings: config.Settings) -> None:
     log.info("Wrote %d packages to %s", len(sample["packages"]), config.SAMPLE_FILE)
 
 
-def _run(client: CachedClient, settings: config.Settings) -> None:
+def _run(client: CachedClient, settings: config.Settings, resolver: str) -> None:
     if not config.SAMPLE_FILE.exists():
         log.info("No pinned sample found; selecting one first")
         _select(client, settings)
     sample_info = json.loads(config.SAMPLE_FILE.read_text(encoding="utf-8"))
     sample = load_sample()
 
-    graphs, repos = collect(client, sample)
+    graphs, repos = collect(client, sample, resolver)
     dataset = enrich(client, graphs, repos)
     analysis = analyze(dataset, settings.thresholds, settings.maintenance)
 
@@ -47,6 +47,7 @@ def _run(client: CachedClient, settings: config.Settings) -> None:
         "sample_rule": sample_info["rule"],
         "sample_selected_at": sample_info.get("selected_at"),
         "sample_size": len(sample),
+        "resolver_mode": resolver,
         "network_calls": client.network_calls,
         "cache_hits": client.cache_hits,
     }
@@ -65,6 +66,11 @@ def main(argv: list[str] | None = None) -> int:
                              " 'compare-sboms' compares data/sboms/ with deps.dev graphs")
     parser.add_argument("--offline", action="store_true",
                         help="use only cached responses; fail if one is missing")
+    parser.add_argument("--resolver", choices=["auto", "deps.dev", "syft"], default="auto",
+                        help="where dependency graphs come from: 'auto' uses deps.dev and"
+                             " falls back to a Syft-scanned install when deps.dev has no"
+                             " graph; 'syft' resolves every package by installing it;"
+                             " 'deps.dev' never installs anything (default: auto)")
     parser.add_argument("-v", "--verbose", action="store_true", help="debug logging")
     args = parser.parse_args(argv)
 
@@ -89,7 +95,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "select-sample":
             _select(client, settings)
         else:
-            _run(client, settings)
+            _run(client, settings, args.resolver)
     except OfflineCacheMiss as exc:
         log.error("%s. Run once without --offline to populate the cache.", exc)
         return 1

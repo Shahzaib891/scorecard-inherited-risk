@@ -106,11 +106,16 @@ class ActivitySignals:
 
 @dataclass
 class PackageGraph:
-    """The resolved dependency graph of one sampled package."""
+    """The resolved dependency graph of one sampled package.
+
+    ``resolver`` records where the graph came from: "deps.dev" (its
+    pre-computed graph) or "syft" (a real install read back with Syft).
+    """
 
     package: SampledPackage
     dependencies: list[ResolvedDependency]
     error: str | None = None
+    resolver: str = "deps.dev"
 
 
 @dataclass

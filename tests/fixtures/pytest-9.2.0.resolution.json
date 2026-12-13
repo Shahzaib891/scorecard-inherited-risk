@@ -1,0 +1,116 @@
+{
+ "package": "pytest",
+ "version": "9.2.0",
+ "resolver": "syft",
+ "generated_at": "2026-12-13T15:06:22+00:00",
+ "install_command": "pip install --only-binary=:all: pytest==9.2.0",
+ "syft_version": "1.57.2",
+ "python": "3.14.0",
+ "platform": "win32",
+ "environment": {
+  "implementation_name": "cpython",
+  "implementation_version": "3.14.0",
+  "os_name": "nt",
+  "platform_machine": "AMD64",
+  "platform_release": "11",
+  "platform_system": "Windows",
+  "platform_version": "10.0.26300",
+  "python_full_version": "3.14.0",
+  "platform_python_implementation": "CPython",
+  "python_version": "3.14",
+  "sys_platform": "win32"
+ },
+ "packages": [
+  {
+   "id": "c491ea84fdeeae72",
+   "name": "colorama",
+   "version": "0.4.6",
+   "requires_dist": []
+  },
+  {
+   "id": "92175ed88a76ba5b",
+   "name": "iniconfig",
+   "version": "2.3.1",
+   "requires_dist": []
+  },
+  {
+   "id": "f7517eb90da6f02b",
+   "name": "packaging",
+   "version": "26.4",
+   "requires_dist": []
+  },
+  {
+   "id": "023b6040f8a626f1",
+   "name": "pip",
+   "version": "25.2",
+   "requires_dist": []
+  },
+  {
+   "id": "94838c8e82f6921e",
+   "name": "pluggy",
+   "version": "1.7.0",
+   "requires_dist": []
+  },
+  {
+   "id": "554dbec2a199f32e",
+   "name": "pygments",
+   "version": "2.21.0",
+   "requires_dist": [
+    "colorama>=0.4.6; extra == 'windows-terminal'"
+   ]
+  },
+  {
+   "id": "3c509d1f8f7f278f",
+   "name": "pytest",
+   "version": "9.2.0",
+   "requires_dist": [
+    "colorama>=0.4; sys_platform == \"win32\"",
+    "exceptiongroup>=1; python_version < \"3.11\"",
+    "iniconfig>=2",
+    "packaging>=24",
+    "pluggy<2,>=1.6",
+    "pygments>=2.15",
+    "tomli>=2; python_version < \"3.11\"",
+    "argcomplete; extra == \"dev\"",
+    "asynctest; python_version < \"3.11\" and extra == \"dev\"",
+    "attrs>=23.1; extra == \"dev\"",
+    "coverage>=7.5; extra == \"dev\"",
+    "hypothesis>=6.75; extra == \"dev\"",
+    "mock; extra == \"dev\"",
+    "numpy>=1.26; extra == \"dev\"",
+    "pexpect>=4.9; extra == \"dev\"",
+    "pytest-xdist>=3.5; extra == \"dev\"",
+    "pyyaml; extra == \"dev\"",
+    "requests; extra == \"dev\"",
+    "setuptools; extra == \"dev\"",
+    "xmlschema; extra == \"dev\""
+   ]
+  }
+ ],
+ "dependencies": [
+  [
+   "3c509d1f8f7f278f",
+   "554dbec2a199f32e"
+  ],
+  [
+   "3c509d1f8f7f278f",
+   "92175ed88a76ba5b"
+  ],
+  [
+   "3c509d1f8f7f278f",
+   "94838c8e82f6921e"
+  ],
+  [
+   "3c509d1f8f7f278f",
+   "c491ea84fdeeae72"
+  ],
+  [
+   "3c509d1f8f7f278f",
+   "f7517eb90da6f02b"
+  ],
+  [
+   "554dbec2a199f32e",
+   "c491ea84fdeeae72"
+  ]
+ ]
+}

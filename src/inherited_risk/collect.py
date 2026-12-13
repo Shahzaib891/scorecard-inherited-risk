@@ -4,14 +4,14 @@ from __future__ import annotations
 
 import logging
 import re
-from collections import deque
-from collections.abc import Hashable, Iterable, Mapping
 from typing import Any
 from urllib.parse import quote
 
 from . import config
+from .graph import walk_graph
 from .http_client import CachedClient, parallel_map
 from .models import PackageGraph, RepoMapping, ResolvedDependency, SampledPackage
+from .resolve import RESOLVER_SYFT, record_path, resolve_with_syft
 
 log = logging.getLogger(__name__)
 
@@ -44,51 +44,6 @@ def default_version(client: CachedClient, name: str) -> str | None:
     return None
 
 
-def walk_graph(
-    root: Hashable,
-    children: Mapping[Hashable, Iterable[Hashable]],
-    labels: Mapping[Hashable, tuple[str, str]],
-    requirements: Mapping[Hashable, set[str]],
-) -> list[ResolvedDependency]:
-    """Breadth-first walk from ``root`` giving each node its depth and one shortest path.
-
-    ``labels`` maps a node to its (name, version); ``requirements`` to the
-    specifiers on its incoming edges. Nodes not reachable from the root are
-    left out. Both resolvers (deps.dev and Syft) share this walk, so depth and
-    path mean the same thing whichever produced the graph.
-    """
-    parent: dict[Hashable, Hashable | None] = {root: None}
-    depth = {root: 0}
-    queue = deque([root])
-    while queue:
-        current = queue.popleft()
-        for child in children.get(current, ()):
-            if child not in depth:
-                depth[child] = depth[current] + 1
-                parent[child] = current
-                queue.append(child)
-
-    resolved = []
-    for node, (name, version) in labels.items():
-        if node == root or node not in depth:
-            continue
-        path: list[str] = []
-        step: Hashable | None = node
-        while step is not None and step != root:
-            path.append(labels[step][0])
-            step = parent[step]
-        resolved.append(
-            ResolvedDependency(
-                name=name,
-                version=version,
-                depth=depth[node],
-                path=tuple(reversed(path)),
-                requirement=",".join(sorted(requirements.get(node, ()))),
-            )
-        )
-    return sorted(resolved, key=lambda d: (d.depth, d.name))
-
-
 def parse_dependency_graph(data: dict[str, Any]) -> list[ResolvedDependency]:
     """Turn a deps.dev ``:dependencies`` response into dependencies with depth.
 
@@ -119,12 +74,17 @@ def parse_dependency_graph(data: dict[str, Any]) -> list[ResolvedDependency]:
     return resolved
 
 
+NO_DEPSDEV_GRAPH = "deps.dev has no resolved graph"
+
+
 def fetch_graph(client: CachedClient, package: SampledPackage) -> PackageGraph:
     """Fetch and parse the resolved dependency graph for a sampled package."""
     response = client.get(f"{version_url(package.name, package.version)}:dependencies")
     if not response.found:
-        return PackageGraph(package, [], error="deps.dev has no resolved graph")
+        return PackageGraph(package, [], error=NO_DEPSDEV_GRAPH)
     error = response.data.get("error") or None
+    if not response.data.get("nodes"):
+        return PackageGraph(package, [], error=NO_DEPSDEV_GRAPH + (f" ({error})" if error else ""))
     if error:
         log.warning("deps.dev reported a resolution problem for %s: %s", package.name, error)
     return PackageGraph(package, parse_dependency_graph(response.data), error=error)
@@ -184,12 +144,48 @@ def fetch_repo_mapping(client: CachedClient, name: str, version: str) -> RepoMap
     return parse_repo_mapping(response.data if response.found else None)
 
 
+def resolve_graph(client: CachedClient, package: SampledPackage, resolver: str) -> PackageGraph:
+    """Graph for one package under the chosen resolver mode.
+
+    ``deps.dev``: deps.dev only. ``syft``: always a real install read with Syft.
+    ``auto``: deps.dev, falling back to Syft when deps.dev has no graph (all
+    versions published from 2026-12-14). In ``auto`` a fallback that cannot run
+    (no Syft, or offline without a saved resolution) keeps the deps.dev error
+    instead of failing, so a run without Syft still completes and says why a
+    graph is missing.
+    """
+    if resolver == RESOLVER_SYFT:
+        return resolve_with_syft(package, client.offline)
+    graph = fetch_graph(client, package)
+    return with_syft_fallback(client, graph) if resolver == "auto" else graph
+
+
+def with_syft_fallback(client: CachedClient, graph: PackageGraph) -> PackageGraph:
+    """Replace a missing deps.dev graph with a Syft resolution when one can be made."""
+    if not (graph.error or "").startswith(NO_DEPSDEV_GRAPH):
+        return graph
+    package = graph.package
+    if client.offline and not record_path(package.name, package.version).exists():
+        return graph
+    fallback = resolve_with_syft(package, client.offline)
+    if fallback.error:
+        return PackageGraph(package, [], error=f"{graph.error}; {fallback.error}")
+    log.info("Resolved %s %s with Syft (no deps.dev graph)", package.name, package.version)
+    return fallback
+
+
 def collect(
-    client: CachedClient, sample: list[SampledPackage]
+    client: CachedClient, sample: list[SampledPackage], resolver: str = "auto"
 ) -> tuple[list[PackageGraph], dict[tuple[str, str], RepoMapping]]:
     """Fetch graphs for the sample and repo mappings for every package version seen."""
-    log.info("Collecting dependency graphs for %d packages", len(sample))
-    graphs = parallel_map(lambda p: fetch_graph(client, p), sample)
+    log.info("Collecting dependency graphs for %d packages (resolver: %s)", len(sample), resolver)
+    # Installs are heavy and share pip's cache, so Syft resolutions run one at a time.
+    if resolver == RESOLVER_SYFT:
+        graphs = [resolve_with_syft(p, client.offline) for p in sample]
+    else:
+        graphs = parallel_map(lambda p: fetch_graph(client, p), sample)
+        if resolver == "auto":
+            graphs = [with_syft_fallback(client, g) for g in graphs]
 
     versions = {(p.name, p.version) for p in sample}
     for graph in graphs:

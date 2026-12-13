@@ -349,6 +349,7 @@ def analyze(
                 "depth": dep.depth,
                 "relation": "direct" if dep.is_direct else "transitive",
                 "path": " > ".join((pkg.name, *dep.path)),
+                "resolver": graph.resolver,
                 "repo": dep_mapping.repo_id or "",
                 "repo_provenance": dep_mapping.provenance or "",
                 "scorecard_overall": dep_card.overall if dep_card else None,
@@ -403,10 +404,17 @@ def analyze(
                 {f.dependency for f in package_findings if f.kind == KIND_VULNERABLE_FLOOR}
             ),
             "inherits_risk": bool(risky_deps),
+            "resolver": graph.resolver,
             "graph_error": graph.error or "",
         })
 
     summary = _summarize(dataset, package_rows, dependency_rows, findings, thresholds)
+    summary["graph_resolvers"] = {
+        "packages": dict(sorted(Counter(g.resolver for g in dataset.graphs).items())),
+        "without_graph": sorted(
+            g.package.name for g in dataset.graphs if g.error and not g.dependencies
+        ),
+    }
     summary["maintained_zero_review"] = _maintained_review(
         dataset, package_rows, findings, maintenance, maintenance_rule
     )

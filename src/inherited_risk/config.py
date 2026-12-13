@@ -19,6 +19,7 @@ DEPSDEV_API = "https://api.deps.dev/v3"
 SCORECARD_API = "https://api.securityscorecards.dev"
 OSV_API = "https://api.osv.dev/v1"
 PYPI_API = "https://pypi.org/pypi"
+GITHUB_API = "https://api.github.com"
 TOP_PYPI_URL = "https://hugovk.dev/top-pypi-packages/top-pypi-packages.min.json"
 
 # Minimum seconds between two requests to the same host.
@@ -28,7 +29,10 @@ RATE_LIMIT_SECONDS = {
     "api.osv.dev": 0.1,
     "pypi.org": 0.1,
     "hugovk.dev": 0.5,
+    "api.github.com": 1.0,
 }
+# Older releases checked per package when looking for a former repository name.
+RENAME_PROBE_VERSIONS = 6
 MAX_RETRIES = 5
 REQUEST_TIMEOUT_SECONDS = 60
 MAX_WORKERS = 4

@@ -15,6 +15,7 @@ from .enrich import enrich
 from .http_client import CachedClient, OfflineCacheMiss
 from .report import headline, write_results
 from .sample import load_sample, select_sample
+from .sbom import compare_all
 
 log = logging.getLogger("inherited_risk")
 
@@ -58,9 +59,10 @@ def main(argv: list[str] | None = None) -> int:
         prog="python -m inherited_risk",
         description="Measure supply chain risk that PyPI packages inherit from dependencies.",
     )
-    parser.add_argument("command", choices=["run", "select-sample"],
+    parser.add_argument("command", choices=["run", "select-sample", "compare-sboms"],
                         help="'run' executes collect -> enrich -> analyze -> report;"
-                             " 'select-sample' (re)builds data/sample.json")
+                             " 'select-sample' (re)builds data/sample.json;"
+                             " 'compare-sboms' compares data/sboms/ with deps.dev graphs")
     parser.add_argument("--offline", action="store_true",
                         help="use only cached responses; fail if one is missing")
     parser.add_argument("-v", "--verbose", action="store_true", help="debug logging")
@@ -74,6 +76,14 @@ def main(argv: list[str] | None = None) -> int:
     logging.getLogger("urllib3").setLevel(logging.WARNING)
     settings = config.Settings(offline=args.offline)
     client = CachedClient(offline=settings.offline)
+
+    if args.command == "compare-sboms":
+        for row in compare_all():
+            print(f"{row['package']}: {row['same_name_and_version']}/{row['dependencies_compared']}"
+                  f" exact, {row['same_name']}/{row['dependencies_compared']} by name;"
+                  f" only in SBOM {row['only_in_sbom']}, only in deps.dev"
+                  f" {row['only_in_depsdev']}, version differs {row['version_differs']}")
+        return 0
 
     try:
         if args.command == "select-sample":

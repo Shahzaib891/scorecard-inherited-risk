@@ -167,7 +167,7 @@ in [DESIGN.md](DESIGN.md#4-depth-direct-versus-transitive), and the SBOMs are in
 
 Screenshots of every page are in [docs/screenshots](docs/screenshots).
 
-- Live dashboard: _link to be added after deployment on Streamlit Community Cloud_
+- Live dashboard: https://scorecard-inherited-risk.streamlit.app/
 - Demo video (3 min): _link to be added_
 
 The dashboard makes no API calls, so a deployed copy shows exactly the numbers

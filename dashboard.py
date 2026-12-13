@@ -69,6 +69,47 @@ def headline(summary: dict) -> None:
     )
 
 
+def maintained_review(summary: dict) -> None:
+    review = summary.get("maintained_zero_review")
+    if not review:
+        return
+    st.subheader("Is Maintained = 0 a risk?")
+    adjusted = review["q2_adjusted"]["well_scored"]
+    st.caption(
+        "Scorecard's Maintained check only looks at the last 90 days, so a finished library"
+        " and an abandoned one both score 0. Each such dependency is reviewed with longer-term"
+        " public signals (release history, last commit, issue backlog, advisories on the"
+        " newest release, download trend). The rule is in DESIGN.md."
+    )
+    cols = st.columns(3)
+    cols[0].metric("Well-scored packages inheriting risk", f"{adjusted['inherit_any_risk']}"
+                   f" / {adjusted['packages']}", help="All flags counted.")
+    cols[1].metric("...if 'likely finished' Maintained flags are not counted",
+                   f"{adjusted['inherit_risk_if_finished_not_counted']} / {adjusted['packages']}")
+    cols[2].metric("Dependencies reviewed", review["dependencies_reviewed"],
+                   ", ".join(f"{v} {k}" for k, v in review["assessments"].items()),
+                   delta_color="off")
+    rows = pd.DataFrame([
+        {
+            "dependency": d["dependency"],
+            "assessment": d["assessment"],
+            "first release": d["signals"]["first_release"],
+            "last release": d["signals"]["last_release"],
+            "releases": d["signals"]["release_count"],
+            "last commit": d["signals"]["last_commit"],
+            "open issues": d["open_issue_share"],
+            "downloads 90d vs prior": d["download_change_90d"],
+            "only flag": d["maintained_is_only_flag"],
+            "why": d["explanation"],
+        }
+        for d in review["dependencies"]
+    ])
+    st.dataframe(rows, hide_index=True, width="stretch", column_config={
+        "open issues": st.column_config.NumberColumn(format="percent"),
+        "downloads 90d vs prior": st.column_config.NumberColumn(format="percent"),
+    })
+
+
 def check_gaps(summary: dict) -> None:
     st.subheader("Which Scorecard checks fail most often among dependencies?")
     st.caption(
@@ -227,6 +268,8 @@ def main() -> None:
         " not an official OpenSSF project."
     )
     headline(summary)
+    st.divider()
+    maintained_review(summary)
     st.divider()
     drill_down(packages, dependencies, findings)
     st.divider()

@@ -26,6 +26,7 @@ data/sample.json ──► collect ──► enrich ──► analyze ──► 
 | enrich | `enrich.py`, `activity.py` | Scorecard API, deps.dev projects, OSV, GitHub, PyPI, pypistats | scores per repo, advisories per version, version floors, maintenance signals |
 | analyze | `analyze.py` | everything above | tiers, explained findings, answers to Q1-Q3 |
 | report | `report.py` | analysis | `packages.csv`, `dependencies.csv`, `findings.csv`, `summary.json` |
+| fallback resolver | `resolve.py`, `graph.py` | pip install into a temporary venv, Syft | graph for a version deps.dev has no graph for, saved in `data/resolved/` |
 | SBOM check | `sbom.py` | Syft CycloneDX SBOMs in `data/sboms/`, `dependencies.csv` | `sbom_comparison.csv`, `.json` |
 | what-if | `whatif.py` | the published CSVs | Q2 recomputed for the dashboard's threshold controls (tested against `summary.json`) |
 
@@ -557,17 +558,101 @@ rising vulnerability counts mean no single check score predicts outcomes well.
 That supports reporting `Maintained = 0` with its context (finished or
 abandoned) instead of as a verdict on its own.
 
-## Why GUAC is not used yet, and Syft only as a cross-check
+## deps.dev graph deprecation
 
-Both are part of the mentorship plan (weeks 1-4 are tool setup). They were left
-out of this short PoC on purpose:
+**What changes.** deps.dev announced in
+[google/deps.dev#427](https://github.com/google/deps.dev/issues/427)
+(2026-12-03) that it stops computing dependency graphs:
 
-- **Syft** generates SBOMs from real artifacts (environments, containers). This
-  PoC asks about the *declared* dependency graph of packages, which deps.dev
-  already resolves, so Syft is used only as a cross-check: three SBOMs compared
-  with deps.dev, 27 of 30 dependencies agreeing exactly (section 4). Syft becomes
-  the main input when the question is about what is actually installed, which the
-  version-floor result and the platform-marker gap suggest is worth asking.
+- From **2026-12-14** there are no new graphs, and no new dependent counts, for
+  newly published npm, Cargo, Maven and PyPI versions.
+- Graphs computed before then stay on the v3 API until **2027-05-20**. They stay
+  in the BigQuery dataset (`DependencyGraphEdges` and related tables)
+  indefinitely.
+- Everything else this PoC uses from deps.dev continues:
+  - direct requirements (`GetRequirements`);
+  - package and version metadata;
+  - repository links and project data;
+  - Scorecard results and advisories.
+
+Their reason matches what section 4 found. A pre-computed graph is one of many
+valid graphs. The accurate picture comes from lock files, SBOMs or build records.
+
+**Why the published results are unaffected.**
+
+- The sample is pinned to versions chosen on 2026-12-13, so every graph was
+  computed before the cut-off.
+- Every response is cached in `data/cache/` with its fetch time.
+- `run --offline` reproduces the results from that cache, and CI checks this on
+  every push.
+
+After 2027-05-20 an online rerun of the same sample can no longer fetch these
+graphs from the API, but the committed cache still reproduces every number.
+
+**The fallback.** `python -m inherited_risk run --resolver auto` is the default
+and uses deps.dev first. When deps.dev has no graph for a version, the package is
+resolved from a real install:
+
+1. Create an isolated temporary virtual environment.
+2. Run `pip install --only-binary=:all: name==version`. Wheels only, so no
+   package build code runs.
+3. Scan site-packages with Syft.
+4. Keep a small record in `data/resolved/`:
+   - every installed PyPI package;
+   - its `Requires-Dist` lines;
+   - Syft's dependency edges;
+   - the marker environment of the install;
+   - a CycloneDX SBOM beside it.
+
+The record makes the fallback reproducible offline, on any machine. Markers are
+evaluated against the environment stored in the record, not the current one.
+Depth and path come from the same breadth-first walk as the deps.dev graphs. The
+requirement on each edge is taken from `Requires-Dist`, so the version-floor
+analysis still works.
+
+Other modes:
+
+- `--resolver syft` resolves every package this way.
+- `--resolver deps.dev` never installs anything.
+
+Every row of `packages.csv` and `dependencies.csv` has a `resolver` column, and
+`summary.json` counts graphs per resolver. All 20 graphs in this run come from
+deps.dev.
+
+**Check against deps.dev.** I resolved pytest 9.2.0 through the fallback on
+Windows (Python 3.14, Syft 1.57.2). It found the same four dependencies and
+versions as deps.dev, with identical requirement strings: `iniconfig >=2`,
+`packaging >=24`, `pluggy <2,>=1.6` and `pygments >=2.15`. It also found
+`colorama`, which a Windows install really receives through
+`sys_platform == "win32"`. This record is a test fixture
+(`tests/fixtures/pytest-9.2.0.resolution.json`).
+
+**Limits of the fallback.**
+
+- A Syft graph describes one platform and one Python version, so it can contain
+  dependencies a deps.dev graph would not. Use the `resolver` column to compare
+  like with like.
+- A package without a compatible wheel fails. The failure is kept as the graph's
+  error, not hidden.
+- If Syft is not installed, `auto` keeps the deps.dev error and reports it, so a
+  run still completes.
+- `select-sample` still asks deps.dev for a graph to check that a candidate has
+  dependencies. Re-sampling versions published after 2026-12-14 needs
+  `GetRequirements` for that check. It is a small change, but not done yet.
+
+## Why GUAC is not used yet, and Syft's role so far
+
+Both are part of the mentorship plan (weeks 1-4 are tool setup). This short PoC
+uses them in a limited way on purpose:
+
+- **Syft** generates SBOMs from real artifacts (environments, containers). It
+  plays two roles here:
+  - a cross-check: three SBOMs compared with deps.dev, with 27 of 30
+    dependencies agreeing exactly (section 4);
+  - the resolver fallback for versions deps.dev no longer covers (see above).
+
+  Because deps.dev is retiring its graphs, Syft SBOMs of real installs are the
+  planned main input for the mentorship.
 - **GUAC** ingests SBOMs, OSV and Scorecard into one queryable graph. With 20
   packages, plain Python dictionaries do the same job and are easier to check by
   hand. At ecosystem scale and across npm, Maven and PyPI, GUAC's graph and its
@@ -577,3 +662,11 @@ The data model here (package version → repository → Scorecard result, packag
 version → advisories, with provenance kept on each link) was chosen to map
 directly onto GUAC's nodes, so the move should be a change of data source rather
 than a rewrite of the analysis.
+
+The planned pipeline for the mentorship is:
+
+1. Syft SBOMs of real installs are the primary input, ingested into GUAC.
+2. OSV and Scorecard are attached in GUAC through its certifiers.
+3. deps.dev's BigQuery dataset supplies historical graphs, such as how inherited
+   risk changed over time, for versions published before 2026-12-14.
+4. `GetRequirements` supplies declared ranges for the version-floor analysis.

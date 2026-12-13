@@ -384,6 +384,51 @@ counted as inherited risk, because nobody is forced to install the old version.
 It is a cheap fix for maintainers (raise the lower bound) and a real exposure for
 environments that never upgrade.
 
+**Checking the declared graph against real installs (Syft SBOMs).** To see how
+far deps.dev's resolved graph is from what an installer actually produces, I
+installed three sampled packages into clean virtual environments. This was on
+Windows with Python 3.13.2, on 2026-12-13. I then generated CycloneDX 1.7 SBOMs
+of each environment with Syft 1.57.2 (`scripts/generate_sboms.ps1`, output in
+`data/sboms/`). `python -m inherited_risk compare-sboms` matches the PyPI
+components by normalized name and compares versions by PEP 440 equality. The
+results are in `results/sbom_comparison.csv` and `.json`.
+
+| Package | Dependencies compared | Same name | Same name and version | Only in the install | Version differs |
+|---|---|---|---|---|---|
+| fastapi 0.168.0 | 10 | 10 | 10 | - | - |
+| huggingface-hub 2.7.0 | 15 | 14 | 13 | colorama | filelock (installed 4.5.3, deps.dev 4.5.1) |
+| pytest 9.2.0 | 5 | 4 | 4 | colorama | - |
+
+Overall, 27 of 30 dependencies agree exactly and 28 of 30 by name. Nothing in
+deps.dev's graphs was missing from the installs. The differences have three
+causes:
+
+- **Platform markers.** colorama is declared only for Windows: pytest requires
+  `colorama>=0.4; sys_platform == "win32"`, and tqdm (a huggingface-hub
+  dependency) requires `colorama; platform_system == "Windows"`. deps.dev's graphs
+  leave it out, so its resolution evidently assumes a non-Windows platform. A
+  Windows user therefore runs a dependency this analysis never scored.
+- **Python-version markers agree here.** pytest also declares `exceptiongroup`
+  and `tomli` for `python_version < "3.11"`. They are in neither deps.dev's graph
+  nor the Python 3.13 install, so deps.dev appears to resolve for a recent Python.
+  On Python 3.10 the install would contain two dependencies the graph does not.
+- **Resolution time.** deps.dev's graph for huggingface-hub pins filelock 4.5.1,
+  although deps.dev itself already listed 4.5.3 (released 2026-12-13 04:21 UTC)
+  as the newest version when the data was collected. Graphs are computed at an
+  earlier point and lag fresh releases. pip resolves at install time.
+
+Two smaller points came out of building the comparison:
+
+- deps.dev writes versions such as `26.4.0` where the installed metadata says
+  `26.4`. A naive string comparison reported four false "version differs" rows,
+  which PEP 440 comparison removes.
+- Syft also lists installer tooling (pip) and pip's Windows launcher executables.
+  These are reported separately and left out of the agreement figures.
+
+So for these three packages the declared graph is a good approximation of a
+fresh install, but not of every platform or Python version. This is why the
+mentorship plan uses Syft SBOMs of real environments as the input for GUAC.
+
 **To explore with mentors.** Whether the study should measure the newest
 resolution, the lowest allowed resolution, or real lock files and SBOMs. That is
 exactly where Syft (SBOMs of real environments) and GUAC (linking SBOMs, OSV and
@@ -491,9 +536,10 @@ out of this short PoC on purpose:
 
 - **Syft** generates SBOMs from real artifacts (environments, containers). This
   PoC asks about the *declared* dependency graph of packages, which deps.dev
-  already resolves, so an SBOM step would add setup without changing the answer.
-  Syft becomes essential when the question is about what is actually installed,
-  which the version-floor result above suggests is worth asking.
+  already resolves, so Syft is used only as a cross-check: three SBOMs compared
+  with deps.dev, 27 of 30 dependencies agreeing exactly (section 4). Syft becomes
+  the main input when the question is about what is actually installed, which the
+  version-floor result and the platform-marker gap suggest is worth asking.
 - **GUAC** ingests SBOMs, OSV and Scorecard into one queryable graph. With 20
   packages, plain Python dictionaries do the same job and are easier to check by
   hand. At ecosystem scale and across npm, Maven and PyPI, GUAC's graph and its

@@ -722,7 +722,12 @@ def method(d: Data) -> None:
         " classifiers. Packages without dependencies are excluded; the first 4 per domain are"
         " pinned to an exact version.\n"
         "2. **Collect.** deps.dev resolved dependency graphs (depth and shortest path for every"
-        " dependency) and the source repository of every package version.\n"
+        " dependency) and the source repository of every package version. deps.dev stops"
+        " computing graphs for versions published from 2026-12-14; those are resolved from a"
+        " real install scanned with Syft instead. Graphs in this run: "
+        + ", ".join(f"{n} from {r}" for r, n in
+                    s.get("graph_resolvers", {}).get("packages", {}).items())
+        + ".\n"
         "3. **Enrich.** Scorecard results from the Scorecard API and deps.dev, renamed"
         " repositories recovered through verified GitHub redirects, OSV advisories for resolved"
         " versions and for the lowest version each range allows, and long-term maintenance"

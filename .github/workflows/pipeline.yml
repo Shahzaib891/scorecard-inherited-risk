@@ -1,0 +1,45 @@
+name: pipeline
+
+# A fresh online run with today's data. The results are uploaded as an artifact
+# for review and are never committed automatically: the published numbers stay
+# tied to the dated run in results/ until someone checks a new run by hand.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 1 * *"  # 06:00 UTC on the first day of every month
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: python -m pip install -r requirements.txt
+
+      - name: Run the pipeline online
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Drop the committed cache so every API is queried again. The pinned
+          # sample in data/sample.json is kept, so the same package versions are
+          # measured with current Scorecard, OSV and maintenance data.
+          rm -rf data/cache
+          python -m inherited_risk run 2>&1 | tee results/run.log
+
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ github.run_id }}
+          path: results/
+          retention-days: 90

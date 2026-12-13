@@ -1,0 +1,385 @@
+# Design decisions
+
+This document records the choices made in this proof of concept, why they were
+made, what they cost, and what I would like to explore with mentors. It follows
+the open design questions of the BEAR project ("Measuring Inherited Supply Chain
+Risk Across Open Source Ecosystems").
+
+All numbers below come from the run recorded in `results/summary.json`
+(data collected 2026-12-13, top-PyPI snapshot of 2026-12-01). They describe a
+sample of 20 packages and should be read as an illustration of the method, not
+as a measurement of PyPI as a whole.
+
+## Pipeline at a glance
+
+```
+data/sample.json ──► collect ──► enrich ──► analyze ──► report ──► results/*.csv, summary.json
+ (pinned sample)     deps.dev     Scorecard   tiers,      CSV/JSON        │
+                     graph +      (2 sources) findings,                   ▼
+                     repo map     OSV         Q1-Q3                  dashboard.py
+```
+
+| Stage | Module | Input | Output |
+|---|---|---|---|
+| sample | `sample.py` | top-PyPI list, PyPI classifiers, deps.dev | 20 pinned `name==version` |
+| collect | `collect.py` | deps.dev `:dependencies` and version endpoints | resolved graph with depth and path; repo per version |
+| enrich | `enrich.py` | Scorecard API, deps.dev projects, OSV, GitHub | scores per repo, advisories per version, version floors |
+| analyze | `analyze.py` | everything above | tiers, explained findings, answers to Q1-Q3 |
+| report | `report.py` | analysis | `packages.csv`, `dependencies.csv`, `findings.csv`, `summary.json` |
+
+Every HTTP response, including 404s, is cached in `data/cache/` with its URL and
+fetch time. `python -m inherited_risk run --offline` reproduces the results
+without network access and fails loudly if anything is missing from the cache.
+
+---
+
+## 1. Sampling: is it fair and diverse?
+
+**Choice.** A mechanical rule instead of a hand-picked list:
+
+1. Start from the top 300 PyPI projects by 30-day downloads
+   ([hugovk/top-pypi-packages](https://hugovk.dev/top-pypi-packages/), snapshot 2026-12-01).
+2. Pin each project to the version deps.dev marks as default (latest stable).
+3. Assign a domain from that release's PyPI Trove classifiers, checked in a fixed
+   priority order (first match wins):
+
+   | Domain | Classifier prefixes |
+   |---|---|
+   | ml | `Topic :: Scientific/Engineering :: Artificial Intelligence` |
+   | security | `Topic :: Security` |
+   | web | `Framework :: Django/Flask/FastAPI`, `Topic :: Internet :: WWW/HTTP :: WSGI / HTTP Servers / Dynamic Content` |
+   | data | `Topic :: Scientific/Engineering`, `Topic :: Database` |
+   | devtools | `Topic :: Software Development :: Build Tools / Testing / Libraries :: Application Frameworks` |
+
+4. Exclude `types-*` stub packages and projects whose resolved graph is empty or
+   missing.
+5. Walk the list in download order and keep the first 4 eligible projects per
+   domain.
+
+Result: 20 packages between download rank 9 (cryptography) and 218 (authlib).
+Eleven higher-ranked candidates were excluded and are listed in
+`data/sample.json` with the reason: ten have no runtime dependencies (for
+example numpy, markupsafe, tqdm, pluggy, pip) and one (soupsieve) has no
+resolved graph on deps.dev.
+
+**Reasoning.** Download rank is public and recomputable. Classifiers are chosen by
+the maintainers themselves, so I am not the one deciding which domain a package
+belongs to. Packages without dependencies are excluded because the question is
+about *inherited* risk: including them would add guaranteed "no inherited risk"
+results and make the answer look better than it is. The exclusions are reported,
+not hidden.
+
+**Change made during the work.** My first rule had a `cli` domain using
+`Topic :: Terminals`, `Topic :: System :: Shells` and
+`Environment :: Console :: Curses`. Those classifiers are rare among popular
+packages: the rule only found two CLI packages in the top 400 and had to go down
+to rank #941 (progressbar2) to fill the domain. A domain filled from that far down
+is not comparable with the others, so I replaced it with `devtools` (Build Tools,
+Testing, Application Frameworks), which fills from the top 130: pytest (#24),
+hatchling (#88), typer (#115) and pytest-asyncio (#127). The broader
+`Environment :: Console` classifier was rejected because it also matches
+libraries such as typing-extensions.
+
+**Trade-offs.**
+
+- Download counts reward packages that are installed as dependencies of other
+  packages, so the "top" list is partly a list of infrastructure, not of things
+  people choose directly.
+- Classifiers are optional and inconsistent. Some well-known packages (for
+  example rich) never match a domain, and the priority order decides ties
+  (huggingface-hub carries both AI and data classifiers and lands in `ml`).
+- Four packages per domain is enough to exercise the method, not to compare
+  domains with each other.
+
+**To explore with mentors.**
+
+- **OpenSSF Criticality Score** as the ranking signal instead of downloads. It
+  measures how much the ecosystem depends on a project rather than how often it is
+  downloaded, which is closer to the question "where would a weakness hurt most".
+  A stratified sample (top, middle and long tail of criticality) would also show
+  whether inherited risk differs between famous and ordinary packages.
+- Whether the domain split is useful at all for the final study, or whether
+  sampling by dependency-graph size would be more informative.
+
+---
+
+## 2. Thresholds: what counts as good or low?
+
+**Choice.** All cut-offs live in `src/inherited_risk/config.py`.
+
+| Rule | Value | Meaning |
+|---|---|---|
+| good package | overall Scorecard ≥ 7.0 | the population we ask Q2 about |
+| low dependency | overall Scorecard < 4.0 | flagged as `low_score` |
+| failing check | score 0-4 | counted in Q1 |
+| inconclusive check | score -1 | reported separately, never counted as a failure |
+| critical checks | `Dangerous-Workflow` = 0 or `Maintained` = 0 | flagged as `critical_check` even if the overall score is fine |
+| vulnerability | any public OSV advisory for the resolved version | flagged as `vulnerability` |
+
+A dependency is **risky** if it has at least one of `vulnerability`, `low_score`
+or `critical_check`.
+
+**Reasoning.** The overall Scorecard score is a weighted average, and an average
+can hide a single severe problem: a repository can score 7 while having a
+dangerous workflow. So individual checks are used for the severe cases, and the
+overall score is used for broad weakness. `Dangerous-Workflow` was chosen because
+it describes a concrete attack path into a project. `Maintained` was chosen
+because an unmaintained dependency cannot ship a fix when one is needed.
+
+**What the data showed.** The headline depends heavily on one of these choices,
+and the report says so:
+
+| Variant | Well-scored packages inheriting risk |
+|---|---|
+| both critical checks (default) | 3 of 7 |
+| without `Dangerous-Workflow` | 3 of 7 |
+| without `Maintained` | 0 of 7 |
+| no critical checks | 0 of 7 |
+
+All three flagged well-scored packages are flagged only because of
+`Maintained = 0` on small libraries such as h11 and pygments. Scorecard gives 0
+when there were no commits and no issue activity in the last 90 days, and that
+describes "finished" software as well as abandoned software. This is the main
+caveat on the Q2 result.
+
+The score thresholds matter less. Over a grid of good ∈ {6, 7, 8} and
+low ∈ {3, 4, 5} (`summary.json → sensitivity`), the share of well-scored packages
+inheriting risk ranges from 33% to 43%, except at good ≥ 8, where only one
+package (cryptography, 8.5) qualifies and it inherits nothing.
+
+**Trade-offs.** Fixed thresholds are easy to explain, and anyone can change them
+in one file, but any single value is arbitrary. Treating every check equally in
+Q1 ignores that Scorecard itself rates some checks as more important than others.
+
+**To explore with mentors.**
+
+- A better definition of "unmaintained", for example `Maintained = 0` together
+  with open security issues or an archived repository, so finished libraries are
+  not counted as risks.
+- Whether to use Scorecard's own risk levels per check instead of my two
+  critical checks.
+- Whether a dependency's score should be weighted by how many paths lead to it.
+
+---
+
+## 3. Missing data: unscored dependencies
+
+**Choice.** A dependency without a score is never dropped. It is classified as
+`unscored`, with one of two reasons:
+
+- `no_repo_mapping`: deps.dev knows no source repository for the package;
+- `repo_not_scored`: there is a repository, but neither Scorecard source has a
+  result for it.
+
+"Unscored" is reported next to "risky" but never merged with it: unknown is not
+the same as risky, and not the same as safe.
+
+**Numbers from this run.**
+
+| | Count |
+|---|---|
+| unique dependency versions | 65 |
+| unscored | 12 (18.5%) |
+| ...because no repository mapping | 1 (protobuf) |
+| ...because the repository has no Scorecard result | 11 |
+| package-to-dependency links pointing at an unscored dependency | 21 of 122 (17.2%) |
+| well-scored packages with at least one unscored dependency | 4 of 7 |
+
+Among the sampled packages themselves, only onnxruntime is unscored: deps.dev
+has no source repository for it.
+
+**Choosing between the two Scorecard sources.** The Scorecard API
+(api.securityscorecards.dev) and deps.dev's project endpoint both publish
+Scorecard results. In the first API test, the Scorecard API was fresher
+(2026-11-30 against 2026-08-24 for psf/requests) but missed
+certifi/python-certifi, which deps.dev had. Rather than guess, the pipeline queries
+both for every repository and measures coverage:
+
+| Source | Repositories with a result (of 76) |
+|---|---|
+| Scorecard API | 58 |
+| deps.dev | 58 |
+| either | 60 |
+
+Coverage was equal, so the tie-break rule chose the Scorecard API as primary
+because it is refreshed more often. deps.dev filled 2 gaps (certifi and rich,
+both dated 2026-08-24). The source and date of each score are recorded in every
+row.
+
+**Renamed repositories.** Several "unscored" repositories turned out to be scored
+under their old names. Scorecard results are keyed by repository name, and the
+packages point to the new one:
+
+| Package metadata says | Scorecard result is under |
+|---|---|
+| github.com/fastapi/fastapi | github.com/tiangolo/fastapi |
+| github.com/fastapi/typer | github.com/tiangolo/typer |
+| github.com/kludex/starlette | github.com/encode/starlette |
+| github.com/authlib/authlib | github.com/lepture/authlib |
+| github.com/cpburnz/python-pathspec | github.com/cpburnz/python-path-specification |
+| github.com/python-poetry/tomlkit | github.com/sdispater/tomlkit |
+
+For every repository still unscored, the pipeline looks at which repository up
+to six older releases of the same package pointed to (spread over its release
+history). An older name is used only if the GitHub API confirms that it now
+redirects to the current repository, which proves both names describe the same
+project. The six recoveries above were all found this way, without a manual list,
+and each is marked in the `scored_as` column. Without this step, three of the 20
+sampled packages (fastapi, typer, authlib) would have been unscored.
+
+**Uncertain repository mappings (`UNVERIFIED_METADATA`).** deps.dev labels how it
+learned each package-to-repository link. Of the 65 dependency versions in this
+run, 64 are linked with `UNVERIFIED_METADATA` (the remaining one has no link at
+all): the package claims the repository in its own metadata and nothing checks
+the claim. In practice this means:
+
+- a package could point at a repository it was not built from, and inherit that
+  repository's good score;
+- mappings can simply be wrong. hatchling's metadata points to
+  `github.com/sponsors/ofek`, a GitHub Sponsors page. The pipeline rejects GitHub
+  site paths (`sponsors`, `orgs`, ...) and falls back to the package's
+  `SOURCE_REPO` link (`github.com/pypa/hatch`).
+
+Every row keeps the provenance label so results can later be filtered to verified
+links only.
+
+**Trade-offs.** The rename recovery adds GitHub API calls (unauthenticated, 60
+per hour) and may use an older Scorecard date. Keeping unscored dependencies
+visible makes the headline less tidy, but dropping them would bias the result
+toward packages that happen to be on GitHub and in Scorecard's weekly scan.
+
+**To explore with mentors.**
+
+- How to turn `UNVERIFIED_METADATA` into verified links. Sigstore or PyPI Trusted
+  Publishing attestations and SLSA provenance could prove which repository built
+  a release; deps.dev already exposes `slsaProvenances` and `attestations`
+  fields (both empty for requests 2.32.5 when I tested the API).
+- Whether to request Scorecard runs for the 11 unscored repositories, or use
+  Scorecard's CLI for them, instead of leaving them unknown.
+
+---
+
+## 4. Depth: direct versus transitive
+
+**Choice.** Use the full resolved graph from deps.dev, at any depth, and record
+for each dependency its shortest distance from the root and one shortest path
+(for example `huggingface-hub > httpx2 > httpcore2 > h11`).
+
+**Reasoning.** Transitive dependencies are installed and run just like direct
+ones. Cutting the graph at depth 1 would miss most of the risk: in this run,
+8 of the 11 risky package-to-dependency links (72.7%) are transitive, and 2 of
+the 3 well-scored packages that inherit risk do so only through transitive
+dependencies. Recording the path keeps the explanation readable: the report says
+*through which chain* a package reaches the weak dependency.
+
+| Depth | Package-to-dependency links | Risky links |
+|---|---|---|
+| 1 (direct) | 62 | 3 |
+| 2 | 46 | 4 |
+| 3 | 13 | 3 |
+| 4 | 1 | 1 |
+
+The graphs in this sample are shallow (maximum depth 4, median 4 dependencies per
+package), so there was no need to cut them. For larger ecosystems such as npm,
+a depth limit or path weighting may be needed for performance and readability.
+
+**What "resolved" means.** deps.dev resolves each package to the newest versions
+allowed by its constraints, without optional extras (`requests[socks]` does not
+pull in PySocks). Dependencies behind environment markers (for example
+Windows-only ones) may be resolved for a single platform; I have not verified
+which one deps.dev assumes. This is roughly what a fresh install gets, not what an
+existing environment or a lock file contains.
+
+**Version floors.** Because the resolved versions are the newest ones, no
+resolved dependency had a known OSV advisory in this run. That does not mean the
+declared ranges are safe. For every dependency the pipeline intersects all
+requirements pointing at it and asks OSV about the *lowest* release the range
+still allows:
+
+- 31 of 122 package-to-dependency links (25.4%) allow a release with public
+  advisories, across 18 different dependencies;
+- 12 of 20 sampled packages, and 4 of the 7 well-scored ones, have at least one;
+- examples: `langchain-core > langsmith > requests > urllib3` allows
+  urllib3 1.26.0 (12 advisories); huggingface-hub and tokenizers allow
+  filelock 3.10.0 (30 advisories); alembic requires Mako with no lower bound,
+  so Mako 0.1.0 (5 advisories) is still allowed.
+
+This is reported as `vulnerable_floor`, an informational category that is *not*
+counted as inherited risk, because nobody is forced to install the old version.
+It is a cheap fix for maintainers (raise the lower bound) and a real exposure for
+environments that never upgrade.
+
+**To explore with mentors.** Whether the study should measure the newest
+resolution, the lowest allowed resolution, or real lock files and SBOMs. That is
+exactly where Syft (SBOMs of real environments) and GUAC (linking SBOMs, OSV and
+Scorecard in one graph) come in.
+
+---
+
+## 5. Fair reporting: show where help is needed
+
+**Choice.** The outputs are written to point at practices and shared packages
+that need support, not at people.
+
+- **Checks, ranked by how often they fail, with a fix-effort estimate.** Q1
+  ranks checks across unique dependency repositories (so a repository used by
+  many packages is counted once) and labels each with low, medium or high effort.
+  The labels are my own estimates from the Scorecard documentation and are marked
+  as such.
+- **Shared dependencies framed as places where support has the most reach.**
+  Q3 ranks risky dependencies by how many sampled packages pull them in. The
+  dashboard calls this section "Shared packages that may need support".
+- **Every flag carries Scorecard's own reason**, for example "0 commit(s) and 0
+  issue activity found in the last 90 days", so a reader sees the measured fact
+  and not just a red label.
+- **No maintainer ranking.** There is no list of the "worst" projects or people.
+  Scores are described as properties of repositories at a point in time.
+- **Only public data**: OSV advisories that are already published, and Scorecard
+  results that are already public.
+
+**What it shows in this run (Q1, top of the list).**
+
+| Check | Failing / evaluated repos | Share | Effort |
+|---|---|---|---|
+| CII-Best-Practices | 47 / 52 | 90% | medium |
+| Branch-Protection | 25 / 32 (20 inconclusive) | 78% | low |
+| SAST | 39 / 51 | 76% | medium |
+| Signed-Releases | 11 / 17 (35 inconclusive) | 65% | medium |
+| Pinned-Dependencies | 30 / 51 | 59% | medium |
+| Token-Permissions | 25 / 51 | 49% | low |
+| Security-Policy | 22 / 52 | 42% | low |
+
+Several common failures are low-effort settings or files (Branch-Protection,
+Token-Permissions, Security-Policy), which suggests that templates or tooling help
+could move many dependencies at once. Signed-Releases and Branch-Protection are
+inconclusive for most repositories, so their shares rest on few data points.
+
+**Trade-offs.** Ranking shared dependencies still names projects. I chose to name
+them because a support program needs to know where to go, but the wording, the
+reasons and the absence of any "worst" list are meant to keep the focus on help.
+
+**To explore with mentors.** How OpenSSF would like such results communicated,
+and whether results about individual projects should be shared with maintainers
+before they are published.
+
+---
+
+## Why GUAC and Syft are not used yet
+
+Both are part of the mentorship plan (weeks 1-4 are tool setup). They were left
+out of this short PoC on purpose:
+
+- **Syft** generates SBOMs from real artifacts (environments, containers). This
+  PoC asks about the *declared* dependency graph of packages, which deps.dev
+  already resolves, so an SBOM step would add setup without changing the answer.
+  Syft becomes essential when the question is about what is actually installed,
+  which the version-floor result above suggests is worth asking.
+- **GUAC** ingests SBOMs, OSV and Scorecard into one queryable graph. With 20
+  packages, plain Python dictionaries do the same job and are easier to check by
+  hand. At ecosystem scale and across npm, Maven and PyPI, GUAC's graph and its
+  certifier integrations replace most of `collect.py` and `enrich.py`.
+
+The data model here (package version → repository → Scorecard result, package
+version → advisories, with provenance kept on each link) was chosen to map
+directly onto GUAC's nodes, so the move should be a change of data source rather
+than a rewrite of the analysis.

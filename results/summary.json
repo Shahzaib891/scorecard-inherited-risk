@@ -1,7 +1,7 @@
 {
   "run": {
     "tool_version": "0.1.0",
-    "generated_at": "2026-12-13T13:07:49+00:00",
+    "generated_at": "2026-12-13T13:45:27+00:00",
     "data_collected_from": "2026-12-13T10:33:36+00:00",
     "data_collected_to": "2026-12-13T13:06:38+00:00",
     "sample_rule": {
@@ -844,6 +844,71 @@
       "stable_max_open_issue_share": 0.5,
       "stable_max_download_decline": 0.25
     },
+    "rule_sensitivity": [
+      {
+        "stable_min_releases": 5,
+        "stable_max_days_since_activity": 365,
+        "likely_finished": 4,
+        "well_scored_inheriting": 1,
+        "well_scored_packages": 7
+      },
+      {
+        "stable_min_releases": 5,
+        "stable_max_days_since_activity": 730,
+        "likely_finished": 6,
+        "well_scored_inheriting": 0,
+        "well_scored_packages": 7
+      },
+      {
+        "stable_min_releases": 5,
+        "stable_max_days_since_activity": 1095,
+        "likely_finished": 6,
+        "well_scored_inheriting": 0,
+        "well_scored_packages": 7
+      },
+      {
+        "stable_min_releases": 10,
+        "stable_max_days_since_activity": 365,
+        "likely_finished": 3,
+        "well_scored_inheriting": 1,
+        "well_scored_packages": 7
+      },
+      {
+        "stable_min_releases": 10,
+        "stable_max_days_since_activity": 730,
+        "likely_finished": 5,
+        "well_scored_inheriting": 0,
+        "well_scored_packages": 7
+      },
+      {
+        "stable_min_releases": 10,
+        "stable_max_days_since_activity": 1095,
+        "likely_finished": 5,
+        "well_scored_inheriting": 0,
+        "well_scored_packages": 7
+      },
+      {
+        "stable_min_releases": 20,
+        "stable_max_days_since_activity": 365,
+        "likely_finished": 3,
+        "well_scored_inheriting": 1,
+        "well_scored_packages": 7
+      },
+      {
+        "stable_min_releases": 20,
+        "stable_max_days_since_activity": 730,
+        "likely_finished": 4,
+        "well_scored_inheriting": 1,
+        "well_scored_packages": 7
+      },
+      {
+        "stable_min_releases": 20,
+        "stable_max_days_since_activity": 1095,
+        "likely_finished": 4,
+        "well_scored_inheriting": 1,
+        "well_scored_packages": 7
+      }
+    ],
     "dependencies_reviewed": 7,
     "assessments": {
       "likely stable/finished": 5,

@@ -13,7 +13,7 @@ Vocabulary used throughout:
 from __future__ import annotations
 
 from collections import Counter, defaultdict
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from datetime import date
 from statistics import median
 from typing import Any
@@ -753,8 +753,30 @@ def _maintained_review(
             "download_change_90d": _round(download_change(signals)),
             "signals": asdict(signals),
         })
+    sensitivity = []
+    well_scored = [p for p in packages if p["tier"] == TIER_GOOD]
+    for min_releases in (5, 10, 20):
+        for max_days in (365, 730, 1095):
+            variant = replace(rule, stable_min_releases=min_releases,
+                              stable_max_days_since_activity=max_days)
+            finished_here = {
+                n for n, s in dataset.activity.items()
+                if assess_maintenance(s, variant).label == MAINTENANCE_STABLE
+            }
+            flagged_here = {f.package for f in findings if f.kind in RISK_KINDS and not (
+                f.kind == KIND_CRITICAL_CHECK and f.detail == "Maintained"
+                and f.dependency in finished_here)}
+            sensitivity.append({
+                "stable_min_releases": min_releases,
+                "stable_max_days_since_activity": max_days,
+                "likely_finished": len(finished_here),
+                "well_scored_inheriting": sum(p["package"] in flagged_here for p in well_scored),
+                "well_scored_packages": len(well_scored),
+            })
+
     return {
         "rule": asdict(rule),
+        "rule_sensitivity": sensitivity,
         "dependencies_reviewed": len(rows),
         "assessments": dict(Counter(a.label for a in maintenance.values())),
         "dependencies": rows,

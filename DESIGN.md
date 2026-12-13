@@ -23,7 +23,7 @@ data/sample.json ──► collect ──► enrich ──► analyze ──► 
 |---|---|---|---|
 | sample | `sample.py` | top-PyPI list, PyPI classifiers, deps.dev | 20 pinned `name==version` |
 | collect | `collect.py` | deps.dev `:dependencies` and version endpoints | resolved graph with depth and path; repo per version |
-| enrich | `enrich.py` | Scorecard API, deps.dev projects, OSV, GitHub | scores per repo, advisories per version, version floors |
+| enrich | `enrich.py`, `activity.py` | Scorecard API, deps.dev projects, OSV, GitHub, PyPI, pypistats | scores per repo, advisories per version, version floors, maintenance signals |
 | analyze | `analyze.py` | everything above | tiers, explained findings, answers to Q1-Q3 |
 | report | `report.py` | analysis | `packages.csv`, `dependencies.csv`, `findings.csv`, `summary.json` |
 
@@ -140,7 +140,80 @@ All three flagged well-scored packages are flagged only because of
 `Maintained = 0` on small libraries such as h11 and pygments. Scorecard gives 0
 when there were no commits and no issue activity in the last 90 days, and that
 describes "finished" software as well as abandoned software. This is the main
-caveat on the Q2 result.
+caveat on the Q2 result, so the next subsection tests it.
+
+### Is Maintained = 0 a risk? Finished versus abandoned
+
+For every dependency whose repository scores 0 on `Maintained`, the pipeline
+collects longer-term public signals (`activity.py`) and classifies the dependency
+with a fixed rule (`analyze.assess_maintenance`, thresholds in
+`config.MaintenanceRule`).
+
+| Signal | Source |
+|---|---|
+| first release, newest release, number of stable releases | deps.dev package versions |
+| last commit on the default branch, archived flag | GitHub REST API |
+| open and closed issues (pull requests excluded) | GitHub search API |
+| `Development Status :: 7 - Inactive` classifier | PyPI metadata of the newest release |
+| public advisories against the newest release | OSV |
+| downloads in the last 90 days against the 90 before (without mirrors) | pypistats.org |
+
+**The rule.**
+
+1. **Likely abandoned** if any warning sign is present: the repository is
+   archived; the package declares itself inactive; the newest release has public
+   advisories (a known problem with no fixed release); or there has been no commit
+   for more than 2 years while more than half of all issues are open.
+2. **Likely stable/finished** if there is no warning sign and *all* of these
+   hold: at least 3 years and 10 stable releases of history; a release or commit
+   in the last 2 years; no more than half of all issues open; downloads not down by
+   more than 25%.
+3. **Unclear** otherwise, including whenever a signal could not be collected.
+   Missing data can never make a dependency look finished.
+
+The rule is conservative on purpose: "finished" needs evidence, while a single
+warning sign is enough for "abandoned". The thresholds (2 years, 3 years, 10
+releases, 50%, 25%) are my own judgement, not established values, and like the
+score thresholds they live in one place so they can be challenged.
+
+**Result (signals collected 2026-12-13).**
+
+| Dependency | First release | Stable releases | Newest release | Last commit | Open issues | Downloads (90 d vs prior) | Assessment |
+|---|---|---|---|---|---|---|---|
+| h11 | 2016 | 13 | 2025-04-24 | 2025-04-24 | 33% | +9% | likely stable/finished |
+| httpcore | 2019 | 64 | 2025-04-24 | 2025-10-13 | 7% | +5% | likely stable/finished |
+| pygments | 2006 | 67 | 2026-08-17 | 2026-09-27 | 23% | -3% | likely stable/finished |
+| shellingham | 2018 | 21 | 2023-10-24 | 2026-03-13 | 23% | -13% | likely stable/finished |
+| trove-classifiers | 2020 | 128 | 2026-09-21 | 2026-09-21 | 36% | -13% | likely stable/finished |
+| mdurl | 2021 | 4 | 2022-08-14 | 2025-09-24 | 50% | +5% | unclear (too few releases) |
+| sniffio | 2018 | 6 | 2024-02-25 | 2026-03-06 | 50% | +5% | unclear (too few releases) |
+
+None of the seven shows a warning sign: no archived repository, no inactive
+classifier, no advisory against a newest release. mdurl and sniffio are tiny
+libraries with very few releases, so the rule does not have enough history to
+call them finished; they stay "unclear" rather than being guessed either way.
+
+**Effect on Q2.** If a `Maintained` flag is not counted when the dependency is
+"likely stable/finished" (every other flag is kept):
+
+| | All flags | "Likely finished" not counted |
+|---|---|---|
+| well-scored packages inheriting risk | 3 of 7 | 0 of 7 |
+| all sampled packages inheriting risk | 7 of 20 | 2 of 20 |
+
+The two remaining packages are typer (shellingham and mdurl also have a low
+overall score, and mdurl is "unclear") and langchain-core (sniffio is
+"unclear"). In this sample, then, the risk that well-scored packages inherit is
+almost entirely the "no activity in 90 days" signal applied to mature, widely used
+libraries. I read this as a finding about the metric rather than about the
+packages: a 90-day activity window is a weak proxy for "will a fix ship when
+needed", especially for small libraries that rarely need one.
+
+**Limits of the rule.** Issue counts include issues that are simply feature
+requests; download trends of transitive dependencies follow their parents rather
+than reflecting their own health; and a library can look finished right up to
+the day a vulnerability is reported. The rule says "likely", and the dashboard
+shows each signal next to the label so a reader can disagree with it.
 
 The score thresholds matter less. Over a grid of good ∈ {6, 7, 8} and
 low ∈ {3, 4, 5} (`summary.json → sensitivity`), the share of well-scored packages
@@ -153,9 +226,10 @@ Q1 ignores that Scorecard itself rates some checks as more important than others
 
 **To explore with mentors.**
 
-- A better definition of "unmaintained", for example `Maintained = 0` together
-  with open security issues or an archived repository, so finished libraries are
-  not counted as risks.
+- Whether the finished-versus-abandoned rule above should become the default
+  definition of "unmaintained", and which signals OpenSSF would trust most (for
+  example time-to-fix of past advisories, which would need GitHub Security
+  Advisory history).
 - Whether to use Scorecard's own risk levels per check instead of my two
   critical checks.
 - Whether a dependency's score should be weighted by how many paths lead to it.
@@ -244,7 +318,8 @@ Every row keeps the provenance label so results can later be filtered to verifie
 links only.
 
 **Trade-offs.** The rename recovery adds GitHub API calls (unauthenticated, 60
-per hour) and may use an older Scorecard date. Keeping unscored dependencies
+per hour; setting `GITHUB_TOKEN` raises the limit and the token is never cached)
+and may use an older Scorecard date. Keeping unscored dependencies
 visible makes the headline less tidy, but dropping them would bias the result
 toward packages that happen to be on GitHub and in Scorecard's weekly scan.
 

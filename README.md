@@ -7,8 +7,11 @@ risk from weak or vulnerable dependencies? **Short answer from a 20-package
 sample:** sometimes, and almost always through a dependency the package never
 declares. 3 of the 7 well-scored packages (Scorecard ≥ 7) depend on a package
 that is flagged, 2 of them only transitively. All three flags come from small,
-widely shared libraries scoring 0 on Scorecard's `Maintained` check, so the
-answer depends heavily on whether "no activity in 90 days" counts as risk. No
+widely shared libraries scoring 0 on Scorecard's `Maintained` check. Longer-term
+public signals classify those libraries as likely finished rather than
+abandoned; counted that way, 0 of 7 well-scored packages inherit risk. So in
+this sample, the inherited risk is mostly the 90-day activity metric applied to
+mature libraries. No
 resolved dependency had a known public vulnerability, but a quarter of the
 declared version ranges still allow a release that does. About one dependency in
 five could not be scored at all, and that share is reported, not hidden.
@@ -28,7 +31,7 @@ come from `results/summary.json`.
 - Across all risky package-to-dependency links, **8 of 11 (73%) are transitive**.
 - Every one of these flags is `Maintained = 0` (no commits or issue activity in
   90 days). If that check is switched off, **0 of 7** well-scored packages inherit
-  risk. Changing the score thresholds (good ∈ {6, 7, 8}, low ∈ {3, 4, 5}) moves the
+  risk. The next section tests whether those flags are justified. Changing the score thresholds (good ∈ {6, 7, 8}, low ∈ {3, 4, 5}) moves the
   share between 0% and 43%. Most of the grid stays at 33-43%; it only drops to 0%
   at good ≥ 8, where just one package qualifies.
 - **No resolved dependency has a known OSV advisory**, because deps.dev resolves
@@ -37,6 +40,38 @@ come from `results/summary.json`.
   `langchain-core > langsmith > requests` allows urllib3 1.26.0 (12 advisories),
   and alembic places no lower bound on Mako. This is reported separately and not
   counted as inherited risk.
+
+**Is Maintained = 0 a risk?**
+
+Scorecard's `Maintained` check looks only at the last 90 days, so a library that
+is complete and an abandoned one both score 0. For each of the 7 dependencies
+flagged this way, the pipeline collects public signals with a longer horizon:
+
+- release history (deps.dev);
+- last commit and archived status (GitHub);
+- the share of issues still open (GitHub);
+- advisories against the newest release (OSV);
+- the download trend (pypistats.org).
+
+It then applies a fixed, conservative rule (see [DESIGN.md](DESIGN.md#is-maintained--0-a-risk-finished-versus-abandoned)).
+
+- **5 likely stable/finished**: h11, httpcore, pygments, shellingham and
+  trove-classifiers.
+  - Each has 13 to 128 releases since 2006-2020 and a release or commit in the
+    last two years.
+  - At most 36% of each one's issues are open.
+  - Downloads are steady or growing, at most 13% down.
+- **2 unclear**: mdurl and sniffio. Both have too few releases (4 and 6) for the
+  rule to call them finished.
+- **0 likely abandoned**: no archived repository, no inactive classifier and no
+  advisory against a newest release.
+- If a `Maintained` flag is not counted for "likely finished" dependencies,
+  well-scored packages inheriting risk go from **3 of 7 to 0 of 7**. Across all
+  20 packages the count goes from 7 to 2: typer (via mdurl and shellingham, which
+  also have low scores) and langchain-core (via sniffio).
+
+This is a statement about the metric, not about the maintainers: these are
+mature libraries that rarely need changes.
 
 **Q3: shared weak points**
 
@@ -90,6 +125,8 @@ streamlit run dashboard.py              # open the dashboard at http://localhost
   sampling rule. Delete `data/cache/` first to start from fresh data; the new run
   then records its own collection date.
 - `pytest` runs the tests.
+- Optional: set `GITHUB_TOKEN` to raise GitHub's API rate limit for a fresh
+  online run. It is sent only to api.github.com and never written to the cache.
 
 Outputs in `results/`:
 
@@ -139,7 +176,8 @@ mentors, is in **[DESIGN.md](DESIGN.md)**.
   self-declared (`UNVERIFIED_METADATA`). One mapping in this run was clearly
   wrong (a GitHub Sponsors page) and was corrected by a filter.
 - **`Maintained` conflates finished and abandoned projects**, and the Q2
-  headline depends on it (see above).
+  headline depends on it. The finished-versus-abandoned rule is my own
+  heuristic with hand-picked thresholds; it says "likely", not "certain".
 - **No GUAC or Syft yet.** They are the planned next step. DESIGN.md explains why
   they were left out of a short PoC.
 - Only **public** OSV advisories are reported. Fix-effort labels are my own
@@ -156,8 +194,8 @@ These are aligned with the mentorship plan:
    depth limits start to matter.
 3. **Larger, fairer sample:** hundreds of packages, ranked or stratified by OpenSSF
    Criticality Score instead of downloads.
-4. **Better signals:** a definition of "unmaintained" that separates finished
-   from abandoned projects; verified repository links through attestations; lock
+4. **Better signals:** validate the finished-versus-abandoned rule on a larger
+   sample and with maintainers (for example, time-to-fix of past advisories); verified repository links through attestations; lock
    files instead of newest resolution.
 5. **Reporting:** a per-check "where help is needed" view that the OpenSSF
    community can act on, reviewed with maintainers before publication.
